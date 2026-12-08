@@ -16,12 +16,13 @@ import OnboardingModal from "@/components/OnboardingModal";
 import AppleDownloadModal from "@/components/AppleDownloadModal";
 import TeamStatsAndNewsModal from "@/components/TeamStatsAndNewsModal";
 import LiveScoreBanner, { LiveScoreGame } from "@/components/LiveScoreBanner";
+import FantasyHub from "@/components/FantasyHub";
 import { NFLTeam, Player, UserPreferences, AISummaryResponse } from "@/types";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import { getUserPreferences, saveUserPreferences, getLocalPreferences } from "@/lib/supabase";
 
 export default function Home() {
-  const [activeTab, setActiveTab] = useState<"war-room" | "ai-news" | "scoreboard">("war-room");
+  const [activeTab, setActiveTab] = useState<"war-room" | "ai-news" | "scoreboard" | "fantasy">("war-room");
   const [preferences, setPreferences] = useState<UserPreferences | null>(null);
   const broncosTeam = NFL_TEAMS.find((t) => t.id === "den") || NFL_TEAMS[0];
   const [selectedTeam, setSelectedTeam] = useState<NFLTeam>(broncosTeam);
@@ -364,6 +365,8 @@ export default function Home() {
             initialPredictMatchup={predictorMatchup}
           />
         )}
+
+        {activeTab === "fantasy" && <FantasyHub />}
       </main>
 
       {/* Bottom Sticky Action for Mobile (Download App + Customize) */}

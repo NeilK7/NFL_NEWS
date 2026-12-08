@@ -8,14 +8,15 @@ import {
   Radio, 
   Database, 
   Sparkles,
-  Shield
+  Shield,
+  Flame
 } from "lucide-react";
 import { NFLTeam } from "@/types";
 import AllTeamsDropdown from "@/components/AllTeamsDropdown";
 
 interface NavbarProps {
-  currentTab: "war-room" | "ai-news" | "scoreboard";
-  onTabChange: (tab: "war-room" | "ai-news" | "scoreboard") => void;
+  currentTab: "war-room" | "ai-news" | "scoreboard" | "fantasy";
+  onTabChange: (tab: "war-room" | "ai-news" | "scoreboard" | "fantasy") => void;
   selectedTeam: NFLTeam;
   favoriteTeams: NFLTeam[];
   onSelectTeam: (team: NFLTeam) => void;
@@ -161,6 +162,18 @@ export default function Navbar({
                 </span>
               )}
             </button>
+
+            <button
+              onClick={() => onTabChange("fantasy")}
+              className={`flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition-all ${
+                currentTab === "fantasy"
+                  ? "bg-gradient-to-r from-amber-500 to-amber-600 text-black shadow-md shadow-amber-500/10"
+                  : "text-gray-300 hover:text-white hover:bg-gray-800/60"
+              }`}
+            >
+              <Flame className="w-3.5 h-3.5" />
+              <span>Fantasy HQ</span>
+            </button>
           </nav>
 
           {/* Right Actions: Team Quick-Selector & Apple Modal Trigger */}
@@ -223,7 +236,7 @@ export default function Navbar({
           </button>
           <button
             onClick={() => onTabChange("scoreboard")}
-            className={`flex items-center gap-1.5 py-1 px-3 rounded-lg text-xs font-medium ${
+            className={`flex items-center gap-1.5 py-1 px-2.5 rounded-lg text-xs font-medium ${
               currentTab === "scoreboard"
                 ? "bg-amber-500 text-black font-bold"
                 : "text-gray-400 hover:text-gray-200"
@@ -234,6 +247,17 @@ export default function Navbar({
             {liveGamesCount > 0 && (
               <span className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
             )}
+          </button>
+          <button
+            onClick={() => onTabChange("fantasy")}
+            className={`flex items-center gap-1.5 py-1 px-2.5 rounded-lg text-xs font-medium ${
+              currentTab === "fantasy"
+                ? "bg-amber-500 text-black font-bold"
+                : "text-gray-400 hover:text-gray-200"
+            }`}
+          >
+            <Flame className="w-3.5 h-3.5" />
+            <span>Fantasy</span>
           </button>
         </div>
       </div>
