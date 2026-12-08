@@ -36,6 +36,14 @@ export default function Home() {
   // Live Scoreboard State (synced every 10s by LiveScoreBanner)
   const [liveGames, setLiveGames] = useState<LiveScoreGame[]>([]);
   const [liveGamesCount, setLiveGamesCount] = useState<number>(0);
+  const [scoreboardSubTab, setScoreboardSubTab] = useState<"scores" | "predictor" | "standings">("scores");
+  const [predictorMatchup, setPredictorMatchup] = useState<{ awayId: string; homeId: string } | null>(null);
+
+  const handleOpenPredictor = (awayId: string, homeId: string) => {
+    setPredictorMatchup({ awayId, homeId });
+    setScoreboardSubTab("predictor");
+    setActiveTab("scoreboard");
+  };
 
   const handleLiveGamesUpdate = React.useCallback((games: LiveScoreGame[], count: number) => {
     setLiveGames(games);
@@ -342,6 +350,7 @@ export default function Home() {
             onOpenAISummary={handleOpenAISummary}
             onOpenStats={() => handleOpenTeamStats(selectedTeam)}
             onOpenNews={() => handleOpenTeamNews(selectedTeam)}
+            onOpenPredictor={handleOpenPredictor}
           />
         )}
 
@@ -349,7 +358,12 @@ export default function Home() {
           <AINewsFeed onOpenAISummary={handleOpenAISummary} />
         )}
 
-        {activeTab === "scoreboard" && <LeagueScoreboard />}
+        {activeTab === "scoreboard" && (
+          <LeagueScoreboard
+            initialSubTab={scoreboardSubTab}
+            initialPredictMatchup={predictorMatchup}
+          />
+        )}
       </main>
 
       {/* Bottom Sticky Action for Mobile (Download App + Customize) */}

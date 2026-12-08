@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { computeWinProbability } from '@/lib/win-predictor';
 
 export const dynamic = 'force-dynamic';
 
@@ -114,6 +115,28 @@ export async function GET() {
         const awayLinescores = Array.isArray(away.linescores)
           ? away.linescores.map((ls: any) => Number(ls.value ?? 0))
           : [];
+        const espnHomeWinPct =
+          typeof comp.situation?.lastPlay?.probability?.homeWinPercentage === 'number'
+            ? comp.situation.lastPlay.probability.homeWinPercentage
+            : null;
+        const espnAwayWinPct =
+          typeof comp.situation?.lastPlay?.probability?.awayWinPercentage === 'number'
+            ? comp.situation.lastPlay.probability.awayWinPercentage
+            : null;
+
+        const winPred = computeWinProbability({
+          homeTeamId: homeAbbr,
+          awayTeamId: awayAbbr,
+          homeRecord: teamRecords[homeAbbr],
+          awayRecord: teamRecords[awayAbbr],
+          isLive,
+          isFinal,
+          homeScore: Number(home.score || 0),
+          awayScore: Number(away.score || 0),
+          period,
+          espnHomeWinPct,
+          espnAwayWinPct,
+        });
 
         const gameObj = {
           id: ev.id,
@@ -160,6 +183,13 @@ export async function GET() {
           downDistance: downDist,
           network,
           broadcastType: ev.shortName || 'NFL Matchup',
+          homeWinPct: winPred.homeWinPct,
+          awayWinPct: winPred.awayWinPct,
+          projectedHomeScore: winPred.projectedHomeScore,
+          projectedAwayScore: winPred.projectedAwayScore,
+          confidenceLabel: winPred.confidenceLabel,
+          espnHomeWinPct,
+          espnAwayWinPct,
         };
 
         games.push(gameObj);

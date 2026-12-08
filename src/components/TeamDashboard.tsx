@@ -25,6 +25,8 @@ import {
 import { NFLTeam, SeasonHighlight, Player, GameSchedule, Injury } from "@/types";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import type { LiveScoreGame } from "@/components/LiveScoreBanner";
+import { WinProbabilityBar } from "@/components/AIWinPredictor";
+import { computeWinProbability } from "@/lib/win-predictor";
 
 interface TeamDashboardProps {
   team: NFLTeam;
@@ -33,6 +35,7 @@ interface TeamDashboardProps {
   onOpenAISummary: (prompt: string, title: string) => void;
   onOpenStats?: () => void;
   onOpenNews?: () => void;
+  onOpenPredictor?: (awayId: string, homeId: string) => void;
 }
 
 interface TeamIntelData {
@@ -75,6 +78,7 @@ export default function TeamDashboard({
   onOpenAISummary,
   onOpenStats,
   onOpenNews,
+  onOpenPredictor,
 }: TeamDashboardProps) {
   const [timeLeft, setTimeLeft] = useState<{
     days: number;
@@ -577,6 +581,77 @@ export default function TeamDashboard({
               </div>
             </div>
           )}
+
+          {/* AI Win Probability Bar for Current / Upcoming Matchup */}
+          {(() => {
+            const oppTeamObj = NFL_TEAMS.find(
+              (t) =>
+                t.abbreviation.toLowerCase() === (nextGame.opponentAbbr || "").toLowerCase() ||
+                `${t.city} ${t.name}`.toLowerCase() === (nextGame.opponent || "").toLowerCase() ||
+                t.name.toLowerCase() === (nextGame.opponent || "").toLowerCase()
+            );
+            const homeId = liveGame?.isLive
+              ? liveGame.homeTeam.id
+              : nextGame.isHome
+              ? team.id
+              : oppTeamObj?.id || team.id;
+            const awayId = liveGame?.isLive
+              ? liveGame.awayTeam.id
+              : nextGame.isHome
+              ? oppTeamObj?.id || "kc"
+              : team.id;
+
+            const pred = computeWinProbability({
+              homeTeamId: homeId,
+              awayTeamId: awayId,
+              homeRecord: homeId === team.id ? liveRecord : undefined,
+              awayRecord: awayId === team.id ? liveRecord : undefined,
+              isLive: liveGame?.isLive,
+              isFinal: liveGame?.isFinal,
+              homeScore: liveGame?.homeScore,
+              awayScore: liveGame?.awayScore,
+              period: liveGame?.period,
+              espnHomeWinPct: liveGame?.espnHomeWinPct,
+              espnAwayWinPct: liveGame?.espnAwayWinPct,
+            });
+            const awayColor =
+              NFL_TEAMS.find((t) => t.id === awayId)?.primaryColor || "#3b82f6";
+            const homeColor =
+              NFL_TEAMS.find((t) => t.id === homeId)?.primaryColor || "#f59e0b";
+
+            return (
+              <div className="mb-3 p-3 rounded-xl bg-gray-950/75 border border-amber-500/25 space-y-2">
+                <WinProbabilityBar
+                  awayAbbr={pred.awayAbbr}
+                  homeAbbr={pred.homeAbbr}
+                  awayWinPct={pred.awayWinPct}
+                  homeWinPct={pred.homeWinPct}
+                  awayColor={awayColor}
+                  homeColor={homeColor}
+                />
+                <div className="flex items-center justify-between text-[11px] flex-wrap gap-2">
+                  <span className="text-gray-300">
+                    AI Pick:{" "}
+                    <strong className="text-amber-300">
+                      {pred.predictedWinnerName} ({pred.winnerChancePct.toFixed(1)}%)
+                    </strong>{" "}
+                    <span className="text-gray-400">
+                      • Proj: {pred.awayAbbr} {pred.projectedAwayScore} - {pred.homeAbbr}{" "}
+                      {pred.projectedHomeScore}
+                    </span>
+                  </span>
+                  {onOpenPredictor && (
+                    <button
+                      onClick={() => onOpenPredictor(awayId, homeId)}
+                      className="text-amber-400 hover:text-amber-300 font-bold flex items-center gap-1 cursor-pointer"
+                    >
+                      <Sparkles className="w-3 h-3" /> Full AI Predictor →
+                    </button>
+                  )}
+                </div>
+              </div>
+            );
+          })()}
 
           {/* Matchup Venue */}
           <div className="pt-3 border-t border-gray-800/80 flex items-center justify-between text-xs text-gray-400">

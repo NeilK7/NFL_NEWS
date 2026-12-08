@@ -10,11 +10,44 @@ import {
   Flame,
   Zap,
   Activity,
+  Sparkles,
 } from "lucide-react";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
+import AIWinPredictor, { WinProbabilityBar } from "@/components/AIWinPredictor";
 
-export default function LeagueScoreboard() {
-  const [activeSubTab, setActiveSubTab] = useState<"scores" | "standings">("scores");
+interface LeagueScoreboardProps {
+  initialSubTab?: "scores" | "predictor" | "standings";
+  initialPredictMatchup?: { awayId: string; homeId: string } | null;
+}
+
+export default function LeagueScoreboard({
+  initialSubTab = "scores",
+  initialPredictMatchup = null,
+}: LeagueScoreboardProps = {}) {
+  const [activeSubTab, setActiveSubTab] = useState<"scores" | "predictor" | "standings">(initialSubTab);
+  const [predictorMatchup, setPredictorMatchup] = useState<{
+    awayId: string;
+    homeId: string;
+    liveContext?: any;
+  }>({
+    awayId: initialPredictMatchup?.awayId || "kc",
+    homeId: initialPredictMatchup?.homeId || "den",
+    liveContext: null,
+  });
+
+  useEffect(() => {
+    setActiveSubTab(initialSubTab);
+  }, [initialSubTab]);
+
+  useEffect(() => {
+    if (initialPredictMatchup) {
+      setPredictorMatchup({
+        awayId: initialPredictMatchup.awayId,
+        homeId: initialPredictMatchup.homeId,
+        liveContext: null,
+      });
+    }
+  }, [initialPredictMatchup]);
   const [scoreFilter, setScoreFilter] = useState<"ALL" | "LIVE" | "FINAL" | "UPCOMING">("ALL");
   const [activeConference, setActiveConference] = useState<"AFC" | "NFC">("AFC");
   const [games, setGames] = useState<any[]>([]);
@@ -156,6 +189,17 @@ export default function LeagueScoreboard() {
               }`}
             >
               Live Scores
+            </button>
+            <button
+              onClick={() => setActiveSubTab("predictor")}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer flex items-center gap-1 ${
+                activeSubTab === "predictor"
+                  ? "bg-amber-500 text-black shadow-sm"
+                  : "text-amber-300 hover:text-white"
+              }`}
+            >
+              <Sparkles className="w-3.5 h-3.5" />
+              <span>AI Predictor</span>
             </button>
             <button
               onClick={() => setActiveSubTab("standings")}
@@ -383,6 +427,60 @@ export default function LeagueScoreboard() {
                       </div>
                     )}
 
+                    {/* AI Win Probability Bar for Live & Upcoming Games */}
+                    {!game.isFinal &&
+                      typeof game.homeWinPct === "number" &&
+                      typeof game.awayWinPct === "number" && (
+                        <div className="p-2.5 rounded-xl bg-gray-950/70 border border-gray-800/80 space-y-2">
+                          <WinProbabilityBar
+                            awayAbbr={game.awayTeam.abbreviation}
+                            homeAbbr={game.homeTeam.abbreviation}
+                            awayWinPct={game.awayWinPct}
+                            homeWinPct={game.homeWinPct}
+                            awayColor={
+                              NFL_TEAMS.find((t) => t.id === game.awayTeam.id)?.primaryColor ||
+                              "#3b82f6"
+                            }
+                            homeColor={
+                              NFL_TEAMS.find((t) => t.id === game.homeTeam.id)?.primaryColor ||
+                              "#f59e0b"
+                            }
+                            compact
+                          />
+                          <div className="flex items-center justify-between text-[10px]">
+                            <span className="text-gray-400">
+                              AI Proj:{" "}
+                              <strong className="text-white font-mono">
+                                {game.awayTeam.abbreviation} {game.projectedAwayScore} -{" "}
+                                {game.homeTeam.abbreviation} {game.projectedHomeScore}
+                              </strong>
+                            </span>
+                            <button
+                              onClick={() => {
+                                setPredictorMatchup({
+                                  awayId: game.awayTeam.id,
+                                  homeId: game.homeTeam.id,
+                                  liveContext: {
+                                    isLive: game.isLive,
+                                    isFinal: game.isFinal,
+                                    homeScore: game.homeScore,
+                                    awayScore: game.awayScore,
+                                    status: game.status,
+                                    period: game.period,
+                                    espnHomeWinPct: game.espnHomeWinPct,
+                                    espnAwayWinPct: game.espnAwayWinPct,
+                                  },
+                                });
+                                setActiveSubTab("predictor");
+                              }}
+                              className="text-amber-400 hover:text-amber-300 font-bold flex items-center gap-0.5 cursor-pointer"
+                            >
+                              <Sparkles className="w-2.5 h-2.5" /> AI Breakdown →
+                            </button>
+                          </div>
+                        </div>
+                      )}
+
                     {/* Game status footer */}
                     <div className="pt-2 border-t border-gray-800/80 flex items-center justify-between text-xs gap-2">
                       <span
@@ -407,6 +505,16 @@ export default function LeagueScoreboard() {
             </div>
           )}
         </div>
+      )}
+
+      {/* 1.5 AI WIN PROBABILITY PREDICTOR */}
+      {activeSubTab === "predictor" && (
+        <AIWinPredictor
+          initialAwayId={predictorMatchup.awayId}
+          initialHomeId={predictorMatchup.homeId}
+          liveContext={predictorMatchup.liveContext}
+          teamRecords={teamRecords}
+        />
       )}
 
       {/* 2. NFL STANDINGS */}

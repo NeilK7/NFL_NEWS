@@ -48,6 +48,13 @@ export interface LiveScoreGame {
   downDistance?: string;
   network?: string;
   broadcastType?: string;
+  homeWinPct?: number;
+  awayWinPct?: number;
+  projectedHomeScore?: number;
+  projectedAwayScore?: number;
+  confidenceLabel?: string;
+  espnHomeWinPct?: number | null;
+  espnAwayWinPct?: number | null;
 }
 
 interface ScoreAlertToast {
@@ -433,10 +440,25 @@ export default function LiveScoreBanner({
                     </span>
                   </div>
 
-                  {/* Down & Distance for LIVE games */}
-                  {g.isLive && g.downDistance && (
-                    <div className="mt-1 pt-1 border-t border-gray-800/80 text-[10px] text-amber-300/90 font-mono truncate">
-                      {g.downDistance}
+                  {/* Down & Distance + Live AI Win Chance for LIVE games */}
+                  {g.isLive && (
+                    <div className="mt-1 pt-1 border-t border-gray-800/80 space-y-0.5">
+                      {g.downDistance && (
+                        <div className="text-[10px] text-amber-300/90 font-mono truncate">
+                          {g.downDistance}
+                        </div>
+                      )}
+                      {typeof g.homeWinPct === "number" && typeof g.awayWinPct === "number" && (
+                        <div className="flex items-center justify-between text-[9px] font-bold text-gray-400">
+                          <span>
+                            AI: {g.awayWinPct >= g.homeWinPct ? g.awayTeam.abbreviation : g.homeTeam.abbreviation}{" "}
+                            <strong className="text-emerald-400">
+                              {Math.max(g.awayWinPct, g.homeWinPct).toFixed(0)}%
+                            </strong>
+                          </span>
+                          <span>Win Chance</span>
+                        </div>
+                      )}
                     </div>
                   )}
                 </button>
