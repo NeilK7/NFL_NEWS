@@ -19,14 +19,17 @@ import {
   Search,
   Users,
   BarChart2,
-  Newspaper
+  Newspaper,
+  Flame
 } from "lucide-react";
 import { NFLTeam, SeasonHighlight, Player, GameSchedule, Injury } from "@/types";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
+import type { LiveScoreGame } from "@/components/LiveScoreBanner";
 
 interface TeamDashboardProps {
   team: NFLTeam;
   starPlayers?: Player[];
+  liveGame?: LiveScoreGame | null;
   onOpenAISummary: (prompt: string, title: string) => void;
   onOpenStats?: () => void;
   onOpenNews?: () => void;
@@ -68,6 +71,7 @@ interface TeamIntelData {
 
 export default function TeamDashboard({
   team,
+  liveGame,
   onOpenAISummary,
   onOpenStats,
   onOpenNews,
@@ -406,84 +410,183 @@ export default function TeamDashboard({
         ) : null}
       </div>
 
-      {/* 2. Next Game Countdown Card & Matchup Analytics */}
+      {/* 2. Live Game Scoreboard OR Next Game Countdown Card */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        {/* Next Game Showcase */}
-        <div className="lg:col-span-2 glass-panel rounded-2xl p-6 border border-gray-800 relative overflow-hidden flex flex-col justify-between">
+        {/* Live Matchup / Next Game Showcase */}
+        <div
+          className={`lg:col-span-2 glass-panel rounded-2xl p-6 border relative overflow-hidden flex flex-col justify-between ${
+            liveGame?.isLive
+              ? "border-red-500/70 shadow-lg shadow-red-500/15"
+              : "border-gray-800"
+          }`}
+        >
           <div className="flex items-center justify-between pb-4 border-b border-gray-800">
             <div className="flex items-center gap-2">
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
-              <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
-                {nextGame.isoDate ? `Upcoming Matchup: Week ${nextGame.week || ""}` : `Latest Matchup: Week ${nextGame.week || ""}`}
-              </span>
+              {liveGame?.isLive ? (
+                <>
+                  <span className="w-2.5 h-2.5 rounded-full bg-red-500 animate-ping" />
+                  <span className="text-xs font-black uppercase tracking-wider text-red-400">
+                    LIVE GAME NOW • {liveGame.status}
+                  </span>
+                  {liveGame.isRedZone && (
+                    <span className="px-2 py-0.5 rounded bg-red-600 text-white text-[10px] font-black uppercase flex items-center gap-1 animate-pulse">
+                      <Flame className="w-3 h-3" /> RED ZONE
+                    </span>
+                  )}
+                </>
+              ) : (
+                <>
+                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
+                  <span className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+                    {nextGame.isoDate ? `Upcoming Matchup: Week ${nextGame.week || ""}` : `Latest Matchup: Week ${nextGame.week || ""}`}
+                  </span>
+                </>
+              )}
             </div>
             <div className="flex items-center gap-2 text-xs text-gray-400 font-medium">
               <Tv className="w-3.5 h-3.5 text-amber-400" />
-              <span>{nextGame.broadcastNetwork || nextGame.network}</span>
+              <span>{liveGame?.network || nextGame.broadcastNetwork || nextGame.network}</span>
             </div>
           </div>
 
-          {/* Matchup Duel */}
-          <div className="py-6 flex items-center justify-around">
-            {/* Team Primary */}
-            <div className="text-center space-y-2">
-              <div className="w-16 h-16 sm:w-20 sm:h-20 relative mx-auto">
-                <Image
-                  src={team.logoUrl}
-                  alt={team.name}
-                  fill
-                  className="object-contain"
-                  sizes="80px"
-                />
-              </div>
-              <div className="font-extrabold text-sm sm:text-base text-white">
-                {team.abbreviation}
-              </div>
-              <div className="text-xs text-gray-400">
-                {liveRecord.wins}-{liveRecord.losses}
-              </div>
-            </div>
+          {liveGame?.isLive ? (
+            <div className="py-5 space-y-4">
+              <div className="flex items-center justify-around">
+                {/* Away Team Live Score */}
+                <div className="text-center space-y-1.5">
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 relative mx-auto">
+                    <Image
+                      src={liveGame.awayTeam.logoUrl}
+                      alt={liveGame.awayTeam.name}
+                      fill
+                      className="object-contain"
+                      sizes="80px"
+                    />
+                  </div>
+                  <div className="font-extrabold text-sm sm:text-base text-white flex items-center justify-center gap-1.5">
+                    <span>{liveGame.awayTeam.abbreviation}</span>
+                    {liveGame.possession === liveGame.awayTeam.id && (
+                      <span className="w-2 h-2 rounded-full bg-amber-400 animate-ping" title="Possession" />
+                    )}
+                  </div>
+                  <div className="text-3xl sm:text-4xl font-mono font-black text-amber-300">
+                    {liveGame.awayScore}
+                  </div>
+                </div>
 
-            {/* VS Emblem & Spread */}
-            <div className="text-center px-4">
-              <span className="text-xs font-black text-amber-400 uppercase tracking-widest bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/30">
-                {nextGame.isHome ? "VS" : "@"}
-              </span>
-              <div className="text-xs font-bold text-gray-300 mt-2">
-                {nextGame.spread}
-              </div>
-              <div className="text-[11px] text-gray-400 mt-0.5">
-                {nextGame.date} • {nextGame.time}
-              </div>
-            </div>
+                {/* Live Clock & Situation */}
+                <div className="text-center px-3 space-y-1.5">
+                  <span className="text-xs font-black text-red-400 uppercase tracking-widest bg-red-500/15 px-3 py-1 rounded-full border border-red-500/40">
+                    {liveGame.status}
+                  </span>
+                  {liveGame.downDistance && (
+                    <div className="text-xs font-mono font-bold text-amber-300 pt-1">
+                      {liveGame.downDistance}
+                    </div>
+                  )}
+                  <div className="text-[11px] text-gray-400">
+                    Updating live every 10s
+                  </div>
+                </div>
 
-            {/* Opponent */}
-            <div className="text-center space-y-2">
-              <div className="w-16 h-16 sm:w-20 sm:h-20 relative mx-auto">
-                <Image
-                  src={nextGame.opponentLogo}
-                  alt={nextGame.opponent}
-                  fill
-                  className="object-contain"
-                  sizes="80px"
-                />
+                {/* Home Team Live Score */}
+                <div className="text-center space-y-1.5">
+                  <div className="w-16 h-16 sm:w-20 sm:h-20 relative mx-auto">
+                    <Image
+                      src={liveGame.homeTeam.logoUrl}
+                      alt={liveGame.homeTeam.name}
+                      fill
+                      className="object-contain"
+                      sizes="80px"
+                    />
+                  </div>
+                  <div className="font-extrabold text-sm sm:text-base text-white flex items-center justify-center gap-1.5">
+                    <span>{liveGame.homeTeam.abbreviation}</span>
+                    {liveGame.possession === liveGame.homeTeam.id && (
+                      <span className="w-2 h-2 rounded-full bg-amber-400 animate-ping" title="Possession" />
+                    )}
+                  </div>
+                  <div className="text-3xl sm:text-4xl font-mono font-black text-amber-300">
+                    {liveGame.homeScore}
+                  </div>
+                </div>
               </div>
-              <div className="font-extrabold text-sm sm:text-base text-white">
-                {nextGame.opponent}
+
+              {liveGame.lastPlay && (
+                <div className="p-3 rounded-xl bg-gray-950/80 border border-gray-800 text-xs text-gray-200 flex items-start gap-2">
+                  <Activity className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" />
+                  <span>
+                    <strong className="text-amber-300 uppercase mr-1.5">Last Play:</strong>
+                    {liveGame.lastPlay}
+                  </span>
+                </div>
+              )}
+            </div>
+          ) : (
+            /* Matchup Duel */
+            <div className="py-6 flex items-center justify-around">
+              {/* Team Primary */}
+              <div className="text-center space-y-2">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 relative mx-auto">
+                  <Image
+                    src={team.logoUrl}
+                    alt={team.name}
+                    fill
+                    className="object-contain"
+                    sizes="80px"
+                  />
+                </div>
+                <div className="font-extrabold text-sm sm:text-base text-white">
+                  {team.abbreviation}
+                </div>
+                <div className="text-xs text-gray-400">
+                  {liveRecord.wins}-{liveRecord.losses}
+                </div>
               </div>
-              <div className="text-xs text-gray-400">
-                {nextGame.isHome ? "Visiting Team" : "Home Team"}
+
+              {/* VS Emblem & Spread */}
+              <div className="text-center px-4">
+                <span className="text-xs font-black text-amber-400 uppercase tracking-widest bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/30">
+                  {nextGame.isHome ? "VS" : "@"}
+                </span>
+                <div className="text-xs font-bold text-gray-300 mt-2">
+                  {nextGame.spread}
+                </div>
+                <div className="text-[11px] text-gray-400 mt-0.5">
+                  {nextGame.date} • {nextGame.time}
+                </div>
+              </div>
+
+              {/* Opponent */}
+              <div className="text-center space-y-2">
+                <div className="w-16 h-16 sm:w-20 sm:h-20 relative mx-auto">
+                  <Image
+                    src={nextGame.opponentLogo}
+                    alt={nextGame.opponent}
+                    fill
+                    className="object-contain"
+                    sizes="80px"
+                  />
+                </div>
+                <div className="font-extrabold text-sm sm:text-base text-white">
+                  {nextGame.opponent}
+                </div>
+                <div className="text-xs text-gray-400">
+                  {nextGame.isHome ? "Visiting Team" : "Home Team"}
+                </div>
               </div>
             </div>
-          </div>
+          )}
 
           {/* Matchup Venue */}
           <div className="pt-3 border-t border-gray-800/80 flex items-center justify-between text-xs text-gray-400">
             <span className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-gray-500" />
-              {nextGame.venue || nextGame.stadium}
+              {liveGame?.venue || nextGame.venue || nextGame.stadium}
             </span>
-            <span className="text-amber-400 font-medium">Live NFL Schedule Feed</span>
+            <span className="text-amber-400 font-medium">
+              {liveGame?.isLive ? "Live Real-Time Score Feed" : "Live NFL Schedule Feed"}
+            </span>
           </div>
         </div>
 

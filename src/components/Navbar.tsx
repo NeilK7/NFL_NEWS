@@ -25,6 +25,7 @@ interface NavbarProps {
   onOpenPreferences: () => void;
   onOpenAppleModal: () => void;
   isSupabaseSynced: boolean;
+  liveGamesCount?: number;
 }
 
 export default function Navbar({
@@ -39,6 +40,7 @@ export default function Navbar({
   onOpenPreferences,
   onOpenAppleModal,
   isSupabaseSynced,
+  liveGamesCount = 0,
 }: NavbarProps) {
   const [tickerItems, setTickerItems] = useState<{ tag: string; text: string }[]>([
     { tag: "LIVE WIRE", text: "Syncing live NFL scores & breaking news from Yahoo Sports and NFL.com..." },
@@ -47,7 +49,7 @@ export default function Navbar({
   useEffect(() => {
     const fetchTicker = async () => {
       try {
-        const res = await fetch("/api/scoreboard", { cache: "no-store" });
+        const res = await fetch(`/api/scoreboard?t=${Date.now()}`, { cache: "no-store" });
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data.tickerItems) && data.tickerItems.length > 0) {
@@ -60,7 +62,7 @@ export default function Navbar({
     };
 
     fetchTicker();
-    const interval = setInterval(fetchTicker, 30000);
+    const interval = setInterval(fetchTicker, 15000);
     return () => clearInterval(interval);
   }, []);
 
@@ -152,6 +154,12 @@ export default function Navbar({
             >
               <Trophy className="w-3.5 h-3.5" />
               <span>Scores & Standings</span>
+              {liveGamesCount > 0 && (
+                <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-red-600 text-white text-[9px] font-black uppercase">
+                  <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
+                  {liveGamesCount}
+                </span>
+              )}
             </button>
           </nav>
 
@@ -223,6 +231,9 @@ export default function Navbar({
           >
             <Trophy className="w-3.5 h-3.5" />
             <span>Scores</span>
+            {liveGamesCount > 0 && (
+              <span className="w-2 h-2 rounded-full bg-red-500 animate-ping" />
+            )}
           </button>
         </div>
       </div>

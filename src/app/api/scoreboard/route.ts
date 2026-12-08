@@ -88,19 +88,32 @@ export async function GET() {
 
         const state = comp.status?.type?.state;
         const isLive = state === 'in';
+        const isFinal = state === 'post';
         const statusDetail =
           comp.status?.type?.shortDetail || comp.status?.type?.detail || 'Scheduled';
+        const clock = comp.status?.displayClock || '';
+        const period = Number(comp.status?.period || 0);
         const network =
           comp.broadcasts?.[0]?.media?.shortName ||
           comp.geoBroadcasts?.[0]?.media?.shortName ||
           'NFL';
         const downDist =
           comp.situation?.downDistanceText ||
-          (state === 'post'
+          (isFinal
             ? 'Final'
             : homeRecSummary
             ? `${away.team?.abbreviation} (${awayRecSummary}) @ ${home.team?.abbreviation} (${homeRecSummary})`
             : 'NFL Matchup');
+        const lastPlay = (comp.situation?.lastPlay?.text || '').trim();
+        const isRedZone = Boolean(comp.situation?.isRedZone);
+        const homeTimeouts = comp.situation?.homeTimeouts ?? null;
+        const awayTimeouts = comp.situation?.awayTimeouts ?? null;
+        const homeLinescores = Array.isArray(home.linescores)
+          ? home.linescores.map((ls: any) => Number(ls.value ?? 0))
+          : [];
+        const awayLinescores = Array.isArray(away.linescores)
+          ? away.linescores.map((ls: any) => Number(ls.value ?? 0))
+          : [];
 
         const gameObj = {
           id: ev.id,
@@ -124,8 +137,20 @@ export async function GET() {
           },
           homeScore: Number(home.score || 0),
           awayScore: Number(away.score || 0),
+          homeLinescores,
+          awayLinescores,
+          homeTimeouts,
+          awayTimeouts,
           status: statusDetail,
+          state: state || 'pre',
+          clock,
+          period,
           isLive,
+          isFinal,
+          isRedZone,
+          lastPlay,
+          venue: comp.venue?.fullName || '',
+          startTime: ev.date || '',
           possession:
             comp.situation?.possession === home.id
               ? homeAbbr
@@ -139,10 +164,10 @@ export async function GET() {
 
         games.push(gameObj);
 
-        if (isLive || state === 'post') {
+        if (isLive || isFinal) {
           tickerItems.push({
-            tag: isLive ? 'LIVE SCORE' : 'FINAL',
-            text: `${gameObj.awayTeam.abbreviation} ${gameObj.awayScore} @ ${gameObj.homeTeam.abbreviation} ${gameObj.homeScore} (${statusDetail})`,
+            tag: isLive ? (isRedZone ? 'RED ZONE' : 'LIVE SCORE') : 'FINAL',
+            text: `${gameObj.awayTeam.abbreviation} ${gameObj.awayScore} - ${gameObj.homeTeam.abbreviation} ${gameObj.homeScore} (${statusDetail})${isLive && downDist ? ` • ${downDist}` : ''}`,
           });
         } else {
           tickerItems.push({
@@ -152,6 +177,12 @@ export async function GET() {
         }
       }
     }
+
+    // Sort games so LIVE games always come first, then Upcoming, then Final
+    games.sort((a, b) => {
+      const rank = (g: any) => (g.isLive ? 0 : g.state === 'pre' ? 1 : 2);
+      return rank(a) - rank(b);
+    });
 
     if (yahooRes && yahooRes.ok) {
       const xml = await yahooRes.text();
@@ -189,21 +220,39 @@ export async function GET() {
       }
     }
 
-    return NextResponse.json({
-      weekLabel,
-      games,
-      teamRecords,
-      tickerItems: tickerItems.slice(0, 12),
-      updatedAt: new Date().toLocaleTimeString(),
+    const liveCount = games.filter((g) => g.isLive).length;
+    tickerItems.sort((a, b) => {
+      const rank = (tag: string) =>
+        tag === 'RED ZONE' ? 0 : tag === 'LIVE SCORE' ? 1 : tag === 'FINAL' ? 2 : 3;
+      return rank(a.tag) - rank(b.tag);
     });
+
+    return NextResponse.json(
+      {
+        weekLabel,
+        games,
+        liveCount,
+        teamRecords,
+        tickerItems: tickerItems.slice(0, 14),
+        updatedAt: new Date().toLocaleTimeString(),
+        timestamp: Date.now(),
+      },
+      {
+        headers: {
+          'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',
+        },
+      }
+    );
   } catch (err) {
     console.warn('Scoreboard API error:', err);
     return NextResponse.json({
       weekLabel: 'Live NFL Slate',
       games: [],
+      liveCount: 0,
       teamRecords: {},
       tickerItems: [],
       updatedAt: new Date().toLocaleTimeString(),
+      timestamp: Date.now(),
     });
   }
 }

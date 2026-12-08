@@ -15,6 +15,7 @@ import LeagueScoreboard from "@/components/LeagueScoreboard";
 import OnboardingModal from "@/components/OnboardingModal";
 import AppleDownloadModal from "@/components/AppleDownloadModal";
 import TeamStatsAndNewsModal from "@/components/TeamStatsAndNewsModal";
+import LiveScoreBanner, { LiveScoreGame } from "@/components/LiveScoreBanner";
 import { NFLTeam, Player, UserPreferences, AISummaryResponse } from "@/types";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import { getUserPreferences, saveUserPreferences, getLocalPreferences } from "@/lib/supabase";
@@ -31,6 +32,29 @@ export default function Home() {
   const [isOnboardingOpen, setIsOnboardingOpen] = useState(false);
   const [isAppleModalOpen, setIsAppleModalOpen] = useState(false);
   const [isSupabaseSynced, setIsSupabaseSynced] = useState(false);
+
+  // Live Scoreboard State (synced every 10s by LiveScoreBanner)
+  const [liveGames, setLiveGames] = useState<LiveScoreGame[]>([]);
+  const [liveGamesCount, setLiveGamesCount] = useState<number>(0);
+
+  const handleLiveGamesUpdate = React.useCallback((games: LiveScoreGame[], count: number) => {
+    setLiveGames(games);
+    setLiveGamesCount(count);
+  }, []);
+
+  const selectedTeamLiveGame = React.useMemo(() => {
+    const tId = selectedTeam.id.toLowerCase();
+    const tAbbr = selectedTeam.abbreviation.toLowerCase();
+    return (
+      liveGames.find(
+        (g) =>
+          g.homeTeam.id.toLowerCase() === tId ||
+          g.awayTeam.id.toLowerCase() === tId ||
+          g.homeTeam.abbreviation.toLowerCase() === tAbbr ||
+          g.awayTeam.abbreviation.toLowerCase() === tAbbr
+      ) || null
+    );
+  }, [liveGames, selectedTeam]);
 
   // Team Stats & News Modal State
   const [statsNewsModal, setStatsNewsModal] = useState<{
@@ -247,6 +271,13 @@ export default function Home() {
         onOpenPreferences={() => setIsOnboardingOpen(true)}
         onOpenAppleModal={() => setIsAppleModalOpen(true)}
         isSupabaseSynced={isSupabaseSynced}
+        liveGamesCount={liveGamesCount}
+      />
+
+      {/* Always-Visible Real-Time NFL Live Score Updates Strip & Alerts */}
+      <LiveScoreBanner
+        onOpenScoreboard={() => setActiveTab("scoreboard")}
+        onGamesUpdate={handleLiveGamesUpdate}
       />
 
       {/* Main Content Area */}
@@ -307,6 +338,7 @@ export default function Home() {
           <TeamDashboard
             team={selectedTeam}
             starPlayers={trackedPlayers}
+            liveGame={selectedTeamLiveGame}
             onOpenAISummary={handleOpenAISummary}
             onOpenStats={() => handleOpenTeamStats(selectedTeam)}
             onOpenNews={() => handleOpenTeamNews(selectedTeam)}
