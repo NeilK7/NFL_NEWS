@@ -635,15 +635,32 @@ export default function TeamDashboard({
             const homeColor =
               NFL_TEAMS.find((t) => t.id === homeId)?.primaryColor || "#f59e0b";
 
+            // Align left/right sides of the WinProbabilityBar with the exact team logos displayed above:
+            // - Live matchup shows Away on Left, Home on Right
+            // - Upcoming matchup shows Selected Team on Left, Opponent on Right
+            const leftIsHome = !isActiveLiveMatchup && homeId === team.id;
+            const leftAbbr = leftIsHome ? pred.homeAbbr : pred.awayAbbr;
+            const rightAbbr = leftIsHome ? pred.awayAbbr : pred.homeAbbr;
+            const leftWinPct = leftIsHome ? pred.homeWinPct : pred.awayWinPct;
+            const rightWinPct = leftIsHome ? pred.awayWinPct : pred.homeWinPct;
+            const leftColor = leftIsHome ? homeColor : awayColor;
+            const rightColor = leftIsHome ? awayColor : homeColor;
+            const leftProjScore = leftIsHome
+              ? pred.projectedHomeScore
+              : pred.projectedAwayScore;
+            const rightProjScore = leftIsHome
+              ? pred.projectedAwayScore
+              : pred.projectedHomeScore;
+
             return (
               <div className="mb-3 p-3 rounded-xl bg-gray-950/75 border border-amber-500/25 space-y-2">
                 <WinProbabilityBar
-                  awayAbbr={pred.awayAbbr}
-                  homeAbbr={pred.homeAbbr}
-                  awayWinPct={pred.awayWinPct}
-                  homeWinPct={pred.homeWinPct}
-                  awayColor={awayColor}
-                  homeColor={homeColor}
+                  awayAbbr={leftAbbr}
+                  homeAbbr={rightAbbr}
+                  awayWinPct={leftWinPct}
+                  homeWinPct={rightWinPct}
+                  awayColor={leftColor}
+                  homeColor={rightColor}
                 />
                 <div className="flex items-center justify-between text-[11px] flex-wrap gap-2">
                   <span className="text-gray-300">
@@ -652,8 +669,7 @@ export default function TeamDashboard({
                       {pred.predictedWinnerName} ({pred.winnerChancePct.toFixed(1)}%)
                     </strong>{" "}
                     <span className="text-gray-400">
-                      • Proj: {pred.awayAbbr} {pred.projectedAwayScore} - {pred.homeAbbr}{" "}
-                      {pred.projectedHomeScore}
+                      • Proj: {leftAbbr} {leftProjScore} - {rightAbbr} {rightProjScore}
                     </span>
                   </span>
                   {onOpenPredictor && (
