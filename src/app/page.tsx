@@ -37,6 +37,9 @@ export default function Home() {
   // Live Scoreboard State (synced every 10s by LiveScoreBanner)
   const [liveGames, setLiveGames] = useState<LiveScoreGame[]>([]);
   const [liveGamesCount, setLiveGamesCount] = useState<number>(0);
+  const [liveTeamRecords, setLiveTeamRecords] = useState<
+    Record<string, { wins: number; losses: number; ties: number }>
+  >({});
   const [scoreboardSubTab, setScoreboardSubTab] = useState<"scores" | "predictor" | "standings">("scores");
   const [predictorMatchup, setPredictorMatchup] = useState<{ awayId: string; homeId: string } | null>(null);
 
@@ -46,10 +49,20 @@ export default function Home() {
     setActiveTab("scoreboard");
   };
 
-  const handleLiveGamesUpdate = React.useCallback((games: LiveScoreGame[], count: number) => {
-    setLiveGames(games);
-    setLiveGamesCount(count);
-  }, []);
+  const handleLiveGamesUpdate = React.useCallback(
+    (
+      games: LiveScoreGame[],
+      count: number,
+      records?: Record<string, { wins: number; losses: number; ties: number }>
+    ) => {
+      setLiveGames(games);
+      setLiveGamesCount(count);
+      if (records && Object.keys(records).length > 0) {
+        setLiveTeamRecords(records);
+      }
+    },
+    []
+  );
 
   const selectedTeamLiveGame = React.useMemo(() => {
     const tId = selectedTeam.id.toLowerCase();
@@ -347,7 +360,8 @@ export default function Home() {
           <TeamDashboard
             team={selectedTeam}
             starPlayers={trackedPlayers}
-            liveGame={selectedTeamLiveGame}
+            liveGame={selectedTeamLiveGame?.isLive ? selectedTeamLiveGame : null}
+            liveTeamRecords={liveTeamRecords}
             onOpenAISummary={handleOpenAISummary}
             onOpenStats={() => handleOpenTeamStats(selectedTeam)}
             onOpenNews={() => handleOpenTeamNews(selectedTeam)}

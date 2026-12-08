@@ -69,7 +69,11 @@ interface ScoreAlertToast {
 
 interface LiveScoreBannerProps {
   onOpenScoreboard: () => void;
-  onGamesUpdate?: (games: LiveScoreGame[], liveCount: number) => void;
+  onGamesUpdate?: (
+    games: LiveScoreGame[],
+    liveCount: number,
+    teamRecords?: Record<string, { wins: number; losses: number; ties: number }>
+  ) => void;
 }
 
 export default function LiveScoreBanner({
@@ -236,7 +240,7 @@ export default function LiveScoreBanner({
         setLiveCount(nextLiveCount);
         setUpdatedAt(data.updatedAt || new Date().toLocaleTimeString());
         setSecondsUntilNext(nextLiveCount > 0 ? 10 : 20);
-        onGamesUpdate?.(nextGames, nextLiveCount);
+        onGamesUpdate?.(nextGames, nextLiveCount, data.teamRecords || {});
       } catch {
         // keep current scores on transient network error
       } finally {

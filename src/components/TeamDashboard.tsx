@@ -32,6 +32,7 @@ interface TeamDashboardProps {
   team: NFLTeam;
   starPlayers?: Player[];
   liveGame?: LiveScoreGame | null;
+  liveTeamRecords?: Record<string, { wins: number; losses: number; ties: number }>;
   onOpenAISummary: (prompt: string, title: string) => void;
   onOpenStats?: () => void;
   onOpenNews?: () => void;
@@ -75,6 +76,7 @@ interface TeamIntelData {
 export default function TeamDashboard({
   team,
   liveGame,
+  liveTeamRecords = {},
   onOpenAISummary,
   onOpenStats,
   onOpenNews,
@@ -590,13 +592,14 @@ export default function TeamDashboard({
                 `${t.city} ${t.name}`.toLowerCase() === (nextGame.opponent || "").toLowerCase() ||
                 t.name.toLowerCase() === (nextGame.opponent || "").toLowerCase()
             );
-            const homeId = liveGame?.isLive
-              ? liveGame.homeTeam.id
+            const isActiveLiveMatchup = Boolean(liveGame?.isLive);
+            const homeId = isActiveLiveMatchup
+              ? liveGame!.homeTeam.id
               : nextGame.isHome
               ? team.id
               : oppTeamObj?.id || team.id;
-            const awayId = liveGame?.isLive
-              ? liveGame.awayTeam.id
+            const awayId = isActiveLiveMatchup
+              ? liveGame!.awayTeam.id
               : nextGame.isHome
               ? oppTeamObj?.id || "kc"
               : team.id;
@@ -604,15 +607,28 @@ export default function TeamDashboard({
             const pred = computeWinProbability({
               homeTeamId: homeId,
               awayTeamId: awayId,
-              homeRecord: homeId === team.id ? liveRecord : undefined,
-              awayRecord: awayId === team.id ? liveRecord : undefined,
-              isLive: liveGame?.isLive,
-              isFinal: liveGame?.isFinal,
-              homeScore: liveGame?.homeScore,
-              awayScore: liveGame?.awayScore,
-              period: liveGame?.period,
-              espnHomeWinPct: liveGame?.espnHomeWinPct,
-              espnAwayWinPct: liveGame?.espnAwayWinPct,
+              homeRecord:
+                homeId === team.id
+                  ? liveRecord
+                  : liveTeamRecords[homeId.toLowerCase()],
+              awayRecord:
+                awayId === team.id
+                  ? liveRecord
+                  : liveTeamRecords[awayId.toLowerCase()],
+              ...(isActiveLiveMatchup
+                ? {
+                    isLive: true,
+                    isFinal: false,
+                    homeScore: liveGame!.homeScore,
+                    awayScore: liveGame!.awayScore,
+                    period: liveGame!.period,
+                    espnHomeWinPct: liveGame!.espnHomeWinPct,
+                    espnAwayWinPct: liveGame!.espnAwayWinPct,
+                  }
+                : {
+                    isLive: false,
+                    isFinal: false,
+                  }),
             });
             const awayColor =
               NFL_TEAMS.find((t) => t.id === awayId)?.primaryColor || "#3b82f6";

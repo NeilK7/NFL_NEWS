@@ -3,14 +3,14 @@ import { NewsArticle } from "@/types";
 export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   "den": [
     {
-      "id": "den-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "den-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Broncos",
         "DEN",
@@ -20,24 +20,78 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "den",
       "teamTag": "Broncos",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Denver Broncos update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 7-2 (Active in AFC West)"
+          "Official Denver Broncos update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 9-3 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "den-news-29553205",
-      "title": "Tom Brady tops list of athletes who became owners",
-      "summary": "The legendary quarterback is a member of an exclusive list of athletes that includes LeBron James, Serena Williams and Wayne Gretzky.",
+      "id": "den-news-50714953",
+      "title": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
+      "summary": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
+      "source": "ESPN",
+      "author": "Jeff Legwold",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756904_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches",
+      "tags": [
+        "Broncos",
+        "DEN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "den",
+      "teamTag": "Broncos",
+      "aiSummary": {
+        "executiveBrief": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
+        "keyTakeaways": [
+          "Official Denver Broncos update: Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
+          "Current Record: 9-3 (Active in AFC West)"
+        ],
+        "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "den-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Broncos",
+        "DEN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "den",
+      "teamTag": "Broncos",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Denver Broncos update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 9-3 (Active in AFC West)"
+        ],
+        "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "den-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748645_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/29553205/dwyane-wade-tom-brady-lebron-james-athletes-team-owners",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Broncos",
         "DEN",
@@ -47,24 +101,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "den",
       "teamTag": "Broncos",
       "aiSummary": {
-        "executiveBrief": "The legendary quarterback is a member of an exclusive list of athletes that includes LeBron James, Serena Williams and Wayne Gretzky.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Denver Broncos update: Tom Brady tops list of athletes who became owners",
-          "Current Record: 7-2 (Active in AFC West)"
+          "Official Denver Broncos update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 9-3 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "den-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "den-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Broncos",
         "DEN",
@@ -74,64 +128,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "den",
       "teamTag": "Broncos",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Denver Broncos update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in AFC West)"
-        ],
-        "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "den-news-50541172",
-      "title": "Peyton Manning enshrined in ESPN Fantasy Football Hall of Fame",
-      "summary": "Peyton Manning, who retired as the top scorer of the ESPN fantasy football era, is the latest inductee in the ESPN Fantasy Football Hall of Fame.",
-      "source": "ESPN",
-      "author": "ESPN",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748541_1280x720_16-9.png",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50541172/fantasy-football-hall-fame-peyton-manning",
-      "tags": [
-        "Broncos",
-        "DEN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "den",
-      "teamTag": "Broncos",
-      "aiSummary": {
-        "executiveBrief": "Peyton Manning, who retired as the top scorer of the ESPN fantasy football era, is the latest inductee in the ESPN Fantasy Football Hall of Fame.",
-        "keyTakeaways": [
-          "Official Denver Broncos update: Peyton Manning enshrined in ESPN Fantasy Football Hall of Fame",
-          "Current Record: 7-2 (Active in AFC West)"
-        ],
-        "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "den-news-50540924",
-      "title": "Can the Broncos continue winning run vs. the Raiders?",
-      "summary": "Can the Broncos continue winning run vs. the Raiders?",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_091154260_3750909554/ss_20261120_091154260_3750909554.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50540924/can-broncos-continue-winning-run-vs-raiders",
-      "tags": [
-        "Broncos",
-        "DEN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "den",
-      "teamTag": "Broncos",
-      "aiSummary": {
-        "executiveBrief": "Can the Broncos continue winning run vs. the Raiders?",
-        "keyTakeaways": [
-          "Official Denver Broncos update: Can the Broncos continue winning run vs. the Raiders?",
-          "Current Record: 7-2 (Active in AFC West)"
+          "Official Denver Broncos update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 9-3 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Broncos depth chart led by Bo Nix and Jaylen Waddle.",
         "urgency": "HIGH"
@@ -140,14 +140,41 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "kc": [
     {
-      "id": "kc-news-50543014",
-      "title": "Chiefs' Kenneth Walker III, two linemen out vs. Cardinals",
-      "summary": "Chiefs RB Kenneth Walker III will not play in Sunday's game against the Cardinals after not participating in practice this week due to a groin injury.",
+      "id": "kc-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Chiefs",
+        "KC",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "kc",
+      "teamTag": "Chiefs",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Kansas City Chiefs update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 9-3 (Active in AFC West)"
+        ],
+        "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "kc-news-50715994",
+      "title": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
+      "summary": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
       "source": "ESPN",
       "author": "Nate Taylor",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1006/r1727003_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50543014/chiefs-expect-kenneth-walker-iii-vs-cardinals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755402_600x400_3-2.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says",
       "tags": [
         "Chiefs",
         "KC",
@@ -157,24 +184,51 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "kc",
       "teamTag": "Chiefs",
       "aiSummary": {
-        "executiveBrief": "Chiefs RB Kenneth Walker III will not play in Sunday's game against the Cardinals after not participating in practice this week due to a groin injury.",
+        "executiveBrief": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
         "keyTakeaways": [
-          "Official Kansas City Chiefs update: Chiefs' Kenneth Walker III, two linemen out vs. Cardinals",
-          "Current Record: 7-2 (Active in AFC West)"
+          "Official Kansas City Chiefs update: Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
+          "Current Record: 9-3 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "kc-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "kc-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Chiefs",
+        "KC",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "kc",
+      "teamTag": "Chiefs",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Kansas City Chiefs update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 9-3 (Active in AFC West)"
+        ],
+        "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "kc-news-50709186",
+      "title": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "summary": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756663_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
       "tags": [
         "Chiefs",
         "KC",
@@ -184,24 +238,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "kc",
       "teamTag": "Chiefs",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
         "keyTakeaways": [
-          "Official Kansas City Chiefs update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in AFC West)"
+          "Official Kansas City Chiefs update: Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+          "Current Record: 9-3 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "kc-news-50534274",
-      "title": "Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
+      "id": "kc-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748568_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50534274/week-11-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Chiefs",
         "KC",
@@ -211,64 +265,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "kc",
       "teamTag": "Chiefs",
       "aiSummary": {
-        "executiveBrief": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Kansas City Chiefs update: Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-          "Current Record: 7-2 (Active in AFC West)"
-        ],
-        "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "kc-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
-      "source": "ESPN",
-      "author": "Aaron Schatz",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
-      "tags": [
-        "Chiefs",
-        "KC",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "kc",
-      "teamTag": "Chiefs",
-      "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
-        "keyTakeaways": [
-          "Official Kansas City Chiefs update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 7-2 (Active in AFC West)"
-        ],
-        "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "kc-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-      "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
-      "tags": [
-        "Chiefs",
-        "KC",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "kc",
-      "teamTag": "Chiefs",
-      "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-        "keyTakeaways": [
-          "Official Kansas City Chiefs update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 7-2 (Active in AFC West)"
+          "Official Kansas City Chiefs update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 9-3 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Chiefs depth chart led by Patrick Mahomes and Travis Kelce.",
         "urgency": "HIGH"
@@ -277,14 +277,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "sf": [
     {
-      "id": "sf-news-50543613",
-      "title": "Police investigate man's death after alleged altercation at 49ers-Cowboys game",
-      "summary": "Police are investigating the death of a man who was allegedly involved in an altercation before Sunday's game between the Cowboys and 49ers at AT&T Stadium.",
+      "id": "sf-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Todd Archer",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2016/0210/r53349_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50543613/police-investigate-man-death-incident-cowboys-game",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "49ers",
         "SF",
@@ -294,24 +294,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sf",
       "teamTag": "49ers",
       "aiSummary": {
-        "executiveBrief": "Police are investigating the death of a man who was allegedly involved in an altercation before Sunday's game between the Cowboys and 49ers at AT&T Stadium.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official San Francisco 49ers update: Police investigate man's death after alleged altercation at 49ers-Cowboys game",
-          "Current Record: 8-1 (Active in NFC West)"
+          "Official San Francisco 49ers update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 11-1 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active 49ers depth chart led by Brock Purdy and George Kittle.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "sf-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "sf-news-50717487",
+      "title": "49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
+      "summary": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
       "source": "ESPN",
-      "author": "ESPN",
+      "author": "Nick Wagoner",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757040_600x600_1-1.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50717487/49ers-cj-west-likely-3-4-weeks-mcl-injury",
       "tags": [
         "49ers",
         "SF",
@@ -321,24 +321,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sf",
       "teamTag": "49ers",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "C.J. West will be out three to four weeks because of an MCL injury, 49ers coach Kyle Shanahan said.",
         "keyTakeaways": [
-          "Official San Francisco 49ers update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 8-1 (Active in NFC West)"
+          "Official San Francisco 49ers update: 49ers' C.J. West expected to miss 3-4 weeks after tests show MCL injury",
+          "Current Record: 11-1 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active 49ers depth chart led by Brock Purdy and George Kittle.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "sf-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "sf-news-50715337",
+      "title": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
+      "summary": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755670_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
       "tags": [
         "49ers",
         "SF",
@@ -348,24 +348,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sf",
       "teamTag": "49ers",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
         "keyTakeaways": [
-          "Official San Francisco 49ers update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 8-1 (Active in NFC West)"
+          "Official San Francisco 49ers update: Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
+          "Current Record: 11-1 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active 49ers depth chart led by Brock Purdy and George Kittle.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "sf-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "sf-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "49ers",
         "SF",
@@ -375,24 +375,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sf",
       "teamTag": "49ers",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official San Francisco 49ers update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 8-1 (Active in NFC West)"
+          "Official San Francisco 49ers update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 11-1 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active 49ers depth chart led by Brock Purdy and George Kittle.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "sf-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "sf-news-50713982",
+      "title": "What separates Brock Purdy from the other NFL MVP candidates?",
+      "summary": "What separates Brock Purdy from the other NFL MVP candidates?",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_093043267_3780949/ss_20261207_093043267_3780949.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50713982/what-separates-brock-purdy-other-nfl-mvp-candidates",
       "tags": [
         "49ers",
         "SF",
@@ -402,10 +402,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sf",
       "teamTag": "49ers",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "What separates Brock Purdy from the other NFL MVP candidates?",
         "keyTakeaways": [
-          "Official San Francisco 49ers update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 8-1 (Active in NFC West)"
+          "Official San Francisco 49ers update: What separates Brock Purdy from the other NFL MVP candidates?",
+          "Current Record: 11-1 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active 49ers depth chart led by Brock Purdy and George Kittle.",
         "urgency": "HIGH"
@@ -414,14 +414,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "bal": [
     {
-      "id": "bal-news-50541178",
-      "title": "Can Ravens keep the Marlon Humphrey controversy from becoming a distraction?",
-      "summary": "While there's more to the cornerback's story, one Baltimore teammate says: \"We have enough things to worry about.\"",
+      "id": "bal-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Jamison Hensley",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748551_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50541178/ravens-avoid-marlon-humphrey-controversy-distraction",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Ravens",
         "BAL",
@@ -431,24 +431,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "bal",
       "teamTag": "Ravens",
       "aiSummary": {
-        "executiveBrief": "While there's more to the cornerback's story, one Baltimore teammate says: \"We have enough things to worry about.\"",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Baltimore Ravens update: Can Ravens keep the Marlon Humphrey controversy from becoming a distraction?",
-          "Current Record: 4-6 (Active in AFC North)"
+          "Official Baltimore Ravens update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 4-8 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "bal-news-40699880",
-      "title": "Fantasy buzz: Stroud has Houston fans over the moon, Colts continue to crumble",
-      "summary": "Adam Rank waxes nostalgic about Houston football and the reinvigorated C.J. Stroud.",
+      "id": "bal-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "ESPN Fantasy",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748502_576x324_16-9.jpg",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Ravens",
         "BAL",
@@ -458,24 +458,78 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "bal",
       "teamTag": "Ravens",
       "aiSummary": {
-        "executiveBrief": "Adam Rank waxes nostalgic about Houston football and the reinvigorated C.J. Stroud.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Baltimore Ravens update: Fantasy buzz: Stroud has Houston fans over the moon, Colts continue to crumble",
-          "Current Record: 4-6 (Active in AFC North)"
+          "Official Baltimore Ravens update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 4-8 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "bal-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "bal-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "source": "ESPN",
+      "author": "ESPN",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "tags": [
+        "Ravens",
+        "BAL",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "bal",
+      "teamTag": "Ravens",
+      "aiSummary": {
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+        "keyTakeaways": [
+          "Official Baltimore Ravens update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 4-8 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "bal-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
+      "source": "ESPN",
+      "author": "ESPN staff",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "tags": [
+        "Ravens",
+        "BAL",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "bal",
+      "teamTag": "Ravens",
+      "aiSummary": {
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
+        "keyTakeaways": [
+          "Official Baltimore Ravens update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 4-8 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "bal-news-50656912",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "source": "ESPN",
       "author": "Anthony Gharib",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
       "tags": [
         "Ravens",
         "BAL",
@@ -485,64 +539,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "bal",
       "teamTag": "Ravens",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
         "keyTakeaways": [
-          "Official Baltimore Ravens update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 4-6 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "bal-news-50535691",
-      "title": "Panthers aim to hold NFC South lead while Ravens look to keep playoffs hopes alive, end 5-game skid",
-      "summary": "— The Carolina Panthers needed a walk-off 54-yard field goal from Ryan Fitzgerald to beat the New Orleans Saints 20-17 last Sunday and remain in first...",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873068.png?templateId=espn.applewatch.awayhome.1",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873068",
-      "tags": [
-        "Ravens",
-        "BAL",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "bal",
-      "teamTag": "Ravens",
-      "aiSummary": {
-        "executiveBrief": "— The Carolina Panthers needed a walk-off 54-yard field goal from Ryan Fitzgerald to beat the New Orleans Saints 20-17 last Sunday and remain in first...",
-        "keyTakeaways": [
-          "Official Baltimore Ravens update: Panthers aim to hold NFC South lead while Ravens look to keep playoffs hopes alive, end 5-game skid",
-          "Current Record: 4-6 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "bal-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Ravens",
-        "BAL",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "bal",
-      "teamTag": "Ravens",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Baltimore Ravens update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 4-6 (Active in AFC North)"
+          "Official Baltimore Ravens update: NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "Current Record: 4-8 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Ravens depth chart led by Lamar Jackson and Zay Flowers.",
         "urgency": "HIGH"
@@ -551,14 +551,68 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "det": [
     {
-      "id": "det-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "det-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Lions",
+        "DET",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "det",
+      "teamTag": "Lions",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Detroit Lions update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 9-3 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "det-news-50715988",
+      "title": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
+      "summary": "Lions left tackle Penei Sewell (knee) has a \"chance\" to return in six weeks while running back Jahmyr Gibbs is \"sore,\" coach Dan Campbell said Monday.",
+      "source": "ESPN",
+      "author": "ESPN NFL Desk",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756959_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
+      "tags": [
+        "Lions",
+        "DET",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "det",
+      "teamTag": "Lions",
+      "aiSummary": {
+        "executiveBrief": "Lions left tackle Penei Sewell (knee) has a \"chance\" to return in six weeks while running back Jahmyr Gibbs is \"sore,\" coach Dan Campbell said Monday.",
+        "keyTakeaways": [
+          "Official Detroit Lions update: Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
+          "Current Record: 9-3 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "det-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Lions",
         "DET",
@@ -568,24 +622,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "det",
       "teamTag": "Lions",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official Detroit Lions update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Detroit Lions update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 9-3 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "det-news-50532835",
-      "title": "Fantasy football last-minute pickups: Flournoy, Ayomanor among top candidates",
-      "summary": "There is no busier bye week than this one. Matt Bowen lists potential options if you need a fill-in.",
+      "id": "det-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Matt Bowen",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748267_608x342_16-9.jpg",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50532835/fantasy-football-streamers-last-minute-pickups-week-11",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Lions",
         "DET",
@@ -595,24 +649,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "det",
       "teamTag": "Lions",
       "aiSummary": {
-        "executiveBrief": "There is no busier bye week than this one. Matt Bowen lists potential options if you need a fill-in.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Detroit Lions update: Fantasy football last-minute pickups: Flournoy, Ayomanor among top candidates",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Detroit Lions update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 9-3 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "det-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "det-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Lions",
         "DET",
@@ -622,64 +676,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "det",
       "teamTag": "Lions",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Detroit Lions update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 7-2 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "det-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-      "source": "ESPN",
-      "author": "Anthony Gharib",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
-      "tags": [
-        "Lions",
-        "DET",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "det",
-      "teamTag": "Lions",
-      "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-        "keyTakeaways": [
-          "Official Detroit Lions update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 7-2 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "det-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Lions",
-        "DET",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "det",
-      "teamTag": "Lions",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Detroit Lions update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Detroit Lions update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 9-3 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Lions depth chart led by Jared Goff and Amon-Ra St. Brown.",
         "urgency": "HIGH"
@@ -688,14 +688,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "buf": [
     {
-      "id": "buf-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "buf-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Bills",
         "BUF",
@@ -705,24 +705,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "buf",
       "teamTag": "Bills",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Buffalo Bills update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 8-1 (Active in AFC East)"
+          "Official Buffalo Bills update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 10-2 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Dalton Kincaid.",
+        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Khalil Shakir.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "buf-news-50543381",
-      "title": "Bills TE Dalton Kincaid doubtful to play vs. Dolphins",
-      "summary": "Bills starting tight end Dalton Kincaid, their leading receiver, is listed as doubtful for Sunday's game against the Dolphins due to thumb and ankle injuries.",
+      "id": "buf-news-50715819",
+      "title": "The small moments that led to the Bills' loss",
+      "summary": "Nick Suss breaks down the crucial goal-line stops and missed opportunities in Buffalo's second loss to New England.",
       "source": "ESPN",
-      "author": "Nick Suss",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2024/0722/r1361693_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50543381/bills-te-dalton-kincaid-doubtful-play-vs-dolphins",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_12-7_Bills_IA/dm_261207_12-7_Bills_IA.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50715819/the-small-moments-led-bills-loss",
       "tags": [
         "Bills",
         "BUF",
@@ -732,24 +732,78 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "buf",
       "teamTag": "Bills",
       "aiSummary": {
-        "executiveBrief": "Bills starting tight end Dalton Kincaid, their leading receiver, is listed as doubtful for Sunday's game against the Dolphins due to thumb and ankle injuries.",
+        "executiveBrief": "Nick Suss breaks down the crucial goal-line stops and missed opportunities in Buffalo's second loss to New England.",
         "keyTakeaways": [
-          "Official Buffalo Bills update: Bills TE Dalton Kincaid doubtful to play vs. Dolphins",
-          "Current Record: 8-1 (Active in AFC East)"
+          "Official Buffalo Bills update: The small moments that led to the Bills' loss",
+          "Current Record: 10-2 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Dalton Kincaid.",
+        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Khalil Shakir.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "buf-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "buf-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Bills",
+        "BUF",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "buf",
+      "teamTag": "Bills",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Buffalo Bills update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 10-2 (Active in AFC East)"
+        ],
+        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Khalil Shakir.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "buf-news-50714542",
+      "title": "Dan Orlovsky stunned by Stephen A.'s Bills take",
+      "summary": "Dan Orlovsky stunned by Stephen A.'s Bills take",
+      "source": "ESPN",
+      "author": "ESPN NFL Desk",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_105016014_3780977/ss_20261207_105016014_3780977.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714542/dan-orlovsky-stunned-stephen-bills-take",
+      "tags": [
+        "Bills",
+        "BUF",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "buf",
+      "teamTag": "Bills",
+      "aiSummary": {
+        "executiveBrief": "Dan Orlovsky stunned by Stephen A.'s Bills take",
+        "keyTakeaways": [
+          "Official Buffalo Bills update: Dan Orlovsky stunned by Stephen A.'s Bills take",
+          "Current Record: 10-2 (Active in AFC East)"
+        ],
+        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Khalil Shakir.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "buf-news-50709186",
+      "title": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "summary": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756663_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
       "tags": [
         "Bills",
         "BUF",
@@ -759,107 +813,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "buf",
       "teamTag": "Bills",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
         "keyTakeaways": [
-          "Official Buffalo Bills update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 8-1 (Active in AFC East)"
+          "Official Buffalo Bills update: Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+          "Current Record: 10-2 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Dalton Kincaid.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "buf-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-      "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
-      "tags": [
-        "Bills",
-        "BUF",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "buf",
-      "teamTag": "Bills",
-      "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-        "keyTakeaways": [
-          "Official Buffalo Bills update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 8-1 (Active in AFC East)"
-        ],
-        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Dalton Kincaid.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "buf-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Bills",
-        "BUF",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "buf",
-      "teamTag": "Bills",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Buffalo Bills update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 8-1 (Active in AFC East)"
-        ],
-        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Dalton Kincaid.",
+        "fantasyImpact": "Monitor active Bills depth chart led by Josh Allen and Khalil Shakir.",
         "urgency": "HIGH"
       }
     }
   ],
   "phi": [
     {
-      "id": "phi-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-      "source": "ESPN",
-      "author": "Anthony Gharib",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
-      "tags": [
-        "Eagles",
-        "PHI",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "phi",
-      "teamTag": "Eagles",
-      "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-        "keyTakeaways": [
-          "Official Philadelphia Eagles update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 2-7 (Active in NFC East)"
-        ],
-        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and Makai Lemon.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "phi-news-50543681",
-      "title": "Eagles heading into SNF with a promising roster",
-      "summary": "Tim McManus breaks down who will be returning to action for Philadelphia and where the Eagles should make changes for the second half of the regular season.",
+      "id": "phi-news-50717757",
+      "title": "Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
+      "summary": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_11-20_Eagles_IA_Without_Wicks/dm_261120_11-20_Eagles_IA_Without_Wicks.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50543681/eagles-heading-snf-promising-roster",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_LESEAN_MCCOY_SC4U_OTD/dm_261207_LESEAN_MCCOY_SC4U_OTD.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50717757/remembering-lesean-mccoy-epic-2013-snow-bowl-performance",
       "tags": [
         "Eagles",
         "PHI",
@@ -869,24 +842,105 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "phi",
       "teamTag": "Eagles",
       "aiSummary": {
-        "executiveBrief": "Tim McManus breaks down who will be returning to action for Philadelphia and where the Eagles should make changes for the second half of the regular season.",
+        "executiveBrief": "On December 8, 2013, LeSean McCoy set a franchise record with 217 yards in the Eagles' incredible 34-20 win over the Lions.",
         "keyTakeaways": [
-          "Official Philadelphia Eagles update: Eagles heading into SNF with a promising roster",
-          "Current Record: 2-7 (Active in NFC East)"
+          "Official Philadelphia Eagles update: Remembering LeSean McCoy's epic 2013 Snow Bowl performance",
+          "Current Record: 4-8 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and Makai Lemon.",
+        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and DeVonta Smith.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "phi-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "phi-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Eagles",
+        "PHI",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "phi",
+      "teamTag": "Eagles",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Philadelphia Eagles update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 4-8 (Active in NFC East)"
+        ],
+        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and DeVonta Smith.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "phi-news-50716959",
+      "title": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+      "summary": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+      "source": "ESPN",
+      "author": "Tim McManus",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1020/r1733590_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+      "tags": [
+        "Eagles",
+        "PHI",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "phi",
+      "teamTag": "Eagles",
+      "aiSummary": {
+        "executiveBrief": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+        "keyTakeaways": [
+          "Official Philadelphia Eagles update: Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+          "Current Record: 4-8 (Active in NFC East)"
+        ],
+        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and DeVonta Smith.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "phi-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Eagles",
+        "PHI",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "phi",
+      "teamTag": "Eagles",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Philadelphia Eagles update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 4-8 (Active in NFC East)"
+        ],
+        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and DeVonta Smith.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "phi-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Eagles",
         "PHI",
@@ -896,80 +950,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "phi",
       "teamTag": "Eagles",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Philadelphia Eagles update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 2-7 (Active in NFC East)"
+          "Official Philadelphia Eagles update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 4-8 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and Makai Lemon.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "phi-news-50535532",
-      "title": "The Steelers last won in Philadelphia in 1965. Can they top an Eagles team on 7-game losing streak?",
-      "summary": "— Perhaps the Steelers should have stayed attached at the hip pads with the Eagles — as they were when they merged for the 1943 season to form the Steagles — to avoid such an ignominious losing streak in Philadelphia.",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873076.png?templateId=espn.applewatch.awayhome.1",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873076",
-      "tags": [
-        "Eagles",
-        "PHI",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "phi",
-      "teamTag": "Eagles",
-      "aiSummary": {
-        "executiveBrief": "— Perhaps the Steelers should have stayed attached at the hip pads with the Eagles — as they were when they merged for the 1943 season to form the Steagles — to avoid such an ignominious losing streak in Philadelphia.",
-        "keyTakeaways": [
-          "Official Philadelphia Eagles update: The Steelers last won in Philadelphia in 1965. Can they top an Eagles team on 7-game losing streak?",
-          "Current Record: 2-7 (Active in NFC East)"
-        ],
-        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and Makai Lemon.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "phi-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Eagles",
-        "PHI",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "phi",
-      "teamTag": "Eagles",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Philadelphia Eagles update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 2-7 (Active in NFC East)"
-        ],
-        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and Makai Lemon.",
+        "fantasyImpact": "Monitor active Eagles depth chart led by Jalen Hurts and DeVonta Smith.",
         "urgency": "HIGH"
       }
     }
   ],
   "min": [
     {
-      "id": "min-news-50543714",
-      "title": "Vikings take on Mexico City",
-      "summary": "Kevin Seifert discusses what the Vikings must do to ensure a win over the 49ers.",
+      "id": "min-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_VIkings_NFL/dm_261120_VIkings_NFL.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50543714/vikings-take-mexico-city",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Vikings",
         "MIN",
@@ -979,24 +979,105 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "min",
       "teamTag": "Vikings",
       "aiSummary": {
-        "executiveBrief": "Kevin Seifert discusses what the Vikings must do to ensure a win over the 49ers.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Minnesota Vikings update: Vikings take on Mexico City",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Minnesota Vikings update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 9-3 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "min-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "min-news-50714764",
+      "title": "Have the Vikings fixed their offense?",
+      "summary": "Kevin Seifert highlights the Vikings offense in their win against the Panthers.",
+      "source": "ESPN",
+      "author": "ESPN NFL Desk",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_16x9_Vkings_IA/dm_261207_16x9_Vkings_IA.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714764/have-vikings-fixed-their-offense",
+      "tags": [
+        "Vikings",
+        "MIN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "min",
+      "teamTag": "Vikings",
+      "aiSummary": {
+        "executiveBrief": "Kevin Seifert highlights the Vikings offense in their win against the Panthers.",
+        "keyTakeaways": [
+          "Official Minnesota Vikings update: Have the Vikings fixed their offense?",
+          "Current Record: 9-3 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "min-news-50714648",
+      "title": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+      "summary": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+      "source": "ESPN",
+      "author": "ESPN NFL Desk",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_111448630_3780985/ss_20261207_111448630_3780985.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714648/why-michael-irvin-giving-justin-jefferson-all-credit-world",
+      "tags": [
+        "Vikings",
+        "MIN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "min",
+      "teamTag": "Vikings",
+      "aiSummary": {
+        "executiveBrief": "Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+        "keyTakeaways": [
+          "Official Minnesota Vikings update: Why Michael Irvin is giving Justin Jefferson 'all the credit in the world'",
+          "Current Record: 9-3 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "min-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Vikings",
+        "MIN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "min",
+      "teamTag": "Vikings",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Minnesota Vikings update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 9-3 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "min-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Vikings",
         "MIN",
@@ -1006,91 +1087,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "min",
       "teamTag": "Vikings",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Minnesota Vikings update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "min-news-50534274",
-      "title": "Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
-      "source": "ESPN",
-      "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748568_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50534274/week-11-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "tags": [
-        "Vikings",
-        "MIN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "min",
-      "teamTag": "Vikings",
-      "aiSummary": {
-        "executiveBrief": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
-        "keyTakeaways": [
-          "Official Minnesota Vikings update: Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-          "Current Record: 7-2 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "min-news-50541437",
-      "title": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-      "summary": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_104205853_3750973645/ss_20261120_104205853_3750973645.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50541437/why-stephen-picking-vikings-beat-49ers-snf",
-      "tags": [
-        "Vikings",
-        "MIN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "min",
-      "teamTag": "Vikings",
-      "aiSummary": {
-        "executiveBrief": "Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-        "keyTakeaways": [
-          "Official Minnesota Vikings update: Why Stephen A. is picking the Vikings to beat the 49ers on SNF",
-          "Current Record: 7-2 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "min-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
-      "source": "ESPN",
-      "author": "Aaron Schatz",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
-      "tags": [
-        "Vikings",
-        "MIN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "min",
-      "teamTag": "Vikings",
-      "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
-        "keyTakeaways": [
-          "Official Minnesota Vikings update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Minnesota Vikings update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 9-3 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Vikings depth chart led by Kyler Murray and Justin Jefferson.",
         "urgency": "HIGH"
@@ -1099,14 +1099,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "gb": [
     {
-      "id": "gb-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "gb-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Packers",
         "GB",
@@ -1116,24 +1116,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "gb",
       "teamTag": "Packers",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Green Bay Packers update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 6-4 (Active in NFC North)"
+          "Official Green Bay Packers update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 7-5 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "gb-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "gb-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Packers",
         "GB",
@@ -1143,78 +1143,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "gb",
       "teamTag": "Packers",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Green Bay Packers update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 6-4 (Active in NFC North)"
+          "Official Green Bay Packers update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 7-5 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "gb-news-50520404",
-      "title": "Midseason reports on every NFL team's offensive coordinator, playcaller",
-      "summary": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
-      "source": "ESPN",
-      "author": "NFL Nation",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1118/32_for_32_midseason_look_608x342.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50520404/nfl-offensive-coordinators-playcallers-midseason-report",
-      "tags": [
-        "Packers",
-        "GB",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "gb",
-      "teamTag": "Packers",
-      "aiSummary": {
-        "executiveBrief": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
-        "keyTakeaways": [
-          "Official Green Bay Packers update: Midseason reports on every NFL team's offensive coordinator, playcaller",
-          "Current Record: 6-4 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "gb-news-50513014",
-      "title": "Why Packers can't protect Jordan Love or rush successfully",
-      "summary": "The two-year demise of the Packers' offensive line began on March 10, 2025, and has no end in sight.",
-      "source": "ESPN",
-      "author": "Rob Demovsky",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/r1747221_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50513014/packers-jordan-love-sack-rushing-offensive-line",
-      "tags": [
-        "Packers",
-        "GB",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "gb",
-      "teamTag": "Packers",
-      "aiSummary": {
-        "executiveBrief": "The two-year demise of the Packers' offensive line began on March 10, 2025, and has no end in sight.",
-        "keyTakeaways": [
-          "Official Green Bay Packers update: Why Packers can't protect Jordan Love or rush successfully",
-          "Current Record: 6-4 (Active in NFC North)"
-        ],
-        "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "gb-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "gb-news-50709186",
+      "title": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "summary": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756663_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
       "tags": [
         "Packers",
         "GB",
@@ -1224,10 +1170,64 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "gb",
       "teamTag": "Packers",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
         "keyTakeaways": [
-          "Official Green Bay Packers update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 6-4 (Active in NFC North)"
+          "Official Green Bay Packers update: Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+          "Current Record: 7-5 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "gb-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "source": "ESPN",
+      "author": "ESPN",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "tags": [
+        "Packers",
+        "GB",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "gb",
+      "teamTag": "Packers",
+      "aiSummary": {
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+        "keyTakeaways": [
+          "Official Green Bay Packers update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 7-5 (Active in NFC North)"
+        ],
+        "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "gb-news-50703785",
+      "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
+      "source": "ESPN",
+      "author": "NFL Nation",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
+      "tags": [
+        "Packers",
+        "GB",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "gb",
+      "teamTag": "Packers",
+      "aiSummary": {
+        "executiveBrief": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
+        "keyTakeaways": [
+          "Official Green Bay Packers update: NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+          "Current Record: 7-5 (Active in NFC North)"
         ],
         "fantasyImpact": "Monitor active Packers depth chart led by Jordan Love and Christian Watson.",
         "urgency": "HIGH"
@@ -1236,14 +1236,68 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "hou": [
     {
-      "id": "hou-news-50542066",
-      "title": "C.J. Stroud on a heater",
-      "summary": "DJ BienAime discusses the Houston Texans' win over the Indianapolis Colts and how C.J. Stroud is just heating up.",
+      "id": "hou-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Texans",
+        "HOU",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "hou",
+      "teamTag": "Texans",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Houston Texans update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 5-7 (Active in AFC South)"
+        ],
+        "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "hou-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Texans",
+        "HOU",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "hou",
+      "teamTag": "Texans",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Houston Texans update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 5-7 (Active in AFC South)"
+        ],
+        "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "hou-news-50714459",
+      "title": "Should DeMeco Ryans take accountability for the Texans' loss?",
+      "summary": "DJ Bien-Aime details the postgame comments coming from the Texans' roster.",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_cj_stroud/dm_261120_cj_stroud.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542066/cj-stroud-heater",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_16x9_Texans_IA-_5/dm_261207_16x9_Texans_IA-_5.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714459/should-demeco-ryans-take-accountability-texans-loss",
       "tags": [
         "Texans",
         "HOU",
@@ -1253,24 +1307,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "hou",
       "teamTag": "Texans",
       "aiSummary": {
-        "executiveBrief": "DJ BienAime discusses the Houston Texans' win over the Indianapolis Colts and how C.J. Stroud is just heating up.",
+        "executiveBrief": "DJ Bien-Aime details the postgame comments coming from the Texans' roster.",
         "keyTakeaways": [
-          "Official Houston Texans update: C.J. Stroud on a heater",
-          "Current Record: 4-6 (Active in AFC South)"
+          "Official Houston Texans update: Should DeMeco Ryans take accountability for the Texans' loss?",
+          "Current Record: 5-7 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "hou-news-50541129",
-      "title": "Dan Orlovsky: C.J. Stroud is a top-5 AFC QB",
-      "summary": "Dan Orlovsky: C.J. Stroud is a top-5 AFC QB",
+      "id": "hou-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_095509046_3750937/ss_20261120_095509046_3750937.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50541129/cj-stroud-top-5-afc-qb",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Texans",
         "HOU",
@@ -1280,24 +1334,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "hou",
       "teamTag": "Texans",
       "aiSummary": {
-        "executiveBrief": "Dan Orlovsky: C.J. Stroud is a top-5 AFC QB",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Houston Texans update: Dan Orlovsky: C.J. Stroud is a top-5 AFC QB",
-          "Current Record: 4-6 (Active in AFC South)"
+          "Official Houston Texans update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 5-7 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "hou-news-40699880",
-      "title": "Fantasy buzz: Stroud has Houston fans over the moon, Colts continue to crumble",
-      "summary": "Adam Rank waxes nostalgic about Houston football and the reinvigorated C.J. Stroud.",
+      "id": "hou-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN Fantasy",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748502_576x324_16-9.jpg",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Texans",
         "HOU",
@@ -1307,64 +1361,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "hou",
       "teamTag": "Texans",
       "aiSummary": {
-        "executiveBrief": "Adam Rank waxes nostalgic about Houston football and the reinvigorated C.J. Stroud.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Houston Texans update: Fantasy buzz: Stroud has Houston fans over the moon, Colts continue to crumble",
-          "Current Record: 4-6 (Active in AFC South)"
-        ],
-        "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "hou-news-50538998",
-      "title": "C.J. Stroud stays in 'groove' with another 3-TD night in Texans' blowout of Colts",
-      "summary": "C.J. Stroud had his third straight game with at least three touchdown passes and led the Texans to their fourth win in six games Thursday night against the Colts.",
-      "source": "ESPN",
-      "author": "DJ Bien-Aime",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748445_2_600x400_3-2.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50538998/cj-stroud-stays-groove-texans-blowout-colts",
-      "tags": [
-        "Texans",
-        "HOU",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "hou",
-      "teamTag": "Texans",
-      "aiSummary": {
-        "executiveBrief": "C.J. Stroud had his third straight game with at least three touchdown passes and led the Texans to their fourth win in six games Thursday night against the Colts.",
-        "keyTakeaways": [
-          "Official Houston Texans update: C.J. Stroud stays in 'groove' with another 3-TD night in Texans' blowout of Colts",
-          "Current Record: 4-6 (Active in AFC South)"
-        ],
-        "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "hou-news-50536733",
-      "title": "C.J. Stroud, defense star as Texans get critical win over Colts on TNF",
-      "summary": "C.J. Stroud and a swarming defense helped Houston beat Indy on 'Thursday Night Football.'",
-      "source": "ESPN",
-      "author": "DJ BienAime and Stephen Holder",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748413_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50536733/texans-colts-thursday-night-football-cj-stroud-defense",
-      "tags": [
-        "Texans",
-        "HOU",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "hou",
-      "teamTag": "Texans",
-      "aiSummary": {
-        "executiveBrief": "C.J. Stroud and a swarming defense helped Houston beat Indy on 'Thursday Night Football.'",
-        "keyTakeaways": [
-          "Official Houston Texans update: C.J. Stroud, defense star as Texans get critical win over Colts on TNF",
-          "Current Record: 4-6 (Active in AFC South)"
+          "Official Houston Texans update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 5-7 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Texans depth chart led by C.J. Stroud and Nico Collins.",
         "urgency": "HIGH"
@@ -1373,14 +1373,68 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "wsh": [
     {
-      "id": "wsh-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "wsh-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Commanders",
+        "WSH",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "wsh",
+      "teamTag": "Commanders",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Washington Commanders update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 5-6 (Active in NFC East)"
+        ],
+        "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "wsh-news-50716323",
+      "title": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+      "summary": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
+      "source": "ESPN",
+      "author": "John Keim",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1206/r1756420_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+      "tags": [
+        "Commanders",
+        "WSH",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "wsh",
+      "teamTag": "Commanders",
+      "aiSummary": {
+        "executiveBrief": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
+        "keyTakeaways": [
+          "Official Washington Commanders update: Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+          "Current Record: 5-6 (Active in NFC East)"
+        ],
+        "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "wsh-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Commanders",
         "WSH",
@@ -1390,24 +1444,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "wsh",
       "teamTag": "Commanders",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official Washington Commanders update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 3-5 (Active in NFC East)"
+          "Official Washington Commanders update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 5-6 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "wsh-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "wsh-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Commanders",
         "WSH",
@@ -1417,24 +1471,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "wsh",
       "teamTag": "Commanders",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Washington Commanders update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 3-5 (Active in NFC East)"
+          "Official Washington Commanders update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 5-6 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "wsh-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "wsh-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Commanders",
         "WSH",
@@ -1444,64 +1498,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "wsh",
       "teamTag": "Commanders",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Washington Commanders update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 3-5 (Active in NFC East)"
-        ],
-        "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "wsh-news-50535562",
-      "title": "How will the Commanders blitz fare against Joe Burrow?",
-      "summary": "John Keim previews the Commanders matchup against the Bengals on Monday night.",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1119/dm_261119_16x9_Commanders_IA/dm_261119_16x9_Commanders_IA.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50535562/how-commanders-blitz-fare-joe-burrow",
-      "tags": [
-        "Commanders",
-        "WSH",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "wsh",
-      "teamTag": "Commanders",
-      "aiSummary": {
-        "executiveBrief": "John Keim previews the Commanders matchup against the Bengals on Monday night.",
-        "keyTakeaways": [
-          "Official Washington Commanders update: How will the Commanders blitz fare against Joe Burrow?",
-          "Current Record: 3-5 (Active in NFC East)"
-        ],
-        "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "wsh-news-50535323",
-      "title": "Washington Commanders unveil 'Beer Spear' ahead of 'Hail Raiser' debut on 'MNF'",
-      "summary": "The limited-edition collectible vessel can hold 16 ounces of beer, equipped with a gold spear at the end of it.",
-      "source": "ESPN",
-      "author": "ESPN staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748324_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50535323/washington-commanders-beer-spear",
-      "tags": [
-        "Commanders",
-        "WSH",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "wsh",
-      "teamTag": "Commanders",
-      "aiSummary": {
-        "executiveBrief": "The limited-edition collectible vessel can hold 16 ounces of beer, equipped with a gold spear at the end of it.",
-        "keyTakeaways": [
-          "Official Washington Commanders update: Washington Commanders unveil 'Beer Spear' ahead of 'Hail Raiser' debut on 'MNF'",
-          "Current Record: 3-5 (Active in NFC East)"
+          "Official Washington Commanders update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 5-6 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Commanders depth chart led by Jayden Daniels and Stefon Diggs.",
         "urgency": "HIGH"
@@ -1510,14 +1510,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "pit": [
     {
-      "id": "pit-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "pit-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Steelers",
         "PIT",
@@ -1527,24 +1527,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "pit",
       "teamTag": "Steelers",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Pittsburgh Steelers update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 6-3 (Active in AFC North)"
+          "Official Pittsburgh Steelers update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
-        "fantasyImpact": "Monitor active Steelers depth chart led by Aaron Rodgers and DK Metcalf.",
+        "fantasyImpact": "Monitor active Steelers depth chart led by Mason Rudolph and DK Metcalf.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "pit-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "pit-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Steelers",
         "PIT",
@@ -1554,24 +1554,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "pit",
       "teamTag": "Steelers",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Pittsburgh Steelers update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 6-3 (Active in AFC North)"
+          "Official Pittsburgh Steelers update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
-        "fantasyImpact": "Monitor active Steelers depth chart led by Aaron Rodgers and DK Metcalf.",
+        "fantasyImpact": "Monitor active Steelers depth chart led by Mason Rudolph and DK Metcalf.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "pit-news-50535532",
-      "title": "The Steelers last won in Philadelphia in 1965. Can they top an Eagles team on 7-game losing streak?",
-      "summary": "— Perhaps the Steelers should have stayed attached at the hip pads with the Eagles — as they were when they merged for the 1943 season to form the Steagles — to avoid such an ignominious losing streak in Philadelphia.",
+      "id": "pit-news-50714380",
+      "title": "Steelers back on top of division after win over Texans",
+      "summary": "Brooke Pryor recaps what the Steelers' win over the Texans means for their playoff chances.",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873076.png?templateId=espn.applewatch.awayhome.1",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873076",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_Steelers_back_on_top_of_division_after_win_over_Texans/dm_261207_Steelers_back_on_top_of_division_after_win_over_Texans.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714380/steelers-back-top-division-win-texans",
       "tags": [
         "Steelers",
         "PIT",
@@ -1581,24 +1581,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "pit",
       "teamTag": "Steelers",
       "aiSummary": {
-        "executiveBrief": "— Perhaps the Steelers should have stayed attached at the hip pads with the Eagles — as they were when they merged for the 1943 season to form the Steagles — to avoid such an ignominious losing streak in Philadelphia.",
+        "executiveBrief": "Brooke Pryor recaps what the Steelers' win over the Texans means for their playoff chances.",
         "keyTakeaways": [
-          "Official Pittsburgh Steelers update: The Steelers last won in Philadelphia in 1965. Can they top an Eagles team on 7-game losing streak?",
-          "Current Record: 6-3 (Active in AFC North)"
+          "Official Pittsburgh Steelers update: Steelers back on top of division after win over Texans",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
-        "fantasyImpact": "Monitor active Steelers depth chart led by Aaron Rodgers and DK Metcalf.",
+        "fantasyImpact": "Monitor active Steelers depth chart led by Mason Rudolph and DK Metcalf.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "pit-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "pit-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Steelers",
         "PIT",
@@ -1608,24 +1608,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "pit",
       "teamTag": "Steelers",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Pittsburgh Steelers update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 6-3 (Active in AFC North)"
+          "Official Pittsburgh Steelers update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
-        "fantasyImpact": "Monitor active Steelers depth chart led by Aaron Rodgers and DK Metcalf.",
+        "fantasyImpact": "Monitor active Steelers depth chart led by Mason Rudolph and DK Metcalf.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "pit-news-50532925",
-      "title": "Hall of Famer Jack Ham returning to broadcast booth after health scare",
-      "summary": "Hall of Fame linebacker and Penn State radio analyst Jack Ham will return to the broadcast booth on Saturday, just two weeks after suffering a medical emergency.",
+      "id": "pit-news-50713699",
+      "title": "Can Mason Rudolph lead the Steelers to the playoffs?",
+      "summary": "Can Mason Rudolph lead the Steelers to the playoffs? \n ",
       "source": "ESPN",
-      "author": "Adam Rittenberg",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2017/0408/r197865_600x400_3-2.jpg",
-      "url": "https://www.espn.com/college-football/story/_/id/50532925/jack-ham-returning-broadcast-booth-health-scare",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_084321685_3780933/ss_20261207_084321685_3780933.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50713699/can-mason-rudolph-lead-steelers-playoffs",
       "tags": [
         "Steelers",
         "PIT",
@@ -1635,26 +1635,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "pit",
       "teamTag": "Steelers",
       "aiSummary": {
-        "executiveBrief": "Hall of Fame linebacker and Penn State radio analyst Jack Ham will return to the broadcast booth on Saturday, just two weeks after suffering a medical emergency.",
+        "executiveBrief": "Can Mason Rudolph lead the Steelers to the playoffs? \n ",
         "keyTakeaways": [
-          "Official Pittsburgh Steelers update: Hall of Famer Jack Ham returning to broadcast booth after health scare",
-          "Current Record: 6-3 (Active in AFC North)"
+          "Official Pittsburgh Steelers update: Can Mason Rudolph lead the Steelers to the playoffs?",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
-        "fantasyImpact": "Monitor active Steelers depth chart led by Aaron Rodgers and DK Metcalf.",
+        "fantasyImpact": "Monitor active Steelers depth chart led by Mason Rudolph and DK Metcalf.",
         "urgency": "HIGH"
       }
     }
   ],
   "atl": [
     {
-      "id": "atl-news-50541233",
-      "title": "Falcons are in a familiar spot 👀",
-      "summary": "Marc Raimondi reports on how the Falcons are like 'Groundhog Dog' in terms of where they are compared to last season.",
+      "id": "atl-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_Falcons_are_in_a_familiar_spot614/dm_261120_Falcons_are_in_a_familiar_spot614.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50541233/falcons-familiar-spot",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Falcons",
         "ATL",
@@ -1664,24 +1664,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "atl",
       "teamTag": "Falcons",
       "aiSummary": {
-        "executiveBrief": "Marc Raimondi reports on how the Falcons are like 'Groundhog Dog' in terms of where they are compared to last season.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Atlanta Falcons update: Falcons are in a familiar spot 👀",
-          "Current Record: 3-7 (Active in NFC South)"
+          "Official Atlanta Falcons update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Falcons depth chart led by Michael Penix Jr. and Drake London.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "atl-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "atl-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Falcons",
         "ATL",
@@ -1691,24 +1691,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "atl",
       "teamTag": "Falcons",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official Atlanta Falcons update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 3-7 (Active in NFC South)"
+          "Official Atlanta Falcons update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Falcons depth chart led by Michael Penix Jr. and Drake London.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "atl-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "atl-news-50715286",
+      "title": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+      "summary": "Quarterback Michael Penix Jr. has been ruled out for the Falcons' Week 14 game at Cleveland because of an injury to his throwing shoulder.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Marc Raimondi",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756917_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
       "tags": [
         "Falcons",
         "ATL",
@@ -1718,24 +1718,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "atl",
       "teamTag": "Falcons",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Quarterback Michael Penix Jr. has been ruled out for the Falcons' Week 14 game at Cleveland because of an injury to his throwing shoulder.",
         "keyTakeaways": [
-          "Official Atlanta Falcons update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 3-7 (Active in NFC South)"
+          "Official Atlanta Falcons update: Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Falcons depth chart led by Michael Penix Jr. and Drake London.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "atl-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "atl-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Falcons",
         "ATL",
@@ -1745,24 +1745,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "atl",
       "teamTag": "Falcons",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Atlanta Falcons update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 3-7 (Active in NFC South)"
+          "Official Atlanta Falcons update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Falcons depth chart led by Michael Penix Jr. and Drake London.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "atl-news-50520404",
-      "title": "Midseason reports on every NFL team's offensive coordinator, playcaller",
-      "summary": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
+      "id": "atl-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "NFL Nation",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1118/32_for_32_midseason_look_608x342.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50520404/nfl-offensive-coordinators-playcallers-midseason-report",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Falcons",
         "ATL",
@@ -1772,10 +1772,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "atl",
       "teamTag": "Falcons",
       "aiSummary": {
-        "executiveBrief": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Atlanta Falcons update: Midseason reports on every NFL team's offensive coordinator, playcaller",
-          "Current Record: 3-7 (Active in NFC South)"
+          "Official Atlanta Falcons update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Falcons depth chart led by Michael Penix Jr. and Drake London.",
         "urgency": "HIGH"
@@ -1784,14 +1784,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "tb": [
     {
-      "id": "tb-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "tb-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Buccaneers",
         "TB",
@@ -1801,24 +1801,51 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "tb",
       "teamTag": "Buccaneers",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Tampa Bay Buccaneers update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official Tampa Bay Buccaneers update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 4-8 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Buccaneers depth chart led by Baker Mayfield and Emeka Egbuka.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "tb-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "tb-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Buccaneers",
+        "TB",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "tb",
+      "teamTag": "Buccaneers",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Tampa Bay Buccaneers update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 4-8 (Active in NFC South)"
+        ],
+        "fantasyImpact": "Monitor active Buccaneers depth chart led by Baker Mayfield and Emeka Egbuka.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "tb-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Buccaneers",
         "TB",
@@ -1828,24 +1855,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "tb",
       "teamTag": "Buccaneers",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Tampa Bay Buccaneers update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official Tampa Bay Buccaneers update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 4-8 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Buccaneers depth chart led by Baker Mayfield and Emeka Egbuka.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "tb-news-50534274",
-      "title": "Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
+      "id": "tb-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748568_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50534274/week-11-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Buccaneers",
         "TB",
@@ -1855,24 +1882,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "tb",
       "teamTag": "Buccaneers",
       "aiSummary": {
-        "executiveBrief": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Tampa Bay Buccaneers update: Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official Tampa Bay Buccaneers update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 4-8 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Buccaneers depth chart led by Baker Mayfield and Emeka Egbuka.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "tb-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "tb-news-50703785",
+      "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "NFL Nation",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "tags": [
         "Buccaneers",
         "TB",
@@ -1882,37 +1909,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "tb",
       "teamTag": "Buccaneers",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
         "keyTakeaways": [
-          "Official Tampa Bay Buccaneers update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 3-6 (Active in NFC South)"
-        ],
-        "fantasyImpact": "Monitor active Buccaneers depth chart led by Baker Mayfield and Emeka Egbuka.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "tb-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Buccaneers",
-        "TB",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "tb",
-      "teamTag": "Buccaneers",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Tampa Bay Buccaneers update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official Tampa Bay Buccaneers update: NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+          "Current Record: 4-8 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Buccaneers depth chart led by Baker Mayfield and Emeka Egbuka.",
         "urgency": "HIGH"
@@ -1921,14 +1921,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "chi": [
     {
-      "id": "chi-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "chi-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Bears",
         "CHI",
@@ -1938,24 +1938,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "chi",
       "teamTag": "Bears",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Chicago Bears update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Chicago Bears update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 10-2 (Active in NFC North)"
         ],
-        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Luther Burden III.",
+        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Rome Odunze.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "chi-news-50542720",
-      "title": "Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
-      "summary": "The Bears will be without nickel corner Kyler Gordon when they host the Saints, while running back Kyle Monangai, wide receiver Luther Burden III and defensive tackle Jeffery Simmons are expected to play.",
+      "id": "chi-news-50717005",
+      "title": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+      "summary": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
       "source": "ESPN",
       "author": "Courtney Cronin",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/1213/r1588944_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50542720/bears-rule-cb-kyler-gordon-vs-saints",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756758_600x400_3-2.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
       "tags": [
         "Bears",
         "CHI",
@@ -1965,24 +1965,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "chi",
       "teamTag": "Bears",
       "aiSummary": {
-        "executiveBrief": "The Bears will be without nickel corner Kyler Gordon when they host the Saints, while running back Kyle Monangai, wide receiver Luther Burden III and defensive tackle Jeffery Simmons are expected to play.",
+        "executiveBrief": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
         "keyTakeaways": [
-          "Official Chicago Bears update: Bears rule out CB Kyler Gordon; RB Kyle Monangai cleared to return",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Chicago Bears update: Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+          "Current Record: 10-2 (Active in NFC North)"
         ],
-        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Luther Burden III.",
+        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Rome Odunze.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "chi-news-50534274",
-      "title": "Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
+      "id": "chi-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748568_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50534274/week-11-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Bears",
         "CHI",
@@ -1992,24 +1992,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "chi",
       "teamTag": "Bears",
       "aiSummary": {
-        "executiveBrief": "Our experts dive into the odds and player props for Week 11 and offer their betting tips and favorite plays.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Chicago Bears update: Week 11 betting preview: Analysis, best bets, TD predictions for Sunday",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Chicago Bears update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 10-2 (Active in NFC North)"
         ],
-        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Luther Burden III.",
+        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Rome Odunze.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "chi-news-50541996",
-      "title": "Jeffery Simmons making an impact on Bears defense",
-      "summary": "Courtney Cronin breaks down Simmons' influence on the Bears since the trade, highlighting both his on-field production and his leadership in the locker room.",
+      "id": "chi-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_11-20_Bears_IA_Studio/dm_261120_11-20_Bears_IA_Studio.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50541996/jeffery-simmons-making-impact-bears-defense",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Bears",
         "CHI",
@@ -2019,24 +2019,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "chi",
       "teamTag": "Bears",
       "aiSummary": {
-        "executiveBrief": "Courtney Cronin breaks down Simmons' influence on the Bears since the trade, highlighting both his on-field production and his leadership in the locker room.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Chicago Bears update: Jeffery Simmons making an impact on Bears defense",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Chicago Bears update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 10-2 (Active in NFC North)"
         ],
-        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Luther Burden III.",
+        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Rome Odunze.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "chi-news-50536235",
-      "title": "Jeffery Simmons expects to play through knee injury",
-      "summary": "Courtney Cronin reports on Jeffery Simmons' availability for Sunday and the impact he's made on the Bears' defense.",
+      "id": "chi-news-50703785",
+      "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "NFL Nation",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1119/dm_261119_bears/dm_261119_bears.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50536235/jeffery-simmons-expects-play-knee-injury",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "tags": [
         "Bears",
         "CHI",
@@ -2046,26 +2046,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "chi",
       "teamTag": "Bears",
       "aiSummary": {
-        "executiveBrief": "Courtney Cronin reports on Jeffery Simmons' availability for Sunday and the impact he's made on the Bears' defense.",
+        "executiveBrief": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
         "keyTakeaways": [
-          "Official Chicago Bears update: Jeffery Simmons expects to play through knee injury",
-          "Current Record: 7-2 (Active in NFC North)"
+          "Official Chicago Bears update: NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+          "Current Record: 10-2 (Active in NFC North)"
         ],
-        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Luther Burden III.",
+        "fantasyImpact": "Monitor active Bears depth chart led by Caleb Williams and Rome Odunze.",
         "urgency": "HIGH"
       }
     }
   ],
   "dal": [
     {
-      "id": "dal-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "dal-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Cowboys",
         "DAL",
@@ -2075,24 +2075,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "dal",
       "teamTag": "Cowboys",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Dallas Cowboys update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 4-6 (Active in NFC East)"
+          "Official Dallas Cowboys update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 5-7 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Cowboys depth chart led by Dak Prescott and CeeDee Lamb.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "dal-news-50534234",
-      "title": "With Titans, Eagles up next, it's now or never for Cowboys",
-      "summary": "Thanks to the scuffling NFC East and a friendly schedule the next week, the Cowboys still have a playoff shot.",
+      "id": "dal-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Todd Archer",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748282_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50534234/cowboys-titans-eagles-nfc-east-thanksgiving",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Cowboys",
         "DAL",
@@ -2102,24 +2102,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "dal",
       "teamTag": "Cowboys",
       "aiSummary": {
-        "executiveBrief": "Thanks to the scuffling NFC East and a friendly schedule the next week, the Cowboys still have a playoff shot.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Dallas Cowboys update: With Titans, Eagles up next, it's now or never for Cowboys",
-          "Current Record: 4-6 (Active in NFC East)"
+          "Official Dallas Cowboys update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 5-7 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Cowboys depth chart led by Dak Prescott and CeeDee Lamb.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "dal-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "dal-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Cowboys",
         "DAL",
@@ -2129,24 +2129,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "dal",
       "teamTag": "Cowboys",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Dallas Cowboys update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 4-6 (Active in NFC East)"
+          "Official Dallas Cowboys update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 5-7 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Cowboys depth chart led by Dak Prescott and CeeDee Lamb.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "dal-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "dal-news-50673105",
+      "title": "Cowboys-Seahawks betting preview: Analysis and the best props to play",
+      "summary": "Odds, analysis and recommended plays to help you bet Monday night's Cowboys-Seahawks game.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "Matt Bowen",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756687_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
       "tags": [
         "Cowboys",
         "DAL",
@@ -2156,24 +2156,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "dal",
       "teamTag": "Cowboys",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Odds, analysis and recommended plays to help you bet Monday night's Cowboys-Seahawks game.",
         "keyTakeaways": [
-          "Official Dallas Cowboys update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 4-6 (Active in NFC East)"
+          "Official Dallas Cowboys update: Cowboys-Seahawks betting preview: Analysis and the best props to play",
+          "Current Record: 5-7 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Cowboys depth chart led by Dak Prescott and CeeDee Lamb.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "dal-news-50535173",
-      "title": "How Christian Parker is handling his demotion",
-      "summary": "Todd Archer breaks down Christian Parker's reaction to losing play calling duties.",
+      "id": "dal-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1119/dm_261119_Cowboys_Parker_IA/dm_261119_Cowboys_Parker_IA.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50535173/how-christian-parker-handling-demotion",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Cowboys",
         "DAL",
@@ -2183,10 +2183,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "dal",
       "teamTag": "Cowboys",
       "aiSummary": {
-        "executiveBrief": "Todd Archer breaks down Christian Parker's reaction to losing play calling duties.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Dallas Cowboys update: How Christian Parker is handling his demotion",
-          "Current Record: 4-6 (Active in NFC East)"
+          "Official Dallas Cowboys update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 5-7 (Active in NFC East)"
         ],
         "fantasyImpact": "Monitor active Cowboys depth chart led by Dak Prescott and CeeDee Lamb.",
         "urgency": "HIGH"
@@ -2195,14 +2195,68 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "cin": [
     {
-      "id": "cin-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "cin-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Bengals",
+        "CIN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "cin",
+      "teamTag": "Bengals",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Cincinnati Bengals update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 8-4 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "cin-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Bengals",
+        "CIN",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "cin",
+      "teamTag": "Bengals",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Cincinnati Bengals update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 8-4 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "cin-news-50709186",
+      "title": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "summary": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756663_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
       "tags": [
         "Bengals",
         "CIN",
@@ -2212,24 +2266,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "cin",
       "teamTag": "Bengals",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
         "keyTakeaways": [
-          "Official Cincinnati Bengals update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in AFC North)"
+          "Official Cincinnati Bengals update: Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "cin-news-50541578",
-      "title": "Why Stephen A. thinks 'special' Joe Burrow is the MVP front-runner",
-      "summary": "Why Stephen A. thinks 'special' Joe Burrow is the MVP front-runner",
+      "id": "cin-news-50714066",
+      "title": "Domonique Foxworth: Bengals' foundation is fragile",
+      "summary": "Domonique Foxworth: Bengals' foundation is fragile",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_110328687_3750993/ss_20261120_110328687_3750993.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50541578/why-stephen-thinks-special-joe-burrow-mvp-front-runner",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_094757503_3780953/ss_20261207_094757503_3780953.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714066/bengals-foundation-fragile",
       "tags": [
         "Bengals",
         "CIN",
@@ -2239,24 +2293,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "cin",
       "teamTag": "Bengals",
       "aiSummary": {
-        "executiveBrief": "Why Stephen A. thinks 'special' Joe Burrow is the MVP front-runner",
+        "executiveBrief": "Domonique Foxworth: Bengals' foundation is fragile",
         "keyTakeaways": [
-          "Official Cincinnati Bengals update: Why Stephen A. thinks 'special' Joe Burrow is the MVP front-runner",
-          "Current Record: 7-2 (Active in AFC North)"
+          "Official Cincinnati Bengals update: Domonique Foxworth: Bengals' foundation is fragile",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "cin-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "cin-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Bengals",
         "CIN",
@@ -2266,64 +2320,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "cin",
       "teamTag": "Bengals",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Cincinnati Bengals update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 7-2 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "cin-news-50536536",
-      "title": "Is Burrow's illness any cause for concern?",
-      "summary": "Ben Baby breaks down if Joe Burrow missing practice due to illness is a concern.",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1119/dm_261119_Bengals_Burrow_sick_IA/dm_261119_Bengals_Burrow_sick_IA.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50536536/is-burrow-illness-cause-concern",
-      "tags": [
-        "Bengals",
-        "CIN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "cin",
-      "teamTag": "Bengals",
-      "aiSummary": {
-        "executiveBrief": "Ben Baby breaks down if Joe Burrow missing practice due to illness is a concern.",
-        "keyTakeaways": [
-          "Official Cincinnati Bengals update: Is Burrow's illness any cause for concern?",
-          "Current Record: 7-2 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "cin-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-      "source": "ESPN",
-      "author": "Anthony Gharib",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
-      "tags": [
-        "Bengals",
-        "CIN",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "cin",
-      "teamTag": "Bengals",
-      "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-        "keyTakeaways": [
-          "Official Cincinnati Bengals update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 7-2 (Active in AFC North)"
+          "Official Cincinnati Bengals update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 8-4 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Bengals depth chart led by Joe Burrow and Ja'Marr Chase.",
         "urgency": "HIGH"
@@ -2332,14 +2332,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "nyj": [
     {
-      "id": "nyj-news-50541939",
-      "title": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-      "summary": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+      "id": "nyj-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1111/r1744598_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50541939/draft-buzz-mestemaker-spur-auction-no-1-pick",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Jets",
         "NYJ",
@@ -2349,24 +2349,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyj",
       "teamTag": "Jets",
       "aiSummary": {
-        "executiveBrief": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official New York Jets update: Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "Current Record: 2-8 (Active in AFC East)"
+          "Official New York Jets update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 4-8 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Jets depth chart led by Geno Smith and Garrett Wilson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyj-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "nyj-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Jets",
         "NYJ",
@@ -2376,24 +2376,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyj",
       "teamTag": "Jets",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official New York Jets update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 2-8 (Active in AFC East)"
+          "Official New York Jets update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 4-8 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Jets depth chart led by Geno Smith and Garrett Wilson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyj-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "nyj-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Jets",
         "NYJ",
@@ -2403,24 +2403,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyj",
       "teamTag": "Jets",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official New York Jets update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 2-8 (Active in AFC East)"
+          "Official New York Jets update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 4-8 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Jets depth chart led by Geno Smith and Garrett Wilson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyj-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "nyj-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Jets",
         "NYJ",
@@ -2430,24 +2430,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyj",
       "teamTag": "Jets",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official New York Jets update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 2-8 (Active in AFC East)"
+          "Official New York Jets update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 4-8 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Jets depth chart led by Geno Smith and Garrett Wilson.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyj-news-50535019",
-      "title": "Reeling Jets head to LA to face Chargers, who are coming off their first win of the season",
-      "summary": "— The New York Jets and Los Angeles Chargers are in the same predicament, but the conversation around the two teams could not be more different heading into their matchup on Sunday.",
+      "id": "nyj-news-50670168",
+      "title": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+      "summary": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Mel Kiper Jr., Jordan Reid, Field Yates, Ben Solak and NFL Nation reporters",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873074.png?templateId=espn.applewatch.awayhome.1",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873074",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0424/260430_nfl_jordan-reid-mock-draft_16x9_608x342.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
       "tags": [
         "Jets",
         "NYJ",
@@ -2457,10 +2457,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyj",
       "teamTag": "Jets",
       "aiSummary": {
-        "executiveBrief": "— The New York Jets and Los Angeles Chargers are in the same predicament, but the conversation around the two teams could not be more different heading into their matchup on Sunday.",
+        "executiveBrief": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
         "keyTakeaways": [
-          "Official New York Jets update: Reeling Jets head to LA to face Chargers, who are coming off their first win of the season",
-          "Current Record: 2-8 (Active in AFC East)"
+          "Official New York Jets update: 2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+          "Current Record: 4-8 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Jets depth chart led by Geno Smith and Garrett Wilson.",
         "urgency": "HIGH"
@@ -2469,14 +2469,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "mia": [
     {
-      "id": "mia-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "mia-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Dolphins",
         "MIA",
@@ -2486,24 +2486,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "mia",
       "teamTag": "Dolphins",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Miami Dolphins update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 1-8 (Active in AFC East)"
+          "Official Miami Dolphins update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 1-11 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Malik Washington.",
+        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Caleb Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "mia-news-50541939",
-      "title": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-      "summary": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+      "id": "mia-news-50716602",
+      "title": "Dolphins' offense could get a boost",
+      "summary": "Marcel Louis-Jacques reports on Malik Willis potentially returning next week and how their offense has sputtered in his absence.",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1111/r1744598_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50541939/draft-buzz-mestemaker-spur-auction-no-1-pick",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_Dolphins_offense_could_get_a_boost/dm_261207_Dolphins_offense_could_get_a_boost.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50716602/dolphins-offense-get-boost",
       "tags": [
         "Dolphins",
         "MIA",
@@ -2513,24 +2513,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "mia",
       "teamTag": "Dolphins",
       "aiSummary": {
-        "executiveBrief": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+        "executiveBrief": "Marcel Louis-Jacques reports on Malik Willis potentially returning next week and how their offense has sputtered in his absence.",
         "keyTakeaways": [
-          "Official Miami Dolphins update: Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "Current Record: 1-8 (Active in AFC East)"
+          "Official Miami Dolphins update: Dolphins' offense could get a boost",
+          "Current Record: 1-11 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Malik Washington.",
+        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Caleb Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "mia-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "mia-news-50714766",
+      "title": "Phins' 3rd-down struggles continue",
+      "summary": "Marcel Louis-Jacques reports on the 3rd-down struggles that have plagued the Dolphins.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_Phins_3rd_down_struggles_continue/dm_261207_Phins_3rd_down_struggles_continue.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714766/phins-3rd-struggles-continue",
       "tags": [
         "Dolphins",
         "MIA",
@@ -2540,24 +2540,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "mia",
       "teamTag": "Dolphins",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Marcel Louis-Jacques reports on the 3rd-down struggles that have plagued the Dolphins.",
         "keyTakeaways": [
-          "Official Miami Dolphins update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 1-8 (Active in AFC East)"
+          "Official Miami Dolphins update: Phins' 3rd-down struggles continue",
+          "Current Record: 1-11 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Malik Washington.",
+        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Caleb Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "mia-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "mia-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Dolphins",
         "MIA",
@@ -2567,24 +2567,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "mia",
       "teamTag": "Dolphins",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Miami Dolphins update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 1-8 (Active in AFC East)"
+          "Official Miami Dolphins update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 1-11 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Malik Washington.",
+        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Caleb Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "mia-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "mia-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Dolphins",
         "MIA",
@@ -2594,26 +2594,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "mia",
       "teamTag": "Dolphins",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Miami Dolphins update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 1-8 (Active in AFC East)"
+          "Official Miami Dolphins update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 1-11 (Active in AFC East)"
         ],
-        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Malik Washington.",
+        "fantasyImpact": "Monitor active Dolphins depth chart led by Malik Willis and Caleb Douglas.",
         "urgency": "HIGH"
       }
     }
   ],
   "sea": [
     {
-      "id": "sea-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "sea-news-50717933",
+      "title": "Swagu's 'Super Catch' sends fan to the Super Bowl",
+      "summary": "Swagu's 'Super Catch' sends fan to the Super Bowl",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_195706093_3781608/ss_20261207_195706093_3781608.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50717933/swagu-super-catch-sends-fan-super-bowl",
       "tags": [
         "Seahawks",
         "SEA",
@@ -2623,24 +2623,78 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sea",
       "teamTag": "Seahawks",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Swagu's 'Super Catch' sends fan to the Super Bowl",
         "keyTakeaways": [
-          "Official Seattle Seahawks update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Seattle Seahawks update: Swagu's 'Super Catch' sends fan to the Super Bowl",
+          "Current Record: 6-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "sea-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "sea-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Seahawks",
+        "SEA",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "sea",
+      "teamTag": "Seahawks",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Seattle Seahawks update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 6-5 (Active in NFC West)"
+        ],
+        "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "sea-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Seahawks",
+        "SEA",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "sea",
+      "teamTag": "Seahawks",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Seattle Seahawks update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 6-5 (Active in NFC West)"
+        ],
+        "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "sea-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Seahawks",
         "SEA",
@@ -2650,24 +2704,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sea",
       "teamTag": "Seahawks",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Seattle Seahawks update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Seattle Seahawks update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 6-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "sea-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "sea-news-50673105",
+      "title": "Cowboys-Seahawks betting preview: Analysis and the best props to play",
+      "summary": "Odds, analysis and recommended plays to help you bet Monday night's Cowboys-Seahawks game.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Matt Bowen",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756687_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
       "tags": [
         "Seahawks",
         "SEA",
@@ -2677,64 +2731,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "sea",
       "teamTag": "Seahawks",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Odds, analysis and recommended plays to help you bet Monday night's Cowboys-Seahawks game.",
         "keyTakeaways": [
-          "Official Seattle Seahawks update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 6-4 (Active in NFC West)"
-        ],
-        "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "sea-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Seahawks",
-        "SEA",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "sea",
-      "teamTag": "Seahawks",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Seattle Seahawks update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 6-4 (Active in NFC West)"
-        ],
-        "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "sea-news-50520404",
-      "title": "Midseason reports on every NFL team's offensive coordinator, playcaller",
-      "summary": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
-      "source": "ESPN",
-      "author": "NFL Nation",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1118/32_for_32_midseason_look_608x342.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50520404/nfl-offensive-coordinators-playcallers-midseason-report",
-      "tags": [
-        "Seahawks",
-        "SEA",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "sea",
-      "teamTag": "Seahawks",
-      "aiSummary": {
-        "executiveBrief": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
-        "keyTakeaways": [
-          "Official Seattle Seahawks update: Midseason reports on every NFL team's offensive coordinator, playcaller",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Seattle Seahawks update: Cowboys-Seahawks betting preview: Analysis and the best props to play",
+          "Current Record: 6-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Seahawks depth chart led by Sam Darnold and Jaxon Smith-Njigba.",
         "urgency": "HIGH"
@@ -2743,14 +2743,41 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "lac": [
     {
-      "id": "lac-news-50541939",
-      "title": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-      "summary": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+      "id": "lac-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Chargers",
+        "LAC",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "lac",
+      "teamTag": "Chargers",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Los Angeles Chargers update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 1-11 (Active in AFC West)"
+        ],
+        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Ladd McConkey.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "lac-news-50715134",
+      "title": "Darius Butler shocked at how things played out with Mike McDaniel as Chargers OC",
+      "summary": "Darius Butler shocked at how things played out with Mike McDaniel as Chargers OC",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1111/r1744598_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50541939/draft-buzz-mestemaker-spur-auction-no-1-pick",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_123802424_3781053/ss_20261207_123802424_3781053.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50715134/darius-butler-shocked-how-things-played-mike-mcdaniel-chargers-oc",
       "tags": [
         "Chargers",
         "LAC",
@@ -2760,24 +2787,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lac",
       "teamTag": "Chargers",
       "aiSummary": {
-        "executiveBrief": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+        "executiveBrief": "Darius Butler shocked at how things played out with Mike McDaniel as Chargers OC",
         "keyTakeaways": [
-          "Official Los Angeles Chargers update: Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "Current Record: 1-8 (Active in AFC West)"
+          "Official Los Angeles Chargers update: Darius Butler shocked at how things played out with Mike McDaniel as Chargers OC",
+          "Current Record: 1-11 (Active in AFC West)"
         ],
-        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Tre' Harris.",
+        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Ladd McConkey.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lac-news-40699880",
-      "title": "Fantasy buzz: Stroud has Houston fans over the moon, Colts continue to crumble",
-      "summary": "Adam Rank waxes nostalgic about Houston football and the reinvigorated C.J. Stroud.",
+      "id": "lac-news-50714954",
+      "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
+      "summary": "The Chargers have fired offensive coordinator Mike McDaniel, the team announced Monday.",
       "source": "ESPN",
-      "author": "ESPN Fantasy",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1120/r1748502_576x324_16-9.jpg",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756900_1184x789_3-2.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
       "tags": [
         "Chargers",
         "LAC",
@@ -2787,24 +2814,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lac",
       "teamTag": "Chargers",
       "aiSummary": {
-        "executiveBrief": "Adam Rank waxes nostalgic about Houston football and the reinvigorated C.J. Stroud.",
+        "executiveBrief": "The Chargers have fired offensive coordinator Mike McDaniel, the team announced Monday.",
         "keyTakeaways": [
-          "Official Los Angeles Chargers update: Fantasy buzz: Stroud has Houston fans over the moon, Colts continue to crumble",
-          "Current Record: 1-8 (Active in AFC West)"
+          "Official Los Angeles Chargers update: Woeful Chargers fire OC Mike McDaniel amid first season with team",
+          "Current Record: 1-11 (Active in AFC West)"
         ],
-        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Tre' Harris.",
+        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Ladd McConkey.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lac-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "lac-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Chargers",
         "LAC",
@@ -2814,24 +2841,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lac",
       "teamTag": "Chargers",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Los Angeles Chargers update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 1-8 (Active in AFC West)"
+          "Official Los Angeles Chargers update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 1-11 (Active in AFC West)"
         ],
-        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Tre' Harris.",
+        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Ladd McConkey.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lac-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "lac-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Chargers",
         "LAC",
@@ -2841,53 +2868,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lac",
       "teamTag": "Chargers",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Los Angeles Chargers update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 1-8 (Active in AFC West)"
+          "Official Los Angeles Chargers update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 1-11 (Active in AFC West)"
         ],
-        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Tre' Harris.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "lac-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Chargers",
-        "LAC",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "lac",
-      "teamTag": "Chargers",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Los Angeles Chargers update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 1-8 (Active in AFC West)"
-        ],
-        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Tre' Harris.",
+        "fantasyImpact": "Monitor active Chargers depth chart led by Justin Herbert and Ladd McConkey.",
         "urgency": "HIGH"
       }
     }
   ],
   "lar": [
     {
-      "id": "lar-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "lar-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Rams",
         "LAR",
@@ -2897,51 +2897,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lar",
       "teamTag": "Rams",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Los Angeles Rams update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Los Angeles Rams update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 7-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Rams depth chart led by Matthew Stafford and Puka Nacua.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lar-news-50542115",
-      "title": "Rapoport: Rams expect Puka to be out for season after knee surgery",
-      "summary": "Rapoport: Rams expect Puka to be out for season after knee surgery",
-      "source": "ESPN",
-      "author": "ESPN NFL Desk",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_123613162_3751092/ss_20261120_123613162_3751092.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542115/rams-expect-puka-for-season-knee-surgery",
-      "tags": [
-        "Rams",
-        "LAR",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "lar",
-      "teamTag": "Rams",
-      "aiSummary": {
-        "executiveBrief": "Rapoport: Rams expect Puka to be out for season after knee surgery",
-        "keyTakeaways": [
-          "Official Los Angeles Rams update: Rapoport: Rams expect Puka to be out for season after knee surgery",
-          "Current Record: 6-4 (Active in NFC West)"
-        ],
-        "fantasyImpact": "Monitor active Rams depth chart led by Matthew Stafford and Puka Nacua.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "lar-news-50542028",
-      "title": "Rams' Puka Nacua has MCL surgery, likely done for regular season",
-      "summary": "Rams WR Puka Nacua, who is serving a three-game suspension while on IR, had surgery on his MCL and likely will miss at least the rest of the regular season.",
+      "id": "lar-news-50715337",
+      "title": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
+      "summary": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
       "source": "ESPN",
       "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/0922/r1720500_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50542028/rams-puka-nacua-needs-mcl-surgery-likely-done-season",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1204/r1755670_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
       "tags": [
         "Rams",
         "LAR",
@@ -2951,24 +2924,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lar",
       "teamTag": "Rams",
       "aiSummary": {
-        "executiveBrief": "Rams WR Puka Nacua, who is serving a three-game suspension while on IR, had surgery on his MCL and likely will miss at least the rest of the regular season.",
+        "executiveBrief": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
         "keyTakeaways": [
-          "Official Los Angeles Rams update: Rams' Puka Nacua has MCL surgery, likely done for regular season",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Los Angeles Rams update: Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
+          "Current Record: 7-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Rams depth chart led by Matthew Stafford and Puka Nacua.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lar-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "lar-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Rams",
         "LAR",
@@ -2978,24 +2951,51 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lar",
       "teamTag": "Rams",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Los Angeles Rams update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Los Angeles Rams update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 7-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Rams depth chart led by Matthew Stafford and Puka Nacua.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lar-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "lar-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "source": "ESPN",
+      "author": "ESPN",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "tags": [
+        "Rams",
+        "LAR",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "lar",
+      "teamTag": "Rams",
+      "aiSummary": {
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+        "keyTakeaways": [
+          "Official Los Angeles Rams update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 7-5 (Active in NFC West)"
+        ],
+        "fantasyImpact": "Monitor active Rams depth chart led by Matthew Stafford and Puka Nacua.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "lar-news-50656912",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "source": "ESPN",
       "author": "Anthony Gharib",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
       "tags": [
         "Rams",
         "LAR",
@@ -3005,10 +3005,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lar",
       "teamTag": "Rams",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
         "keyTakeaways": [
-          "Official Los Angeles Rams update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 6-4 (Active in NFC West)"
+          "Official Los Angeles Rams update: NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "Current Record: 7-5 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Rams depth chart led by Matthew Stafford and Puka Nacua.",
         "urgency": "HIGH"
@@ -3017,14 +3017,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "ind": [
     {
-      "id": "ind-news-50542311",
-      "title": "Shane Steichen announces Daniel Jones' release from Colts",
-      "summary": "Shane Steichen announces Daniel Jones' release from Colts",
+      "id": "ind-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_131708172_3751128/ss_20261120_131708172_3751128.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542311/shane-steichen-announces-daniel-jones-release-colts",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Colts",
         "IND",
@@ -3034,24 +3034,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ind",
       "teamTag": "Colts",
       "aiSummary": {
-        "executiveBrief": "Shane Steichen announces Daniel Jones' release from Colts",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Indianapolis Colts update: Shane Steichen announces Daniel Jones' release from Colts",
-          "Current Record: 3-8 (Active in AFC South)"
+          "Official Indianapolis Colts update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 3-9 (Active in AFC South)"
         ],
-        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Alec Pierce.",
+        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Tyler Warren.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ind-news-50542310",
-      "title": "Schefter on Daniel Jones’ release: Colts ‘could’ve and should’ve traded him’",
-      "summary": "Schefter on Daniel Jones’ release: Colts ‘could’ve and should’ve traded him’",
+      "id": "ind-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_131705160_3751127806/ss_20261120_131705160_3751127806.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542310/colts-couldve-shouldve-traded-him",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Colts",
         "IND",
@@ -3061,24 +3061,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ind",
       "teamTag": "Colts",
       "aiSummary": {
-        "executiveBrief": "Schefter on Daniel Jones’ release: Colts ‘could’ve and should’ve traded him’",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official Indianapolis Colts update: Schefter on Daniel Jones’ release: Colts ‘could’ve and should’ve traded him’",
-          "Current Record: 3-8 (Active in AFC South)"
+          "Official Indianapolis Colts update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 3-9 (Active in AFC South)"
         ],
-        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Alec Pierce.",
+        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Tyler Warren.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ind-news-50542293",
-      "title": "Colts release QB Daniel Jones, turn to Anthony Richardson Sr. for next start",
-      "summary": "The Colts have released quarterback Daniel Jones and are turning to Anthony Richardson Sr. to start going forward, coach Shane Steichen announced.",
+      "id": "ind-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1101/r1739815_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50542293/colts-release-qb-daniel-jones-blowout-loss-texans",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Colts",
         "IND",
@@ -3088,24 +3088,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ind",
       "teamTag": "Colts",
       "aiSummary": {
-        "executiveBrief": "The Colts have released quarterback Daniel Jones and are turning to Anthony Richardson Sr. to start going forward, coach Shane Steichen announced.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Indianapolis Colts update: Colts release QB Daniel Jones, turn to Anthony Richardson Sr. for next start",
-          "Current Record: 3-8 (Active in AFC South)"
+          "Official Indianapolis Colts update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 3-9 (Active in AFC South)"
         ],
-        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Alec Pierce.",
+        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Tyler Warren.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ind-news-50542056",
-      "title": "Colts dismantled by the Texans",
-      "summary": "Stephen Holder breaks down the Colts' struggles against the Texans.",
+      "id": "ind-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_Colts/dm_261120_Colts.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542056/colts-dismantled-texans",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Colts",
         "IND",
@@ -3115,24 +3115,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ind",
       "teamTag": "Colts",
       "aiSummary": {
-        "executiveBrief": "Stephen Holder breaks down the Colts' struggles against the Texans.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Indianapolis Colts update: Colts dismantled by the Texans",
-          "Current Record: 3-8 (Active in AFC South)"
+          "Official Indianapolis Colts update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 3-9 (Active in AFC South)"
         ],
-        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Alec Pierce.",
+        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Tyler Warren.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ind-news-50542049",
-      "title": "Pat McAfee sees no hope for Colts' future",
-      "summary": "Pat McAfee sees no hope for Colts' future",
+      "id": "ind-news-50656912",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Anthony Gharib",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_122438893_3751081/ss_20261120_122438893_3751081.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542049/pat-mcafee-sees-no-hope-colts-future",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
       "tags": [
         "Colts",
         "IND",
@@ -3142,26 +3142,26 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ind",
       "teamTag": "Colts",
       "aiSummary": {
-        "executiveBrief": "Pat McAfee sees no hope for Colts' future",
+        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
         "keyTakeaways": [
-          "Official Indianapolis Colts update: Pat McAfee sees no hope for Colts' future",
-          "Current Record: 3-8 (Active in AFC South)"
+          "Official Indianapolis Colts update: NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "Current Record: 3-9 (Active in AFC South)"
         ],
-        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Alec Pierce.",
+        "fantasyImpact": "Monitor active Colts depth chart led by Anthony Richardson Sr. and Tyler Warren.",
         "urgency": "HIGH"
       }
     }
   ],
   "ari": [
     {
-      "id": "ari-news-50541939",
-      "title": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-      "summary": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+      "id": "ari-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1111/r1744598_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50541939/draft-buzz-mestemaker-spur-auction-no-1-pick",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Cardinals",
         "ARI",
@@ -3171,24 +3171,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ari",
       "teamTag": "Cardinals",
       "aiSummary": {
-        "executiveBrief": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Arizona Cardinals update: Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "Current Record: 3-7 (Active in NFC West)"
+          "Official Arizona Cardinals update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 4-9 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Cardinals depth chart led by Carson Beck and Trey McBride.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ari-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "ari-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Cardinals",
         "ARI",
@@ -3198,24 +3198,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ari",
       "teamTag": "Cardinals",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official Arizona Cardinals update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 3-7 (Active in NFC West)"
+          "Official Arizona Cardinals update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 4-9 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Cardinals depth chart led by Carson Beck and Trey McBride.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ari-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "ari-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Cardinals",
         "ARI",
@@ -3225,24 +3225,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ari",
       "teamTag": "Cardinals",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Arizona Cardinals update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 3-7 (Active in NFC West)"
+          "Official Arizona Cardinals update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 4-9 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Cardinals depth chart led by Carson Beck and Trey McBride.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ari-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "ari-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Cardinals",
         "ARI",
@@ -3252,24 +3252,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ari",
       "teamTag": "Cardinals",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Arizona Cardinals update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 3-7 (Active in NFC West)"
+          "Official Arizona Cardinals update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 4-9 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Cardinals depth chart led by Carson Beck and Trey McBride.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ari-news-50532863",
-      "title": "Chiefs are flying high but can ill afford to overlook the lowly Cardinals when they meet Sunday",
-      "summary": "— If ever there was a time for an NFL team to overlook somebody, it just might be Sunday afternoon at Arrowhead Stadium, where the Kansas City Chiefs will continue their pursuit of another AFC West title against the injured, downtrodden Arizona...",
+      "id": "ari-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873067.png?templateId=espn.applewatch.awayhome.1",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873067",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Cardinals",
         "ARI",
@@ -3279,10 +3279,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ari",
       "teamTag": "Cardinals",
       "aiSummary": {
-        "executiveBrief": "— If ever there was a time for an NFL team to overlook somebody, it just might be Sunday afternoon at Arrowhead Stadium, where the Kansas City Chiefs will continue their pursuit of another AFC West title against the injured, downtrodden Arizona...",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Arizona Cardinals update: Chiefs are flying high but can ill afford to overlook the lowly Cardinals when they meet Sunday",
-          "Current Record: 3-7 (Active in NFC West)"
+          "Official Arizona Cardinals update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 4-9 (Active in NFC West)"
         ],
         "fantasyImpact": "Monitor active Cardinals depth chart led by Carson Beck and Trey McBride.",
         "urgency": "HIGH"
@@ -3291,14 +3291,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "no": [
     {
-      "id": "no-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "no-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Saints",
         "NO",
@@ -3308,24 +3308,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "no",
       "teamTag": "Saints",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official New Orleans Saints update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official New Orleans Saints update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Saints depth chart led by Tyler Shough and Chris Olave.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "no-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "no-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Saints",
         "NO",
@@ -3335,24 +3335,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "no",
       "teamTag": "Saints",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official New Orleans Saints update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official New Orleans Saints update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Saints depth chart led by Tyler Shough and Chris Olave.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "no-news-50535568",
-      "title": "Justin Reid requests his release from the team",
-      "summary": "Katherine Terrell explains the Saints reaction to safety Justin Reid's request to be released.",
+      "id": "no-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1119/dm_261119_Saints_Reid_IA/dm_261119_Saints_Reid_IA.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50535568/justin-reid-requests-release-team",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Saints",
         "NO",
@@ -3362,24 +3362,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "no",
       "teamTag": "Saints",
       "aiSummary": {
-        "executiveBrief": "Katherine Terrell explains the Saints reaction to safety Justin Reid's request to be released.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official New Orleans Saints update: Justin Reid requests his release from the team",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official New Orleans Saints update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Saints depth chart led by Tyler Shough and Chris Olave.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "no-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "no-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Saints",
         "NO",
@@ -3389,24 +3389,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "no",
       "teamTag": "Saints",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official New Orleans Saints update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official New Orleans Saints update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Saints depth chart led by Tyler Shough and Chris Olave.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "no-news-50534340",
-      "title": "Saints, Justin Reid 'working through' potential release",
-      "summary": "Saints and safety Justin Reid are \"working through some things\" regarding the veteran safety's potential release, defensive coordinator Brandon Staley said Thursday.",
+      "id": "no-news-50703785",
+      "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
       "source": "ESPN",
-      "author": "Katherine Terrell",
+      "author": "NFL Nation",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1025/r1735922_2_600x400_3-2.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50534340/saints-justin-reid-working-potential-release",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "tags": [
         "Saints",
         "NO",
@@ -3416,10 +3416,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "no",
       "teamTag": "Saints",
       "aiSummary": {
-        "executiveBrief": "Saints and safety Justin Reid are \"working through some things\" regarding the veteran safety's potential release, defensive coordinator Brandon Staley said Thursday.",
+        "executiveBrief": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
         "keyTakeaways": [
-          "Official New Orleans Saints update: Saints, Justin Reid 'working through' potential release",
-          "Current Record: 3-6 (Active in NFC South)"
+          "Official New Orleans Saints update: NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+          "Current Record: 3-9 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Saints depth chart led by Tyler Shough and Chris Olave.",
         "urgency": "HIGH"
@@ -3428,14 +3428,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "lv": [
     {
-      "id": "lv-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "lv-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Raiders",
         "LV",
@@ -3445,24 +3445,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lv",
       "teamTag": "Raiders",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Las Vegas Raiders update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 4-6 (Active in AFC West)"
+          "Official Las Vegas Raiders update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 5-7 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Raiders depth chart led by Fernando Mendoza and Brock Bowers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lv-news-50543720",
-      "title": "Raiders TE Brock Bowers (ankle, quad) listed as questionable",
-      "summary": "Las Vegas Raiders tight end Brock Bowers (ankle/quad) is questionable for Sunday's divisional matchup against the Denver Broncos, coach Klint Kubiak said Friday.",
+      "id": "lv-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Ryan McFadden",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/0806/r1698471_600x400_3-2.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50543720/raiders-te-brock-bowers-ankle-quad-listed-questionable",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Raiders",
         "LV",
@@ -3472,24 +3472,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lv",
       "teamTag": "Raiders",
       "aiSummary": {
-        "executiveBrief": "Las Vegas Raiders tight end Brock Bowers (ankle/quad) is questionable for Sunday's divisional matchup against the Denver Broncos, coach Klint Kubiak said Friday.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Las Vegas Raiders update: Raiders TE Brock Bowers (ankle, quad) listed as questionable",
-          "Current Record: 4-6 (Active in AFC West)"
+          "Official Las Vegas Raiders update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 5-7 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Raiders depth chart led by Fernando Mendoza and Brock Bowers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lv-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "lv-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Raiders",
         "LV",
@@ -3499,24 +3499,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lv",
       "teamTag": "Raiders",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Las Vegas Raiders update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 4-6 (Active in AFC West)"
+          "Official Las Vegas Raiders update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 5-7 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Raiders depth chart led by Fernando Mendoza and Brock Bowers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lv-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "lv-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Raiders",
         "LV",
@@ -3526,24 +3526,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lv",
       "teamTag": "Raiders",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Las Vegas Raiders update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 4-6 (Active in AFC West)"
+          "Official Las Vegas Raiders update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 5-7 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Raiders depth chart led by Fernando Mendoza and Brock Bowers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "lv-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "lv-news-50656912",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Anthony Gharib",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
       "tags": [
         "Raiders",
         "LV",
@@ -3553,10 +3553,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "lv",
       "teamTag": "Raiders",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
         "keyTakeaways": [
-          "Official Las Vegas Raiders update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 4-6 (Active in AFC West)"
+          "Official Las Vegas Raiders update: NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+          "Current Record: 5-7 (Active in AFC West)"
         ],
         "fantasyImpact": "Monitor active Raiders depth chart led by Fernando Mendoza and Brock Bowers.",
         "urgency": "HIGH"
@@ -3565,14 +3565,41 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "jax": [
     {
-      "id": "jax-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "jax-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Jaguars",
+        "JAX",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "jax",
+      "teamTag": "Jaguars",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Jacksonville Jaguars update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 8-4 (Active in AFC South)"
+        ],
+        "fantasyImpact": "Monitor active Jaguars depth chart led by Trevor Lawrence and Parker Washington.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "jax-news-39908218",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1102/sports_betting_scandal_v2_1296x729.png",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
       "tags": [
         "Jaguars",
         "JAX",
@@ -3582,51 +3609,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "jax",
       "teamTag": "Jaguars",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
         "keyTakeaways": [
-          "Official Jacksonville Jaguars update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 7-2 (Active in AFC South)"
+          "Official Jacksonville Jaguars update: Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+          "Current Record: 8-4 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Jaguars depth chart led by Trevor Lawrence and Parker Washington.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "jax-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-      "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
-      "tags": [
-        "Jaguars",
-        "JAX",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "jax",
-      "teamTag": "Jaguars",
-      "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-        "keyTakeaways": [
-          "Official Jacksonville Jaguars update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 7-2 (Active in AFC South)"
-        ],
-        "fantasyImpact": "Monitor active Jaguars depth chart led by Trevor Lawrence and Parker Washington.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "jax-news-50535497",
-      "title": "How Bhayshul Tuten became the clear No. 1 running back for the Jaguars",
-      "summary": "After a lackluster rookie season, Tuten ranks 14th in NFL in rushing yards entering Sunday's game against the Giants.",
+      "id": "jax-news-50711708",
+      "title": "Are the Jaguars crumbling? Why the next three weeks could be critical",
+      "summary": "Jacksonville still has a strong lead in the AFC South, but poor play and tough opponents ahead complicate things for the injured squad.",
       "source": "ESPN",
       "author": "Michael DiRocco",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748310_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50535497/jacksonville-jaguars-bhayshul-tuten-rb-stats-fantasy",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756754_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50711708/jacksonville-jaguars-playoffs-afc-south-lead-week-13",
       "tags": [
         "Jaguars",
         "JAX",
@@ -3636,24 +3636,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "jax",
       "teamTag": "Jaguars",
       "aiSummary": {
-        "executiveBrief": "After a lackluster rookie season, Tuten ranks 14th in NFL in rushing yards entering Sunday's game against the Giants.",
+        "executiveBrief": "Jacksonville still has a strong lead in the AFC South, but poor play and tough opponents ahead complicate things for the injured squad.",
         "keyTakeaways": [
-          "Official Jacksonville Jaguars update: How Bhayshul Tuten became the clear No. 1 running back for the Jaguars",
-          "Current Record: 7-2 (Active in AFC South)"
+          "Official Jacksonville Jaguars update: Are the Jaguars crumbling? Why the next three weeks could be critical",
+          "Current Record: 8-4 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Jaguars depth chart led by Trevor Lawrence and Parker Washington.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "jax-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "jax-news-50714612",
+      "title": "RB J.K. Dobbins signs one-year deal with Jaguars",
+      "summary": "The Jaguars signed running back J.K. Dobbins to a one-year contract.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1124/r1750794_1296x729_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
       "tags": [
         "Jaguars",
         "JAX",
@@ -3663,24 +3663,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "jax",
       "teamTag": "Jaguars",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "The Jaguars signed running back J.K. Dobbins to a one-year contract.",
         "keyTakeaways": [
-          "Official Jacksonville Jaguars update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 7-2 (Active in AFC South)"
+          "Official Jacksonville Jaguars update: RB J.K. Dobbins signs one-year deal with Jaguars",
+          "Current Record: 8-4 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Jaguars depth chart led by Trevor Lawrence and Parker Washington.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "jax-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "jax-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Jaguars",
         "JAX",
@@ -3690,10 +3690,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "jax",
       "teamTag": "Jaguars",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Jacksonville Jaguars update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 7-2 (Active in AFC South)"
+          "Official Jacksonville Jaguars update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 8-4 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Jaguars depth chart led by Trevor Lawrence and Parker Washington.",
         "urgency": "HIGH"
@@ -3702,14 +3702,95 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "cle": [
     {
-      "id": "cle-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "cle-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Browns",
+        "CLE",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "cle",
+      "teamTag": "Browns",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Cleveland Browns update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 7-5 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "cle-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Browns",
+        "CLE",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "cle",
+      "teamTag": "Browns",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Cleveland Browns update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 7-5 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "cle-news-50714410",
+      "title": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+      "summary": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+      "source": "ESPN",
+      "author": "ESPN NFL Desk",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_102719838_3780968/ss_20261207_102719838_3780968.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714410/stephen-full-praise-shedeur-sanders-todd-monken",
+      "tags": [
+        "Browns",
+        "CLE",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "cle",
+      "teamTag": "Browns",
+      "aiSummary": {
+        "executiveBrief": "Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+        "keyTakeaways": [
+          "Official Cleveland Browns update: Stephen A. full of praise for Shedeur Sanders, Todd Monken",
+          "Current Record: 7-5 (Active in AFC North)"
+        ],
+        "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "cle-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Browns",
         "CLE",
@@ -3719,24 +3800,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "cle",
       "teamTag": "Browns",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Cleveland Browns update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 6-4 (Active in AFC North)"
+          "Official Cleveland Browns update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 7-5 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "cle-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "cle-news-50670168",
+      "title": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+      "summary": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "Mel Kiper Jr., Jordan Reid, Field Yates, Ben Solak and NFL Nation reporters",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0424/260430_nfl_jordan-reid-mock-draft_16x9_608x342.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
       "tags": [
         "Browns",
         "CLE",
@@ -3746,91 +3827,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "cle",
       "teamTag": "Browns",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
         "keyTakeaways": [
-          "Official Cleveland Browns update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 6-4 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "cle-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-      "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
-      "tags": [
-        "Browns",
-        "CLE",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "cle",
-      "teamTag": "Browns",
-      "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-        "keyTakeaways": [
-          "Official Cleveland Browns update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 6-4 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "cle-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-      "source": "ESPN",
-      "author": "Anthony Gharib",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
-      "tags": [
-        "Browns",
-        "CLE",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "cle",
-      "teamTag": "Browns",
-      "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-        "keyTakeaways": [
-          "Official Cleveland Browns update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 6-4 (Active in AFC North)"
-        ],
-        "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "cle-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "source": "ESPN",
-      "author": "ESPN Staff",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "tags": [
-        "Browns",
-        "CLE",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "cle",
-      "teamTag": "Browns",
-      "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-        "keyTakeaways": [
-          "Official Cleveland Browns update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 6-4 (Active in AFC North)"
+          "Official Cleveland Browns update: 2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+          "Current Record: 7-5 (Active in AFC North)"
         ],
         "fantasyImpact": "Monitor active Browns depth chart led by Deshaun Watson and Harold Fannin Jr..",
         "urgency": "HIGH"
@@ -3839,14 +3839,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "ten": [
     {
-      "id": "ten-news-50541939",
-      "title": "Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-      "summary": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+      "id": "ten-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1111/r1744598_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50541939/draft-buzz-mestemaker-spur-auction-no-1-pick",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Titans",
         "TEN",
@@ -3856,24 +3856,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ten",
       "teamTag": "Titans",
       "aiSummary": {
-        "executiveBrief": "If the Titans or Chargers wind up with the No. 1 selection and stick with their franchise quarterbacks, interest in Oklahoma State's Drew Mestemaker could lead to a team seeking to trade up for the top overall pick.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official Tennessee Titans update: Draft buzz: Interest in Oklahoma State's Drew Mestemaker could spur draft trade",
-          "Current Record: 1-8 (Active in AFC South)"
+          "Official Tennessee Titans update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 2-10 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Titans depth chart led by Cam Ward and Carnell Tate.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ten-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "ten-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Titans",
         "TEN",
@@ -3883,24 +3883,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ten",
       "teamTag": "Titans",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official Tennessee Titans update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 1-8 (Active in AFC South)"
+          "Official Tennessee Titans update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 2-10 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Titans depth chart led by Cam Ward and Carnell Tate.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ten-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "ten-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Titans",
         "TEN",
@@ -3910,24 +3910,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ten",
       "teamTag": "Titans",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Tennessee Titans update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 1-8 (Active in AFC South)"
+          "Official Tennessee Titans update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 2-10 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Titans depth chart led by Cam Ward and Carnell Tate.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ten-news-50523033",
-      "title": "Titans defense crumbling post-Jeffery Simmons, Amani Hooker trades",
-      "summary": "The moves Tennessee made might have helped the rebuilding process, but it also impacted the current team.",
+      "id": "ten-news-50670168",
+      "title": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+      "summary": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
       "source": "ESPN",
-      "author": "Turron Davenport",
+      "author": "Mel Kiper Jr., Jordan Reid, Field Yates, Ben Solak and NFL Nation reporters",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1118/r1747769_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50523033/titans-defense-post-jeffery-simmons-amani-hooker-trades",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0424/260430_nfl_jordan-reid-mock-draft_16x9_608x342.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
       "tags": [
         "Titans",
         "TEN",
@@ -3937,24 +3937,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ten",
       "teamTag": "Titans",
       "aiSummary": {
-        "executiveBrief": "The moves Tennessee made might have helped the rebuilding process, but it also impacted the current team.",
+        "executiveBrief": "Could Jeremiah Smith go No. 1? How many QBs will go on Day 1? Which NFL teams need defense? And who could rise at the combine? Let's answer big draft questions.",
         "keyTakeaways": [
-          "Official Tennessee Titans update: Titans defense crumbling post-Jeffery Simmons, Amani Hooker trades",
-          "Current Record: 1-8 (Active in AFC South)"
+          "Official Tennessee Titans update: 2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+          "Current Record: 2-10 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Titans depth chart led by Cam Ward and Carnell Tate.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ten-news-50539065",
-      "title": "Titans' Calvin Ridley facing misdemeanor assault charge over airport incident",
-      "summary": "Titans wide receiver Calvin Ridley is facing a misdemeanor assault charge as a result of a Nov. 7 incident at Nashville International Airport.",
+      "id": "ten-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "Turron Davenport",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1110/r1743982_600x400_3-2.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50539065/titans-calvin-ridley-assault-charge-airport-incident",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Titans",
         "TEN",
@@ -3964,10 +3964,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ten",
       "teamTag": "Titans",
       "aiSummary": {
-        "executiveBrief": "Titans wide receiver Calvin Ridley is facing a misdemeanor assault charge as a result of a Nov. 7 incident at Nashville International Airport.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Tennessee Titans update: Titans' Calvin Ridley facing misdemeanor assault charge over airport incident",
-          "Current Record: 1-8 (Active in AFC South)"
+          "Official Tennessee Titans update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 2-10 (Active in AFC South)"
         ],
         "fantasyImpact": "Monitor active Titans depth chart led by Cam Ward and Carnell Tate.",
         "urgency": "HIGH"
@@ -3976,14 +3976,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "ne": [
     {
-      "id": "ne-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "ne-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Patriots",
         "NE",
@@ -3993,51 +3993,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ne",
       "teamTag": "Patriots",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official New England Patriots update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 5-5 (Active in AFC East)"
+          "Official New England Patriots update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 7-5 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Patriots depth chart led by Drake Maye and DeMario Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ne-news-50503981",
-      "title": "Drake Maye ankle injury: Is the Patriots' season over? Can Tommy DeVito step up?",
-      "summary": "If the QB doesn't return in 2026, New England faces an uphill battle against some of the NFL's best teams.",
-      "source": "ESPN",
-      "author": "Mike Reiss",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746769_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50503981/drake-maye-ankle-injury-patriots-tommy-devito-stats",
-      "tags": [
-        "Patriots",
-        "NE",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "ne",
-      "teamTag": "Patriots",
-      "aiSummary": {
-        "executiveBrief": "If the QB doesn't return in 2026, New England faces an uphill battle against some of the NFL's best teams.",
-        "keyTakeaways": [
-          "Official New England Patriots update: Drake Maye ankle injury: Is the Patriots' season over? Can Tommy DeVito step up?",
-          "Current Record: 5-5 (Active in AFC East)"
-        ],
-        "fantasyImpact": "Monitor active Patriots depth chart led by Drake Maye and DeMario Douglas.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "ne-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "ne-news-50664996",
+      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1202/r1754515_944x531_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
       "tags": [
         "Patriots",
         "NE",
@@ -4047,24 +4020,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ne",
       "teamTag": "Patriots",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
         "keyTakeaways": [
-          "Official New England Patriots update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 5-5 (Active in AFC East)"
+          "Official New England Patriots update: Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+          "Current Record: 7-5 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Patriots depth chart led by Drake Maye and DeMario Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ne-news-50542714",
-      "title": "McAfee & Co. speculate who will replace injured Drake Maye",
-      "summary": "McAfee & Co. speculate who will replace injured Drake Maye",
+      "id": "ne-news-50714923",
+      "title": "Tommy DeVito's impact in the Patriots' win over the Bills",
+      "summary": "Mike Reiss details Tommy Devito's impact in the Patriots' locker room and in their win over the Bills.",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/ss_20261120_142826957_3751241/ss_20261120_142826957_3751241.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542714/mcafee-co-speculate-replace-injured-drake-maye",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/dm_261207_Tommy_DeVitos_impact_in_the_Patriots_win_over_the_Bills/dm_261207_Tommy_DeVitos_impact_in_the_Patriots_win_over_the_Bills.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714923/tommy-devito-impact-patriots-win-bills",
       "tags": [
         "Patriots",
         "NE",
@@ -4074,24 +4047,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ne",
       "teamTag": "Patriots",
       "aiSummary": {
-        "executiveBrief": "McAfee & Co. speculate who will replace injured Drake Maye",
+        "executiveBrief": "Mike Reiss details Tommy Devito's impact in the Patriots' locker room and in their win over the Bills.",
         "keyTakeaways": [
-          "Official New England Patriots update: McAfee & Co. speculate who will replace injured Drake Maye",
-          "Current Record: 5-5 (Active in AFC East)"
+          "Official New England Patriots update: Tommy DeVito's impact in the Patriots' win over the Bills",
+          "Current Record: 7-5 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Patriots depth chart led by Drake Maye and DeMario Douglas.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "ne-news-50542578",
-      "title": "Patriots QB Drake Maye has fractured fibula, sources say",
-      "summary": "Patriots quarterback Drake Maye has a fractured right fibula, and receiver A.J. Brown has a hamstring injury, sources told ESPN's Mike Reiss and Adam Schefter.",
+      "id": "ne-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Mike Reiss and Adam Schefter",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746589_1296x729_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50542578/patriots-qb-drake-maye-fractured-fibula-sources-say",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Patriots",
         "NE",
@@ -4101,10 +4074,37 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "ne",
       "teamTag": "Patriots",
       "aiSummary": {
-        "executiveBrief": "Patriots quarterback Drake Maye has a fractured right fibula, and receiver A.J. Brown has a hamstring injury, sources told ESPN's Mike Reiss and Adam Schefter.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official New England Patriots update: Patriots QB Drake Maye has fractured fibula, sources say",
-          "Current Record: 5-5 (Active in AFC East)"
+          "Official New England Patriots update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 7-5 (Active in AFC East)"
+        ],
+        "fantasyImpact": "Monitor active Patriots depth chart led by Drake Maye and DeMario Douglas.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "ne-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "source": "ESPN",
+      "author": "ESPN",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "tags": [
+        "Patriots",
+        "NE",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "ne",
+      "teamTag": "Patriots",
+      "aiSummary": {
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+        "keyTakeaways": [
+          "Official New England Patriots update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 7-5 (Active in AFC East)"
         ],
         "fantasyImpact": "Monitor active Patriots depth chart led by Drake Maye and DeMario Douglas.",
         "urgency": "HIGH"
@@ -4113,14 +4113,14 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
   ],
   "nyg": [
     {
-      "id": "nyg-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+      "id": "nyg-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+      "author": "Cameron Wolfe",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
       "tags": [
         "Giants",
         "NYG",
@@ -4130,24 +4130,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyg",
       "teamTag": "Giants",
       "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
         "keyTakeaways": [
-          "Official New York Giants update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 5-3 (Active in NFC East)"
+          "Official New York Giants update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 7-4 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Giants depth chart led by Jameis Winston and Malik Nabers.",
+        "fantasyImpact": "Monitor active Giants depth chart led by J.J. McCarthy and Malik Nabers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyg-news-50536967",
-      "title": "Will J.J. McCarthy be able to stand against the Jaguars",
-      "summary": "Jordan Raanan previews  J.J. McCarthy's performance headed into Sunday's game against the Jaguars.",
+      "id": "nyg-news-50714888",
+      "title": "Stephen A. goes at Michael Irvin over his Malik Nabers take",
+      "summary": "Stephen A. goes at Michael Irvin over his Malik Nabers take ",
       "source": "ESPN",
       "author": "ESPN NFL Desk",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1119/dm_261119_16x9_Giants_IA/dm_261119_16x9_Giants_IA.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50536967/will-jj-mccarthy-able-stand-jaguars",
+      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1207/ss_20261207_120051851_3781018/ss_20261207_120051851_3781018.jpg",
+      "url": "https://www.espn.com/video/clip/_/id/50714888/stephen-goes-michael-irvin-malik-nabers-take",
       "tags": [
         "Giants",
         "NYG",
@@ -4157,24 +4157,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyg",
       "teamTag": "Giants",
       "aiSummary": {
-        "executiveBrief": "Jordan Raanan previews  J.J. McCarthy's performance headed into Sunday's game against the Jaguars.",
+        "executiveBrief": "Stephen A. goes at Michael Irvin over his Malik Nabers take ",
         "keyTakeaways": [
-          "Official New York Giants update: Will J.J. McCarthy be able to stand against the Jaguars",
-          "Current Record: 5-3 (Active in NFC East)"
+          "Official New York Giants update: Stephen A. goes at Michael Irvin over his Malik Nabers take",
+          "Current Record: 7-4 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Giants depth chart led by Jameis Winston and Malik Nabers.",
+        "fantasyImpact": "Monitor active Giants depth chart led by J.J. McCarthy and Malik Nabers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyg-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+      "id": "nyg-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "source": "ESPN",
-      "author": "Anthony Gharib",
+      "author": "Sarah Barshop",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "tags": [
         "Giants",
         "NYG",
@@ -4184,24 +4184,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyg",
       "teamTag": "Giants",
       "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
         "keyTakeaways": [
-          "Official New York Giants update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 5-3 (Active in NFC East)"
+          "Official New York Giants update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 7-4 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Giants depth chart led by Jameis Winston and Malik Nabers.",
+        "fantasyImpact": "Monitor active Giants depth chart led by J.J. McCarthy and Malik Nabers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyg-news-50535179",
-      "title": "NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "id": "nyg-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
-      "author": "ESPN Staff",
+      "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1748333_608x342_16-9.png",
-      "url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Giants",
         "NYG",
@@ -4211,24 +4211,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyg",
       "teamTag": "Giants",
       "aiSummary": {
-        "executiveBrief": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official New York Giants update: NFL Week 11 arrivals: C.J. Stroud leads the way ahead of Colts-Texans",
-          "Current Record: 5-3 (Active in NFC East)"
+          "Official New York Giants update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 7-4 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Giants depth chart led by Jameis Winston and Malik Nabers.",
+        "fantasyImpact": "Monitor active Giants depth chart led by J.J. McCarthy and Malik Nabers.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "nyg-news-50532979",
-      "title": "Jaguars visit the Giants in a matchup of two unexpected division leaders",
-      "summary": "— John Harbaugh had no time this week for analyzing what has made the Jacksonville Jaguars one of the NFL's top teams.",
+      "id": "nyg-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873069.png?templateId=espn.applewatch.awayhome.1",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873069",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Giants",
         "NYG",
@@ -4238,26 +4238,80 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "nyg",
       "teamTag": "Giants",
       "aiSummary": {
-        "executiveBrief": "— John Harbaugh had no time this week for analyzing what has made the Jacksonville Jaguars one of the NFL's top teams.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official New York Giants update: Jaguars visit the Giants in a matchup of two unexpected division leaders",
-          "Current Record: 5-3 (Active in NFC East)"
+          "Official New York Giants update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 7-4 (Active in NFC East)"
         ],
-        "fantasyImpact": "Monitor active Giants depth chart led by Jameis Winston and Malik Nabers.",
+        "fantasyImpact": "Monitor active Giants depth chart led by J.J. McCarthy and Malik Nabers.",
         "urgency": "HIGH"
       }
     }
   ],
   "car": [
     {
-      "id": "car-news-50501650",
-      "title": "NFL Week 11 betting odds: Lines and totals for every game",
-      "summary": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+      "id": "car-news-50679596",
+      "title": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "source": "ESPN",
+      "author": "Cameron Wolfe",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1757047_608x342_16-9.png",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "tags": [
+        "Panthers",
+        "CAR",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "car",
+      "teamTag": "Panthers",
+      "aiSummary": {
+        "executiveBrief": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+        "keyTakeaways": [
+          "Official Carolina Panthers update: NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
+          "Current Record: 6-6 (Active in NFC South)"
+        ],
+        "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "car-news-49545945",
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "source": "ESPN",
+      "author": "Sarah Barshop",
+      "publishedAt": "Live Wire",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "tags": [
+        "Panthers",
+        "CAR",
+        "NFL",
+        "Live Wire"
+      ],
+      "teamId": "car",
+      "teamTag": "Panthers",
+      "aiSummary": {
+        "executiveBrief": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+        "keyTakeaways": [
+          "Official Carolina Panthers update: How active NFL players continue to redefine all-time sack list",
+          "Current Record: 6-6 (Active in NFC South)"
+        ],
+        "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
+        "urgency": "HIGH"
+      }
+    },
+    {
+      "id": "car-news-50709288",
+      "title": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "source": "ESPN",
       "author": "ESPN",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756653_608x342_16-9.jpg",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
       "tags": [
         "Panthers",
         "CAR",
@@ -4267,24 +4321,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "car",
       "teamTag": "Panthers",
       "aiSummary": {
-        "executiveBrief": "Updated odds, spreads, totals and FPI predictions for every NFL game in Week 11.",
+        "executiveBrief": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
         "keyTakeaways": [
-          "Official Carolina Panthers update: NFL Week 11 betting odds: Lines and totals for every game",
-          "Current Record: 4-5 (Active in NFC South)"
+          "Official Carolina Panthers update: NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+          "Current Record: 6-6 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "car-news-50542167",
-      "title": "How the Panthers plan to slow down Derrick Henry",
-      "summary": "Mike Kaye breaks down the Panthers' gameplan for Derrick Henry and the Ravens in Week 11.",
+      "id": "car-news-49794361",
+      "title": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
       "source": "ESPN",
-      "author": "ESPN NFL Desk",
+      "author": "ESPN staff",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/dm_261120_NFL_InstantAnalysis_Panthers_IA/dm_261120_NFL_InstantAnalysis_Panthers_IA.jpg",
-      "url": "https://www.espn.com/video/clip/_/id/50542167/how-panthers-plan-slow-derrick-henry",
+      "imageUrl": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
       "tags": [
         "Panthers",
         "CAR",
@@ -4294,24 +4348,24 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "car",
       "teamTag": "Panthers",
       "aiSummary": {
-        "executiveBrief": "Mike Kaye breaks down the Panthers' gameplan for Derrick Henry and the Ravens in Week 11.",
+        "executiveBrief": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
         "keyTakeaways": [
-          "Official Carolina Panthers update: How the Panthers plan to slow down Derrick Henry",
-          "Current Record: 4-5 (Active in NFC South)"
+          "Official Carolina Panthers update: 2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+          "Current Record: 6-6 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
         "urgency": "HIGH"
       }
     },
     {
-      "id": "car-news-50525533",
-      "title": "NFL offseason free agent and trade acquisitions that have and have not worked",
-      "summary": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+      "id": "car-news-50703785",
+      "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
       "source": "ESPN",
-      "author": "Aaron Schatz",
+      "author": "NFL Nation",
       "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1119/r1747957_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50525533/2026-offseason-change-scenery-fits-players-new-teams",
+      "imageUrl": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
+      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "tags": [
         "Panthers",
         "CAR",
@@ -4321,64 +4375,10 @@ export const TEAM_NEWS_DATABASE: Record<string, NewsArticle[]> = {
       "teamId": "car",
       "teamTag": "Panthers",
       "aiSummary": {
-        "executiveBrief": "Kenneth Walker III and Devin Lloyd look great with their new teams in 2026. But Jaylen Waddle and Alontae Taylor haven't quite found their groove.",
+        "executiveBrief": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
         "keyTakeaways": [
-          "Official Carolina Panthers update: NFL offseason free agent and trade acquisitions that have and have not worked",
-          "Current Record: 4-5 (Active in NFC South)"
-        ],
-        "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "car-news-50522208",
-      "title": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-      "source": "ESPN",
-      "author": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
-      "tags": [
-        "Panthers",
-        "CAR",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "car",
-      "teamTag": "Panthers",
-      "aiSummary": {
-        "executiveBrief": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-        "keyTakeaways": [
-          "Official Carolina Panthers update: NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "Current Record: 4-5 (Active in NFC South)"
-        ],
-        "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
-        "urgency": "HIGH"
-      }
-    },
-    {
-      "id": "car-news-50514892",
-      "title": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-      "source": "ESPN",
-      "author": "Anthony Gharib",
-      "publishedAt": "Live Wire",
-      "imageUrl": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
-      "tags": [
-        "Panthers",
-        "CAR",
-        "NFL",
-        "Live Wire"
-      ],
-      "teamId": "car",
-      "teamTag": "Panthers",
-      "aiSummary": {
-        "executiveBrief": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-        "keyTakeaways": [
-          "Official Carolina Panthers update: NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-          "Current Record: 4-5 (Active in NFC South)"
+          "Official Carolina Panthers update: NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+          "Current Record: 6-6 (Active in NFC South)"
         ],
         "fantasyImpact": "Monitor active Panthers depth chart led by Bryce Young and Tetairoa McMillan.",
         "urgency": "HIGH"

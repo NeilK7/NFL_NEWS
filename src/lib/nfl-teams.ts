@@ -15,24 +15,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
     "stadium": "Empower Field at Mile High",
     "record": {
-      "wins": 7,
-      "losses": 2,
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     "rankInDivision": "Active in AFC West",
     "nextGame": {
-      "week": 11,
-      "opponent": "Las Vegas Raiders",
-      "opponentAbbr": "LV",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
-      "time": "1:25 PM",
+      "week": 14,
+      "opponent": "New York Jets",
+      "opponentAbbr": "NYJ",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
+      "time": "10:00 AM",
       "network": "CBS",
       "broadcastNetwork": "CBS",
       "spread": "DEN Live Line",
-      "stadium": "Empower Field at Mile High",
-      "venue": "Empower Field at Mile High",
+      "stadium": "MetLife Stadium",
+      "venue": "MetLife Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -160,10 +160,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Las Vegas Raiders",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "38-24",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -172,10 +173,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Pittsburgh Steelers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
         "isHome": false,
-        "timeOrScore": "12:00 PM",
+        "timeOrScore": "5-27",
         "tvNetwork": "Prime Video",
         "broadcastNetwork": "Prime Video",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -184,10 +186,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Miami Dolphins",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
         "isHome": true,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "41-10",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -252,32 +255,6 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "den-inj-4039059",
-        "playerName": "Brandon Jones",
-        "position": "S",
-        "teamId": "den",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Brandon Jones (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Brandon Jones (S) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "den-inj-4362748",
-        "playerName": "Tyler Badie",
-        "position": "RB",
-        "teamId": "den",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 24",
-        "updatedAt": "Oct 24",
-        "details": "Tyler Badie (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Tyler Badie (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "den-inj-4428241",
         "playerName": "Levelle Bailey",
         "position": "LB",
@@ -324,8 +301,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 24",
-        "updatedAt": "Oct 24",
+        "lastUpdated": "Nov 24",
+        "updatedAt": "Nov 24",
         "details": "Jonah Elliss (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jonah Elliss (LB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -343,19 +320,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Nick Gargiulo (G) is listed as Out (Undisclosed)."
       },
       {
-        "id": "den-inj-4568490",
-        "playerName": "RJ Harvey",
-        "position": "RB",
-        "teamId": "den",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 31",
-        "updatedAt": "Oct 31",
-        "details": "RJ Harvey (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "RJ Harvey (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "den-inj-4242358",
         "playerName": "Matt Henningsen",
         "position": "DE",
@@ -369,6 +333,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Matt Henningsen (DE) is listed as Injured Reserve (Undisclosed)."
       },
       {
+        "id": "den-inj-4603189",
+        "playerName": "Sai'vion Jones",
+        "position": "DE",
+        "teamId": "den",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 26",
+        "updatedAt": "Nov 26",
+        "details": "Sai'vion Jones (DE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Sai'vion Jones (DE) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
         "id": "den-inj-4432208",
         "playerName": "Caleb Lohner",
         "position": "TE",
@@ -376,8 +353,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 4",
+        "updatedAt": "Dec 4",
         "details": "Caleb Lohner (TE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Caleb Lohner (TE) is listed as Injured Reserve (Undisclosed)."
       },
@@ -418,19 +395,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oregon",
         "experience": "3 yrs exp",
-        "statsHighlight": "37 CAR, 116 YDS, 2 TD"
-      },
-      {
-        "id": "p-den-4241985",
-        "name": "J.K. Dobbins",
-        "position": "RB",
-        "number": 27,
-        "teamId": "den",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
-        "status": "Active",
-        "college": "Ohio State",
-        "experience": "7 yrs exp",
-        "statsHighlight": "98 CAR, 324 YDS, 3 TD"
+        "statsHighlight": "46 CAR, 129 YDS, 2 TD"
       },
       {
         "id": "p-den-4568490",
@@ -439,10 +404,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 12,
         "teamId": "den",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4568490.png",
-        "status": "IR",
+        "status": "Active",
         "college": "UCF",
         "experience": "2 yrs exp",
-        "statsHighlight": "25 REC, 217 YDS, 1 TD"
+        "statsHighlight": "Starter • RB #12 • UCF • 2 yrs exp"
       },
       {
         "id": "p-den-4686472",
@@ -466,7 +431,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "SMU",
         "experience": "9 yrs exp",
-        "statsHighlight": "25 REC, 266 YDS, 2 TD"
+        "statsHighlight": "26 REC, 270 YDS, 2 TD"
       },
       {
         "id": "p-den-4372016",
@@ -478,7 +443,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Alabama",
         "experience": "6 yrs exp",
-        "statsHighlight": "30 REC, 337 YDS, 2 TD"
+        "statsHighlight": "43 REC, 495 YDS, 2 TD"
       },
       {
         "id": "p-den-3051876",
@@ -562,7 +527,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Washington",
         "experience": "Rookie",
-        "statsHighlight": "47 CAR, 191 YDS, 3 TD"
+        "statsHighlight": "104 CAR, 418 YDS, 7 TD"
       },
       {
         "id": "p-den-4600981",
@@ -571,10 +536,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 13,
         "teamId": "den",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4600981.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Illinois",
         "experience": "2 yrs exp",
-        "statsHighlight": "Starter • WR #13 • Illinois • 2 yrs exp"
+        "statsHighlight": "28 REC, 378 YDS, 4 TD"
       },
       {
         "id": "p-den-3894915",
@@ -589,16 +554,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • DT #93 • Ole Miss • 10 yrs exp"
       },
       {
-        "id": "p-den-4039064",
-        "name": "Malcolm Roach",
+        "id": "p-den-4683535",
+        "name": "Tyler Onyedim",
         "position": "DT",
-        "number": 97,
+        "number": 98,
         "teamId": "den",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039064.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683535.png",
         "status": "Active",
-        "college": "Texas",
-        "experience": "7 yrs exp",
-        "statsHighlight": "Starter • DT #97 • Texas • 7 yrs exp"
+        "college": "Texas A&M",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • DT #98 • Texas A&M • Rookie"
       },
       {
         "id": "p-den-2612151",
@@ -655,7 +620,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 22,
         "teamId": "den",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039059.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Texas",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • S #22 • Texas • 7 yrs exp"
@@ -778,7 +743,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Auburn",
         "experience": "7 yrs exp",
-        "statsHighlight": "QB #8 • Auburn • 7 yrs exp"
+        "statsHighlight": "1/2, 14 YDS"
       },
       {
         "id": "p-den-4241820",
@@ -799,22 +764,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 28,
         "teamId": "den",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362748.png",
-        "status": "IR",
-        "college": "Missouri",
-        "experience": "3 yrs exp",
-        "statsHighlight": "RB #28 • Missouri • 3 yrs exp"
-      },
-      {
-        "id": "p-den-4391845",
-        "name": "Cody Schrader",
-        "position": "RB",
-        "number": 25,
-        "teamId": "den",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4391845.png",
         "status": "Active",
         "college": "Missouri",
         "experience": "3 yrs exp",
-        "statsHighlight": "RB #25 • Missouri • 3 yrs exp"
+        "statsHighlight": "RB #28 • Missouri • 3 yrs exp"
       },
       {
         "id": "p-den-4431280",
@@ -907,7 +860,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 95,
         "teamId": "den",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4603189.png",
-        "status": "Active",
+        "status": "IR",
         "college": "LSU",
         "experience": "2 yrs exp",
         "statsHighlight": "DE #95 • LSU • 2 yrs exp"
@@ -949,16 +902,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #94 • Air Force • 3 yrs exp"
       },
       {
-        "id": "p-den-4683535",
-        "name": "Tyler Onyedim",
+        "id": "p-den-4039064",
+        "name": "Malcolm Roach",
         "position": "DT",
-        "number": 98,
+        "number": 97,
         "teamId": "den",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683535.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039064.png",
         "status": "Active",
-        "college": "Texas A&M",
-        "experience": "Rookie",
-        "statsHighlight": "DT #98 • Texas A&M • Rookie"
+        "college": "Texas",
+        "experience": "7 yrs exp",
+        "statsHighlight": "DT #97 • Texas • 7 yrs exp"
       },
       {
         "id": "p-den-4875336",
@@ -1129,18 +1082,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #30 • Washington • 8 yrs exp"
       },
       {
-        "id": "p-den-4868598",
-        "name": "Kage Casey",
-        "position": "OT",
-        "number": 78,
-        "teamId": "den",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4868598.png",
-        "status": "Active",
-        "college": "Boise State",
-        "experience": "Rookie",
-        "statsHighlight": "OT #78 • Boise State • Rookie"
-      },
-      {
         "id": "p-den-4240551",
         "name": "Alex Palczewski",
         "position": "OT",
@@ -1165,6 +1106,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #79 • UConn • 7 yrs exp"
       },
       {
+        "id": "p-den-4868598",
+        "name": "Kage Casey",
+        "position": "OT",
+        "number": 78,
+        "teamId": "den",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4868598.png",
+        "status": "Active",
+        "college": "Boise State",
+        "experience": "Rookie",
+        "statsHighlight": "OT #78 • Boise State • Rookie"
+      },
+      {
         "id": "p-den-4361691",
         "name": "Frank Crum",
         "position": "OT",
@@ -1175,6 +1128,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Wyoming",
         "experience": "3 yrs exp",
         "statsHighlight": "OT #73 • Wyoming • 3 yrs exp"
+      },
+      {
+        "id": "p-den-5085625",
+        "name": "Gavin Ortega",
+        "position": "OT",
+        "number": 68,
+        "teamId": "den",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5085625.png",
+        "status": "Active",
+        "college": "Weber State",
+        "experience": "Rookie",
+        "statsHighlight": "OT #68 • Weber State • Rookie"
       },
       {
         "id": "p-den-4368033",
@@ -1227,24 +1192,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
     "stadium": "GEHA Field at Arrowhead Stadium",
     "record": {
-      "wins": 7,
-      "losses": 2,
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     "rankInDivision": "Active in AFC West",
     "nextGame": {
-      "week": 11,
-      "opponent": "Arizona Cardinals",
-      "opponentAbbr": "ARI",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
+      "week": 14,
+      "opponent": "Cincinnati Bengals",
+      "opponentAbbr": "CIN",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "KC Live Line",
-      "stadium": "Arrowhead Stadium",
-      "venue": "Arrowhead Stadium",
+      "stadium": "Paycor Stadium",
+      "venue": "Paycor Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -1372,10 +1337,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Arizona Cardinals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "34-7",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -1384,10 +1350,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Buffalo Bills",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
         "isHome": false,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "10-13",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -1396,19 +1363,20 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Los Angeles Rams",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
         "isHome": false,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "17-10",
         "tvNetwork": "Prime Video",
         "broadcastNetwork": "Prime Video",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
         "date": "Dec 13",
-        "time": "1:25 PM",
+        "time": "10:00 AM",
         "opponent": "Cincinnati Bengals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "10:00 AM",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
         "status": "SCHEDULED"
@@ -1464,6 +1432,19 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
+        "id": "kc-inj-4373280",
+        "playerName": "Joshua Ezeudu",
+        "position": "G",
+        "teamId": "kc",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Joshua Ezeudu (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Joshua Ezeudu (G) is listed as Out (Undisclosed)."
+      },
+      {
         "id": "kc-inj-4043041",
         "playerName": "Jaylon Moore",
         "position": "OT",
@@ -1471,8 +1452,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Jaylon Moore (OT) is listed as Out (Undisclosed).",
         "practiceStatus": "Jaylon Moore (OT) is listed as Out (Undisclosed)."
       },
@@ -1484,23 +1465,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Trey Smith (G) is listed as Out (Undisclosed).",
         "practiceStatus": "Trey Smith (G) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "kc-inj-4567048",
-        "playerName": "Kenneth Walker III",
-        "position": "RB",
-        "teamId": "kc",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Kenneth Walker III (RB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Kenneth Walker III (RB) is listed as Out (Undisclosed)."
       },
       {
         "id": "kc-inj-4591008",
@@ -1509,11 +1477,24 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "kc",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Omarr Norman-Lott (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Omarr Norman-Lott (DT) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "kc-inj-5081927",
+        "playerName": "R Mason Thomas",
+        "position": "DE",
+        "teamId": "kc",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Omarr Norman-Lott (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Omarr Norman-Lott (DT) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 3",
+        "updatedAt": "Dec 3",
+        "details": "R Mason Thomas (DE) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "R Mason Thomas (DE) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "kc-inj-4871063",
@@ -1522,11 +1503,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "kc",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Peter Woods (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Peter Woods (DT) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Peter Woods (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Peter Woods (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "kc-inj-4885466",
@@ -1581,6 +1562,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jimmy Holiday (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
+        "id": "kc-inj-5082630",
+        "playerName": "Jalen Royals",
+        "position": "WR",
+        "teamId": "kc",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 2",
+        "updatedAt": "Dec 2",
+        "details": "Jalen Royals (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Jalen Royals (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
         "id": "kc-inj-4569659",
         "playerName": "Josh Simmons",
         "position": "OT",
@@ -1627,36 +1621,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 13",
-        "updatedAt": "Oct 13",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Tyquan Thornton (WR) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Tyquan Thornton (WR) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "kc-inj-4370876",
-        "playerName": "Matt Waletzko",
-        "position": "OT",
-        "teamId": "kc",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 21",
-        "updatedAt": "Aug 21",
-        "details": "Matt Waletzko (OT) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Matt Waletzko (OT) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "kc-inj-4430723",
-        "playerName": "Jared Wiley",
-        "position": "TE",
-        "teamId": "kc",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Jared Wiley (TE) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jared Wiley (TE) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -1682,7 +1650,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Texas Tech",
         "experience": "10 yrs exp",
-        "statsHighlight": "25 CAR, 100 YDS, 1 TD"
+        "statsHighlight": "33 CAR, 128 YDS, 1 TD"
       },
       {
         "id": "p-kc-4567048",
@@ -1691,22 +1659,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 9,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567048.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Michigan State",
         "experience": "5 yrs exp",
-        "statsHighlight": "159 CAR, 872 YDS, 7 TD"
+        "statsHighlight": "179 CAR, 932 YDS, 8 TD"
       },
       {
         "id": "p-kc-4688813",
         "name": "Josh Downs",
         "position": "WR",
-        "number": 2,
+        "number": 12,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4688813.png",
         "status": "Active",
         "college": "North Carolina",
         "experience": "4 yrs exp",
-        "statsHighlight": "Starter • WR #2 • North Carolina • 4 yrs exp"
+        "statsHighlight": "Starter • WR #12 • North Carolina • 4 yrs exp"
       },
       {
         "id": "p-kc-4428331",
@@ -1718,7 +1686,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "SMU",
         "experience": "4 yrs exp",
-        "statsHighlight": "30 REC, 374 YDS, 2 TD"
+        "statsHighlight": "42 REC, 498 YDS, 2 TD"
       },
       {
         "id": "p-kc-4683062",
@@ -1742,7 +1710,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Cincinnati",
         "experience": "14 yrs exp",
-        "statsHighlight": "35 REC, 512 YDS, 2 TD"
+        "statsHighlight": "48 REC, 671 YDS, 4 TD"
       },
       {
         "id": "p-kc-3044859",
@@ -1901,6 +1869,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • OT #70 • Indiana • Rookie"
       },
       {
+        "id": "p-kc-4043041",
+        "name": "Jaylon Moore",
+        "position": "OT",
+        "number": 77,
+        "teamId": "kc",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4043041.png",
+        "status": "Out",
+        "college": "Western Michigan",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • OT #77 • Western Michigan • 6 yrs exp"
+      },
+      {
         "id": "p-kc-4431595",
         "name": "Kingsley Suamataia",
         "position": "OT",
@@ -1913,28 +1893,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • OT #76 • BYU • 3 yrs exp"
       },
       {
-        "id": "p-kc-4043039",
-        "name": "Mike Caliendo",
+        "id": "p-kc-4242459",
+        "name": "Trey Smith",
         "position": "G",
-        "number": 66,
+        "number": 65,
         "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4043039.png",
-        "status": "Active",
-        "college": "Western Michigan",
-        "experience": "4 yrs exp",
-        "statsHighlight": "Starter • G #66 • Western Michigan • 4 yrs exp"
-      },
-      {
-        "id": "p-kc-4373280",
-        "name": "Joshua Ezeudu",
-        "position": "G",
-        "number": 73,
-        "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4373280.png",
-        "status": "Active",
-        "college": "North Carolina",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • G #73 • North Carolina • 5 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242459.png",
+        "status": "Out",
+        "college": "Tennessee",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • G #65 • Tennessee • 6 yrs exp"
       },
       {
         "id": "p-kc-4241385",
@@ -1991,7 +1959,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 47,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372070.png",
-        "status": "Active",
+        "status": "IR",
         "college": "Michigan State",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • FB #47 • Michigan State • 4 yrs exp"
@@ -2006,7 +1974,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "6 yrs exp",
-        "statsHighlight": "QB #6 • Ohio State • 6 yrs exp"
+        "statsHighlight": "0/1, 0 YDS"
       },
       {
         "id": "p-kc-4567747",
@@ -2030,7 +1998,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Nebraska",
         "experience": "Rookie",
-        "statsHighlight": "20 REC, 307 YDS, 3 TD"
+        "statsHighlight": "31 REC, 401 YDS, 3 TD"
       },
       {
         "id": "p-kc-4685489",
@@ -2055,18 +2023,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "SMU",
         "experience": "2 yrs exp",
         "statsHighlight": "RB #24 • SMU • 2 yrs exp"
-      },
-      {
-        "id": "p-kc-4605841",
-        "name": "Nate Carter",
-        "position": "RB",
-        "number": 35,
-        "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4605841.png",
-        "status": "Active",
-        "college": "Michigan State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "RB #35 • Michigan State • 2 yrs exp"
       },
       {
         "id": "p-kc-4912218",
@@ -2099,7 +2055,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 11,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5082630.png",
-        "status": "Active",
+        "status": "IR",
         "college": "Utah State",
         "experience": "2 yrs exp",
         "statsHighlight": "WR #11 • Utah State • 2 yrs exp"
@@ -2141,30 +2097,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #2 • Baylor • 5 yrs exp"
       },
       {
-        "id": "p-kc-5155179",
-        "name": "Jacob De Jesus",
-        "position": "WR",
-        "number": 80,
-        "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5155179.png",
-        "status": "Active",
-        "college": "California",
-        "experience": "Rookie",
-        "statsHighlight": "WR #80 • California • Rookie"
-      },
-      {
-        "id": "p-kc-3118892",
-        "name": "Justin Watson",
-        "position": "WR",
-        "number": 84,
-        "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3118892.png",
-        "status": "Active",
-        "college": "Pennsylvania",
-        "experience": "9 yrs exp",
-        "statsHighlight": "WR #84 • Pennsylvania • 9 yrs exp"
-      },
-      {
         "id": "p-kc-4240472",
         "name": "Noah Gray",
         "position": "TE",
@@ -2189,16 +2121,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #88 • Clemson • 2 yrs exp"
       },
       {
+        "id": "p-kc-4379401",
+        "name": "John FitzPatrick",
+        "position": "TE",
+        "number": 82,
+        "teamId": "kc",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4379401.png",
+        "status": "Active",
+        "college": "Georgia",
+        "experience": "4 yrs exp",
+        "statsHighlight": "TE #82 • Georgia • 4 yrs exp"
+      },
+      {
         "id": "p-kc-4430723",
         "name": "Jared Wiley",
         "position": "TE",
-        "number": 12,
+        "number": 89,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430723.png",
         "status": "IR",
         "college": "TCU",
         "experience": "3 yrs exp",
-        "statsHighlight": "TE #12 • TCU • 3 yrs exp"
+        "statsHighlight": "TE #89 • TCU • 3 yrs exp"
       },
       {
         "id": "p-kc-4708490",
@@ -2231,7 +2175,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 51,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5081927.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Oklahoma",
         "experience": "Rookie",
         "statsHighlight": "DE #51 • Oklahoma • Rookie"
@@ -2255,7 +2199,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 99,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4871063.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Clemson",
         "experience": "Rookie",
         "statsHighlight": "DT #99 • Clemson • Rookie"
@@ -2279,7 +2223,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 55,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4591008.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Tennessee",
         "experience": "2 yrs exp",
         "statsHighlight": "DT #55 • Tennessee • 2 yrs exp"
@@ -2393,40 +2337,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #29 • Iowa • Rookie"
       },
       {
-        "id": "p-kc-4043041",
-        "name": "Jaylon Moore",
+        "id": "p-kc-3915106",
+        "name": "Fred Johnson",
         "position": "OT",
-        "number": 77,
+        "number": 74,
         "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4043041.png",
-        "status": "Out",
-        "college": "Western Michigan",
-        "experience": "6 yrs exp",
-        "statsHighlight": "OT #77 • Western Michigan • 6 yrs exp"
-      },
-      {
-        "id": "p-kc-4569659",
-        "name": "Josh Simmons",
-        "position": "OT",
-        "number": 71,
-        "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569659.png",
-        "status": "IR",
-        "college": "Ohio State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "OT #71 • Ohio State • 2 yrs exp"
-      },
-      {
-        "id": "p-kc-4370876",
-        "name": "Matt Waletzko",
-        "position": "OT",
-        "number": 73,
-        "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4370876.png",
-        "status": "IR",
-        "college": "North Dakota",
-        "experience": "4 yrs exp",
-        "statsHighlight": "OT #73 • North Dakota • 4 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3915106.png",
+        "status": "Active",
+        "college": "Florida",
+        "experience": "8 yrs exp",
+        "statsHighlight": "OT #74 • Florida • 8 yrs exp"
       },
       {
         "id": "p-kc-4602984",
@@ -2441,16 +2361,52 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #61 • Ole Miss • Rookie"
       },
       {
-        "id": "p-kc-4242459",
-        "name": "Trey Smith",
-        "position": "G",
-        "number": 65,
+        "id": "p-kc-4370876",
+        "name": "Matt Waletzko",
+        "position": "OT",
+        "number": 73,
         "teamId": "kc",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242459.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4370876.png",
+        "status": "IR",
+        "college": "North Dakota",
+        "experience": "4 yrs exp",
+        "statsHighlight": "OT #73 • North Dakota • 4 yrs exp"
+      },
+      {
+        "id": "p-kc-4569659",
+        "name": "Josh Simmons",
+        "position": "OT",
+        "number": 71,
+        "teamId": "kc",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569659.png",
+        "status": "IR",
+        "college": "Ohio State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "OT #71 • Ohio State • 2 yrs exp"
+      },
+      {
+        "id": "p-kc-4043039",
+        "name": "Mike Caliendo",
+        "position": "G",
+        "number": 66,
+        "teamId": "kc",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4043039.png",
+        "status": "Active",
+        "college": "Western Michigan",
+        "experience": "4 yrs exp",
+        "statsHighlight": "G #66 • Western Michigan • 4 yrs exp"
+      },
+      {
+        "id": "p-kc-4373280",
+        "name": "Joshua Ezeudu",
+        "position": "G",
+        "number": 73,
+        "teamId": "kc",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4373280.png",
         "status": "Out",
-        "college": "Tennessee",
-        "experience": "6 yrs exp",
-        "statsHighlight": "G #65 • Tennessee • 6 yrs exp"
+        "college": "North Carolina",
+        "experience": "5 yrs exp",
+        "statsHighlight": "G #73 • North Carolina • 5 yrs exp"
       },
       {
         "id": "p-kc-4367645",
@@ -2479,24 +2435,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
     "stadium": "Levi's Stadium",
     "record": {
-      "wins": 8,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
     "rankInDivision": "Active in NFC West",
     "nextGame": {
-      "week": 11,
-      "opponent": "Minnesota Vikings",
-      "opponentAbbr": "MIN",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "week": 14,
+      "opponent": "Los Angeles Rams",
+      "opponentAbbr": "LAR",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "isHome": true,
-      "date": "Sun, Nov 22",
-      "time": "5:20 PM",
-      "network": "NBC",
-      "broadcastNetwork": "NBC",
+      "date": "Sun, Dec 13",
+      "time": "1:25 PM",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "SF Live Line",
-      "stadium": "Estadio Banorte",
-      "venue": "Estadio Banorte",
+      "stadium": "Levi's Stadium",
+      "venue": "Levi's Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -2624,10 +2580,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Minnesota Vikings",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
         "isHome": true,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "35-10",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -2636,10 +2593,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Seattle Seahawks",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "20-17",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -2648,10 +2606,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New York Giants",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "33-23",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -2716,108 +2675,56 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "sf-inj-4360438",
-        "playerName": "Brandon Aiyuk",
+        "id": "sf-inj-5092959",
+        "playerName": "Dominick Puni",
+        "position": "G",
+        "teamId": "sf",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Dominick Puni (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Dominick Puni (G) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "sf-inj-3126486",
+        "playerName": "Deebo Samuel Sr.",
         "position": "WR",
         "teamId": "sf",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Brandon Aiyuk (WR) is listed as Out (Undisclosed).",
-        "practiceStatus": "Brandon Aiyuk (WR) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Deebo Samuel Sr. (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Deebo Samuel Sr. (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "sf-inj-16737",
-        "playerName": "Mike Evans",
-        "position": "WR",
+        "id": "sf-inj-4696211",
+        "playerName": "Malik Mustapha",
+        "position": "S",
         "teamId": "sf",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Mike Evans (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Mike Evans (WR) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Malik Mustapha (S) is listed as Out (Undisclosed).",
+        "practiceStatus": "Malik Mustapha (S) is listed as Out (Undisclosed)."
       },
       {
-        "id": "sf-inj-4685397",
-        "playerName": "Jordan James",
-        "position": "RB",
+        "id": "sf-inj-4686308",
+        "playerName": "C.J. West",
+        "position": "DT",
         "teamId": "sf",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jordan James (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Jordan James (RB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "sf-inj-4241464",
-        "playerName": "Mac Jones",
-        "position": "QB",
-        "teamId": "sf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Mac Jones (QB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Mac Jones (QB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "sf-inj-3116097",
-        "playerName": "Luke Gifford",
-        "position": "LB",
-        "teamId": "sf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Luke Gifford (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Luke Gifford (LB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "sf-inj-3916903",
-        "playerName": "Dre Greenlaw",
-        "position": "LB",
-        "teamId": "sf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Dre Greenlaw (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dre Greenlaw (LB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "sf-inj-4039029",
-        "playerName": "Khalid Kareem",
-        "position": "DE",
-        "teamId": "sf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Khalid Kareem (DE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Khalid Kareem (DE) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "sf-inj-4565200",
-        "playerName": "Upton Stout",
-        "position": "CB",
-        "teamId": "sf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Upton Stout (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Upton Stout (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "C.J. West (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "C.J. West (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "sf-inj-4430835",
@@ -2885,19 +2792,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Gracen Halton (DT) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "sf-inj-4240542",
-        "playerName": "Nate Hobbs",
-        "position": "CB",
-        "teamId": "sf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 14",
-        "updatedAt": "Nov 14",
-        "details": "Nate Hobbs (CB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Nate Hobbs (CB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "sf-inj-4696051",
         "playerName": "Mikail Kamara",
         "position": "DE",
@@ -2909,6 +2803,71 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 3",
         "details": "Mikail Kamara (DE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Mikail Kamara (DE) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sf-inj-3895856",
+        "playerName": "Christian Kirk",
+        "position": "WR",
+        "teamId": "sf",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 19",
+        "updatedAt": "Nov 19",
+        "details": "Christian Kirk (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Christian Kirk (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sf-inj-4573188",
+        "playerName": "Nick Martin",
+        "position": "LB",
+        "teamId": "sf",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Oct 12",
+        "updatedAt": "Oct 12",
+        "details": "Nick Martin (LB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Nick Martin (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sf-inj-3916075",
+        "playerName": "Colton McKivitz",
+        "position": "OT",
+        "teamId": "sf",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 25",
+        "updatedAt": "Nov 25",
+        "details": "Colton McKivitz (OT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Colton McKivitz (OT) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sf-inj-4569497",
+        "playerName": "Sam Okuayinonu",
+        "position": "DT",
+        "teamId": "sf",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 25",
+        "updatedAt": "Nov 25",
+        "details": "Sam Okuayinonu (DT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Sam Okuayinonu (DT) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sf-inj-4428209",
+        "playerName": "Ricky Pearsall",
+        "position": "WR",
+        "teamId": "sf",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Aug 13",
+        "updatedAt": "Aug 13",
+        "details": "Ricky Pearsall (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Ricky Pearsall (WR) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -2934,7 +2893,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa State",
         "experience": "5 yrs exp",
-        "statsHighlight": "41 CAR, 222 YDS, 2 TD"
+        "statsHighlight": "46 CAR, 232 YDS, 2 TD"
       },
       {
         "id": "p-sf-3117251",
@@ -2946,19 +2905,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Stanford",
         "experience": "10 yrs exp",
-        "statsHighlight": "40 REC, 431 YDS, 3 TD"
-      },
-      {
-        "id": "p-sf-4360438",
-        "name": "Brandon Aiyuk",
-        "position": "WR",
-        "number": 11,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png",
-        "status": "Out",
-        "college": "Arizona State",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • WR #11 • Arizona State • 6 yrs exp"
+        "statsHighlight": "52 REC, 513 YDS, 5 TD"
       },
       {
         "id": "p-sf-15818",
@@ -2979,10 +2926,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 5,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/16737.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Texas A&M",
         "experience": "13 yrs exp",
-        "statsHighlight": "27 REC, 420 YDS, 3 TD"
+        "statsHighlight": "39 REC, 622 YDS, 4 TD"
       },
       {
         "id": "p-sf-3126486",
@@ -2991,7 +2938,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 19,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3126486.png",
-        "status": "Active",
+        "status": "Out",
         "college": "South Carolina",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • WR #19 • South Carolina • 8 yrs exp"
@@ -3006,7 +2953,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa",
         "experience": "10 yrs exp",
-        "statsHighlight": "44 REC, 557 YDS, 5 TD"
+        "statsHighlight": "52 REC, 704 YDS, 9 TD"
       },
       {
         "id": "p-sf-4040605",
@@ -3087,7 +3034,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 57,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3916903.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Arkansas",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • LB #57 • Arkansas • 8 yrs exp"
@@ -3123,7 +3070,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 20,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4565200.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Western Kentucky",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • CB #20 • Western Kentucky • 2 yrs exp"
@@ -3141,28 +3088,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • S #27 • Penn State • 4 yrs exp"
       },
       {
-        "id": "p-sf-4696211",
-        "name": "Malik Mustapha",
+        "id": "p-sf-4693337",
+        "name": "Marques Sigle",
         "position": "S",
-        "number": 6,
+        "number": 36,
         "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4696211.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4693337.png",
         "status": "Active",
-        "college": "Wake Forest",
-        "experience": "3 yrs exp",
-        "statsHighlight": "Starter • S #6 • Wake Forest • 3 yrs exp"
+        "college": "Kansas State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • S #36 • Kansas State • 2 yrs exp"
       },
       {
-        "id": "p-sf-3916075",
-        "name": "Colton McKivitz",
+        "id": "p-sf-4240554",
+        "name": "Vederian Lowe",
         "position": "OT",
-        "number": 68,
+        "number": 76,
         "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3916075.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240554.png",
         "status": "Active",
-        "college": "West Virginia",
-        "experience": "7 yrs exp",
-        "statsHighlight": "Starter • OT #68 • West Virginia • 7 yrs exp"
+        "college": "Illinois",
+        "experience": "5 yrs exp",
+        "statsHighlight": "Starter • OT #76 • Illinois • 5 yrs exp"
       },
       {
         "id": "p-sf-13241",
@@ -3195,7 +3142,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 77,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5092959.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Kansas",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • G #77 • Kansas • 3 yrs exp"
@@ -3267,10 +3214,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 10,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241464.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Alabama",
         "experience": "6 yrs exp",
-        "statsHighlight": "QB #10 • Alabama • 6 yrs exp"
+        "statsHighlight": "19/36, 230 YDS, 2 TD, 1 INT"
       },
       {
         "id": "p-sf-4430431",
@@ -3294,7 +3241,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Indiana",
         "experience": "Rookie",
-        "statsHighlight": "79 CAR, 356 YDS, 2 TD"
+        "statsHighlight": "94 CAR, 395 YDS, 2 TD"
       },
       {
         "id": "p-sf-4685397",
@@ -3303,7 +3250,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 29,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685397.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Oregon",
         "experience": "2 yrs exp",
         "statsHighlight": "RB #29 • Oregon • 2 yrs exp"
@@ -3357,30 +3304,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #17 • Ole Miss • 2 yrs exp"
       },
       {
-        "id": "p-sf-16731",
-        "name": "Brandin Cooks",
-        "position": "WR",
-        "number": 84,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/16731.png",
-        "status": "Active",
-        "college": "Oregon State",
-        "experience": "13 yrs exp",
-        "statsHighlight": "WR #84 • Oregon State • 13 yrs exp"
-      },
-      {
-        "id": "p-sf-4710714",
-        "name": "De'Zhaun Stribling",
-        "position": "WR",
-        "number": 7,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710714.png",
-        "status": "IR",
-        "college": "Ole Miss",
-        "experience": "Rookie",
-        "statsHighlight": "WR #7 • Ole Miss • Rookie"
-      },
-      {
         "id": "p-sf-3895856",
         "name": "Christian Kirk",
         "position": "WR",
@@ -3403,6 +3326,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Florida",
         "experience": "3 yrs exp",
         "statsHighlight": "WR #1 • Florida • 3 yrs exp"
+      },
+      {
+        "id": "p-sf-4710714",
+        "name": "De'Zhaun Stribling",
+        "position": "WR",
+        "number": 7,
+        "teamId": "sf",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710714.png",
+        "status": "IR",
+        "college": "Ole Miss",
+        "experience": "Rookie",
+        "statsHighlight": "WR #7 • Ole Miss • Rookie"
       },
       {
         "id": "p-sf-3047876",
@@ -3453,18 +3388,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #88 • California • 4 yrs exp"
       },
       {
-        "id": "p-sf-4034862",
-        "name": "Jack Stoll",
-        "position": "TE",
-        "number": 89,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4034862.png",
-        "status": "Active",
-        "college": "Nebraska",
-        "experience": "6 yrs exp",
-        "statsHighlight": "TE #89 • Nebraska • 6 yrs exp"
-      },
-      {
         "id": "p-sf-4432244",
         "name": "Romello Height",
         "position": "DE",
@@ -3495,7 +3418,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 47,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039029.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Notre Dame",
         "experience": "4 yrs exp",
         "statsHighlight": "DE #47 • Notre Dame • 4 yrs exp"
@@ -3549,6 +3472,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #55 • Washington • 1 yr exp"
       },
       {
+        "id": "p-sf-4686308",
+        "name": "C.J. West",
+        "position": "DT",
+        "number": 90,
+        "teamId": "sf",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4686308.png",
+        "status": "Out",
+        "college": "Indiana",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DT #90 • Indiana • 2 yrs exp"
+      },
+      {
         "id": "p-sf-4430835",
         "name": "Alfred Collins",
         "position": "DT",
@@ -3559,18 +3494,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas",
         "experience": "2 yrs exp",
         "statsHighlight": "DT #95 • Texas • 2 yrs exp"
-      },
-      {
-        "id": "p-sf-4686308",
-        "name": "C.J. West",
-        "position": "DT",
-        "number": 99,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4686308.png",
-        "status": "IR",
-        "college": "Indiana",
-        "experience": "2 yrs exp",
-        "statsHighlight": "DT #99 • Indiana • 2 yrs exp"
       },
       {
         "id": "p-sf-4685369",
@@ -3597,25 +3520,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #91 • Maryland • 4 yrs exp"
       },
       {
-        "id": "p-sf-4426698",
-        "name": "Tatum Bethune",
-        "position": "LB",
-        "number": 48,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426698.png",
-        "status": "Active",
-        "college": "Florida State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #48 • Florida State • 3 yrs exp"
-      },
-      {
         "id": "p-sf-3116097",
         "name": "Luke Gifford",
         "position": "LB",
         "number": 51,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3116097.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Nebraska",
         "experience": "8 yrs exp",
         "statsHighlight": "LB #51 • Nebraska • 8 yrs exp"
@@ -3669,6 +3580,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #59 • Oklahoma • 9 yrs exp"
       },
       {
+        "id": "p-sf-4240542",
+        "name": "Nate Hobbs",
+        "position": "CB",
+        "number": 22,
+        "teamId": "sf",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240542.png",
+        "status": "Active",
+        "college": "Illinois",
+        "experience": "6 yrs exp",
+        "statsHighlight": "CB #22 • Illinois • 6 yrs exp"
+      },
+      {
         "id": "p-sf-4685523",
         "name": "Ephesians Prysock",
         "position": "CB",
@@ -3679,18 +3602,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Washington",
         "experience": "Rookie",
         "statsHighlight": "CB #28 • Washington • Rookie"
-      },
-      {
-        "id": "p-sf-4240542",
-        "name": "Nate Hobbs",
-        "position": "CB",
-        "number": 22,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240542.png",
-        "status": "IR",
-        "college": "Illinois",
-        "experience": "6 yrs exp",
-        "statsHighlight": "CB #22 • Illinois • 6 yrs exp"
       },
       {
         "id": "p-sf-3858271",
@@ -3705,18 +3616,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #24 • California • 7 yrs exp"
       },
       {
-        "id": "p-sf-4693337",
-        "name": "Marques Sigle",
-        "position": "S",
-        "number": 36,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4693337.png",
-        "status": "Active",
-        "college": "Kansas State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "S #36 • Kansas State • 2 yrs exp"
-      },
-      {
         "id": "p-sf-3057524",
         "name": "Siran Neal",
         "position": "S",
@@ -3727,6 +3626,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Jacksonville State",
         "experience": "9 yrs exp",
         "statsHighlight": "S #33 • Jacksonville State • 9 yrs exp"
+      },
+      {
+        "id": "p-sf-4696211",
+        "name": "Malik Mustapha",
+        "position": "S",
+        "number": 6,
+        "teamId": "sf",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4696211.png",
+        "status": "Out",
+        "college": "Wake Forest",
+        "experience": "3 yrs exp",
+        "statsHighlight": "S #6 • Wake Forest • 3 yrs exp"
       },
       {
         "id": "p-sf-4239088",
@@ -3741,28 +3652,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #29 • Cincinnati • 5 yrs exp"
       },
       {
-        "id": "p-sf-4691556",
-        "name": "Enrique Cruz Jr.",
+        "id": "p-sf-3920814",
+        "name": "Austen Pleasants",
         "position": "OT",
-        "number": 69,
+        "number": 62,
         "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4691556.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3920814.png",
         "status": "Active",
-        "college": "Kansas",
-        "experience": "Rookie",
-        "statsHighlight": "OT #69 • Kansas • Rookie"
-      },
-      {
-        "id": "p-sf-4240554",
-        "name": "Vederian Lowe",
-        "position": "OT",
-        "number": 76,
-        "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240554.png",
-        "status": "Active",
-        "college": "Illinois",
-        "experience": "5 yrs exp",
-        "statsHighlight": "OT #76 • Illinois • 5 yrs exp"
+        "college": "Ohio",
+        "experience": "2 yrs exp",
+        "statsHighlight": "OT #62 • Ohio • 2 yrs exp"
       },
       {
         "id": "p-sf-4565779",
@@ -3777,6 +3676,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #74 • Washington • Rookie"
       },
       {
+        "id": "p-sf-4691556",
+        "name": "Enrique Cruz Jr.",
+        "position": "OT",
+        "number": 69,
+        "teamId": "sf",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4691556.png",
+        "status": "Active",
+        "college": "Kansas",
+        "experience": "Rookie",
+        "statsHighlight": "OT #69 • Kansas • Rookie"
+      },
+      {
         "id": "p-sf-4247590",
         "name": "Nick Zakelj",
         "position": "OT",
@@ -3789,16 +3700,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #63 • Fordham • 4 yrs exp"
       },
       {
-        "id": "p-sf-3920814",
-        "name": "Austen Pleasants",
+        "id": "p-sf-3916075",
+        "name": "Colton McKivitz",
         "position": "OT",
-        "number": 62,
+        "number": 68,
         "teamId": "sf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3920814.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3916075.png",
         "status": "IR",
-        "college": "Ohio",
-        "experience": "2 yrs exp",
-        "statsHighlight": "OT #62 • Ohio • 2 yrs exp"
+        "college": "West Virginia",
+        "experience": "7 yrs exp",
+        "statsHighlight": "OT #68 • West Virginia • 7 yrs exp"
       },
       {
         "id": "p-sf-4372774",
@@ -3840,23 +3751,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "M&T Bank Stadium",
     "record": {
       "wins": 4,
-      "losses": 6,
+      "losses": 8,
       "ties": 0
     },
     "rankInDivision": "Active in AFC North",
     "nextGame": {
-      "week": 11,
-      "opponent": "Carolina Panthers",
-      "opponentAbbr": "CAR",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-      "isHome": false,
-      "date": "Sun, Nov 22",
+      "week": 14,
+      "opponent": "Tampa Bay Buccaneers",
+      "opponentAbbr": "TB",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "isHome": true,
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "Fox",
       "broadcastNetwork": "Fox",
       "spread": "BAL Live Line",
-      "stadium": "Bank of America Stadium",
-      "venue": "Bank of America Stadium",
+      "stadium": "M&T Bank Stadium",
+      "venue": "M&T Bank Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -3997,10 +3908,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Carolina Panthers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "33-35",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -4009,10 +3921,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Houston Texans",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "23-26",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -4090,6 +4003,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jovaughn Gwyn (G) is listed as Injured Reserve (Undisclosed)."
       },
       {
+        "id": "bal-inj-4832793",
+        "playerName": "Olaivavega Ioane",
+        "position": "G",
+        "teamId": "bal",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "Olaivavega Ioane (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Olaivavega Ioane (G) is listed as Out (Undisclosed)."
+      },
+      {
         "id": "bal-inj-4686768",
         "playerName": "Gerad Lichtenhan",
         "position": "OT",
@@ -4123,23 +4049,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Jaylinn Hawkins (S) is listed as Out (Undisclosed).",
         "practiceStatus": "Jaylinn Hawkins (S) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "bal-inj-3126356",
-        "playerName": "Marlon Humphrey",
-        "position": "CB",
-        "teamId": "bal",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Marlon Humphrey (CB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Marlon Humphrey (CB) is listed as Out (Undisclosed)."
       },
       {
         "id": "bal-inj-4426372",
@@ -4162,8 +4075,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Nnamdi Madubuike (DT) is listed as Out (Undisclosed).",
         "practiceStatus": "Nnamdi Madubuike (DT) is listed as Out (Undisclosed)."
       },
@@ -4188,8 +4101,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
         "details": "Lamar Jackson (QB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Lamar Jackson (QB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -4214,8 +4127,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 3",
-        "updatedAt": "Nov 3",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
         "details": "Tyler Loop (PK) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Tyler Loop (PK) is listed as Injured Reserve (Undisclosed)."
       },
@@ -4307,7 +4220,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Alabama",
         "experience": "11 yrs exp",
-        "statsHighlight": "185 CAR, 699 YDS, 10 TD"
+        "statsHighlight": "218 CAR, 876 YDS, 11 TD"
       },
       {
         "id": "p-bal-4360939",
@@ -4319,7 +4232,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Minnesota",
         "experience": "6 yrs exp",
-        "statsHighlight": "23 REC, 336 YDS, 1 TD"
+        "statsHighlight": "25 REC, 403 YDS, 2 TD"
       },
       {
         "id": "p-bal-4429615",
@@ -4331,7 +4244,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Boston College",
         "experience": "4 yrs exp",
-        "statsHighlight": "49 REC, 688 YDS, 3 TD"
+        "statsHighlight": "62 REC, 895 YDS, 4 TD"
       },
       {
         "id": "p-bal-3116365",
@@ -4343,7 +4256,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma",
         "experience": "9 yrs exp",
-        "statsHighlight": "39 REC, 319 YDS, 1 TD"
+        "statsHighlight": "43 REC, 353 YDS, 1 TD"
       },
       {
         "id": "p-bal-4035245",
@@ -4403,7 +4316,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "NC State",
         "experience": "11 yrs exp",
-        "statsHighlight": "33/49, 340 YDS, 1 INT"
+        "statsHighlight": "70/113, 867 YDS, 2 TD, 2 INT"
       },
       {
         "id": "p-bal-4870847",
@@ -4466,16 +4379,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #32 • Clemson • 4 yrs exp"
       },
       {
-        "id": "p-bal-3126356",
-        "name": "Marlon Humphrey",
+        "id": "p-bal-4575483",
+        "name": "T.J. Tampa",
         "position": "CB",
-        "number": 44,
+        "number": 27,
         "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3126356.png",
-        "status": "Out",
-        "college": "Alabama",
-        "experience": "10 yrs exp",
-        "statsHighlight": "Starter • CB #44 • Alabama • 10 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4575483.png",
+        "status": "Active",
+        "college": "Iowa State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • CB #27 • Iowa State • 3 yrs exp"
       },
       {
         "id": "p-bal-4601278",
@@ -4544,7 +4457,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 71,
         "teamId": "bal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4832793.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Penn State",
         "experience": "Rookie",
         "statsHighlight": "Starter • G #71 • Penn State • Rookie"
@@ -4577,13 +4490,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-bal-4243371",
         "name": "Riley Patterson",
         "position": "PK",
-        "number": 0,
+        "number": 35,
         "teamId": "bal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243371.png",
         "status": "Active",
         "college": "Memphis",
         "experience": "6 yrs exp",
-        "statsHighlight": "Starter • PK #0 • Memphis • 6 yrs exp"
+        "statsHighlight": "Starter • PK #35 • Memphis • 6 yrs exp"
       },
       {
         "id": "p-bal-5084956",
@@ -4622,18 +4535,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #12 • UConn • Rookie"
       },
       {
-        "id": "p-bal-4428512",
-        "name": "Kedon Slovis",
-        "position": "QB",
-        "number": 18,
-        "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
-        "status": "Active",
-        "college": "BYU",
-        "experience": "2 yrs exp",
-        "statsHighlight": "QB #18 • BYU • 2 yrs exp"
-      },
-      {
         "id": "p-bal-4035671",
         "name": "Tyler Huntley",
         "position": "QB",
@@ -4667,7 +4568,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma State",
         "experience": "8 yrs exp",
-        "statsHighlight": "36 CAR, 244 YDS, 1 TD"
+        "statsHighlight": "50 CAR, 354 YDS, 3 TD"
+      },
+      {
+        "id": "p-bal-4690013",
+        "name": "Rasheen Ali",
+        "position": "RB",
+        "number": 26,
+        "teamId": "bal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4690013.png",
+        "status": "Active",
+        "college": "Marshall",
+        "experience": "3 yrs exp",
+        "statsHighlight": "RB #26 • Marshall • 3 yrs exp"
       },
       {
         "id": "p-bal-4685526",
@@ -4682,16 +4595,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #23 • Clemson • Rookie"
       },
       {
-        "id": "p-bal-4690013",
-        "name": "Rasheen Ali",
-        "position": "RB",
-        "number": 26,
+        "id": "p-bal-4877203",
+        "name": "Gage Larvadain",
+        "position": "WR",
+        "number": 82,
         "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4690013.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4877203.png",
         "status": "Active",
-        "college": "Marshall",
-        "experience": "3 yrs exp",
-        "statsHighlight": "RB #26 • Marshall • 3 yrs exp"
+        "college": "South Carolina",
+        "experience": "2 yrs exp",
+        "statsHighlight": "WR #82 • South Carolina • 2 yrs exp"
       },
       {
         "id": "p-bal-5088338",
@@ -4718,18 +4631,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #81 • North Carolina • 3 yrs exp"
       },
       {
-        "id": "p-bal-4690143",
-        "name": "LaJohntay Wester",
-        "position": "WR",
-        "number": 10,
-        "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4690143.png",
-        "status": "Active",
-        "college": "Colorado",
-        "experience": "2 yrs exp",
-        "statsHighlight": "WR #10 • Colorado • 2 yrs exp"
-      },
-      {
         "id": "p-bal-2576581",
         "name": "Chris Moore",
         "position": "WR",
@@ -4740,18 +4641,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Cincinnati",
         "experience": "10 yrs exp",
         "statsHighlight": "WR #17 • Cincinnati • 10 yrs exp"
-      },
-      {
-        "id": "p-bal-4876132",
-        "name": "Josh Cuevas",
-        "position": "TE",
-        "number": 85,
-        "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876132.png",
-        "status": "Active",
-        "college": "Alabama",
-        "experience": "Rookie",
-        "statsHighlight": "TE #85 • Alabama • Rookie"
       },
       {
         "id": "p-bal-4432260",
@@ -4766,16 +4655,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #88 • SMU • Rookie"
       },
       {
-        "id": "p-bal-3052897",
-        "name": "Durham Smythe",
+        "id": "p-bal-4876132",
+        "name": "Josh Cuevas",
         "position": "TE",
-        "number": 80,
+        "number": 85,
         "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3052897.png",
-        "status": "IR",
-        "college": "Notre Dame",
-        "experience": "9 yrs exp",
-        "statsHighlight": "TE #80 • Notre Dame • 9 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876132.png",
+        "status": "Active",
+        "college": "Alabama",
+        "experience": "Rookie",
+        "statsHighlight": "TE #85 • Alabama • Rookie"
       },
       {
         "id": "p-bal-2576399",
@@ -4790,6 +4679,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #87 • Ohio State • 11 yrs exp"
       },
       {
+        "id": "p-bal-3052897",
+        "name": "Durham Smythe",
+        "position": "TE",
+        "number": 80,
+        "teamId": "bal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3052897.png",
+        "status": "IR",
+        "college": "Notre Dame",
+        "experience": "9 yrs exp",
+        "statsHighlight": "TE #80 • Notre Dame • 9 yrs exp"
+      },
+      {
         "id": "p-bal-15846",
         "name": "John Jenkins",
         "position": "DT",
@@ -4800,6 +4701,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Georgia",
         "experience": "14 yrs exp",
         "statsHighlight": "DT #94 • Georgia • 14 yrs exp"
+      },
+      {
+        "id": "p-bal-3915837",
+        "name": "Broderick Washington Jr.",
+        "position": "DT",
+        "number": 96,
+        "teamId": "bal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3915837.png",
+        "status": "Active",
+        "college": "Texas Tech",
+        "experience": "7 yrs exp",
+        "statsHighlight": "DT #96 • Texas Tech • 7 yrs exp"
       },
       {
         "id": "p-bal-4565311",
@@ -4814,16 +4727,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #90 • Virginia Tech • 2 yrs exp"
       },
       {
-        "id": "p-bal-3915837",
-        "name": "Broderick Washington Jr.",
+        "id": "p-bal-5211114",
+        "name": "David Olajiga",
         "position": "DT",
-        "number": 96,
+        "number": 65,
         "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3915837.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5211114.png",
         "status": "Active",
-        "college": "Texas Tech",
-        "experience": "7 yrs exp",
-        "statsHighlight": "DT #96 • Texas Tech • 7 yrs exp"
+        "college": "Central Missouri",
+        "experience": "1 yr exp",
+        "statsHighlight": "DT #65 • Central Missouri • 1 yr exp"
       },
       {
         "id": "p-bal-4698244",
@@ -4910,6 +4823,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #3 • Colorado • 10 yrs exp"
       },
       {
+        "id": "p-bal-3126356",
+        "name": "Marlon Humphrey",
+        "position": "CB",
+        "number": 44,
+        "teamId": "bal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3126356.png",
+        "status": "Active",
+        "college": "Alabama",
+        "experience": "10 yrs exp",
+        "statsHighlight": "CB #44 • Alabama • 10 yrs exp"
+      },
+      {
         "id": "p-bal-4694334",
         "name": "Keyon Martin",
         "position": "CB",
@@ -4920,18 +4845,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Louisiana",
         "experience": "2 yrs exp",
         "statsHighlight": "CB #38 • Louisiana • 2 yrs exp"
-      },
-      {
-        "id": "p-bal-4575483",
-        "name": "T.J. Tampa",
-        "position": "CB",
-        "number": 27,
-        "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4575483.png",
-        "status": "Active",
-        "college": "Iowa State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #27 • Iowa State • 3 yrs exp"
       },
       {
         "id": "p-bal-4035463",
@@ -4994,16 +4907,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #41 • Auburn • Rookie"
       },
       {
-        "id": "p-bal-4769895",
-        "name": "Carson Vinson",
-        "position": "OT",
-        "number": 76,
+        "id": "p-bal-2969961",
+        "name": "Rayshawn Jenkins",
+        "position": "S",
+        "number": 36,
         "teamId": "bal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4769895.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2969961.png",
         "status": "Active",
-        "college": "Alabama A&M",
-        "experience": "2 yrs exp",
-        "statsHighlight": "OT #76 • Alabama A&M • 2 yrs exp"
+        "college": "Miami",
+        "experience": "10 yrs exp",
+        "statsHighlight": "S #36 • Miami • 10 yrs exp"
       },
       {
         "id": "p-bal-3701582",
@@ -5028,6 +4941,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "LSU",
         "experience": "2 yrs exp",
         "statsHighlight": "OT #51 • LSU • 2 yrs exp"
+      },
+      {
+        "id": "p-bal-4769895",
+        "name": "Carson Vinson",
+        "position": "OT",
+        "number": 76,
+        "teamId": "bal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4769895.png",
+        "status": "Active",
+        "college": "Alabama A&M",
+        "experience": "2 yrs exp",
+        "statsHighlight": "OT #76 • Alabama A&M • 2 yrs exp"
       },
       {
         "id": "p-bal-4686768",
@@ -5057,13 +4982,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-bal-4036444",
         "name": "Ryan Neuzil",
         "position": "C",
-        "number": 64,
+        "number": 58,
         "teamId": "bal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4036444.png",
         "status": "Active",
         "college": "App State",
         "experience": "5 yrs exp",
-        "statsHighlight": "C #64 • App State • 5 yrs exp"
+        "statsHighlight": "C #58 • App State • 5 yrs exp"
       },
       {
         "id": "p-bal-3042738",
@@ -5116,18 +5041,18 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
     "stadium": "Ford Field",
     "record": {
-      "wins": 7,
-      "losses": 2,
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     "rankInDivision": "Active in NFC North",
     "nextGame": {
-      "week": 11,
-      "opponent": "Tampa Bay Buccaneers",
-      "opponentAbbr": "TB",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "week": 14,
+      "opponent": "Tennessee Titans",
+      "opponentAbbr": "TEN",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
       "isHome": true,
-      "date": "Sun, Nov 22",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "Fox",
       "broadcastNetwork": "Fox",
@@ -5261,10 +5186,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Tampa Bay Buccaneers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "31-21",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -5273,10 +5199,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Chicago Bears",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "35-39",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -5285,10 +5212,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Atlanta Falcons",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "20-12",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -5353,56 +5281,30 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "det-inj-4361788",
-        "playerName": "Cade Mays",
-        "position": "C",
-        "teamId": "det",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Cade Mays (C) is listed as Out (Undisclosed).",
-        "practiceStatus": "Cade Mays (C) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "det-inj-4912274",
-        "playerName": "Sione Vaki",
+        "id": "det-inj-4429795",
+        "playerName": "Jahmyr Gibbs",
         "position": "RB",
         "teamId": "det",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Sione Vaki (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Sione Vaki (RB) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jahmyr Gibbs (RB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Jahmyr Gibbs (RB) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "det-inj-4036507",
-        "playerName": "Joe Bachie",
-        "position": "LB",
+        "id": "det-inj-4373825",
+        "playerName": "Penei Sewell",
+        "position": "OT",
         "teamId": "det",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Joe Bachie (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Joe Bachie (LB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "det-inj-4027919",
-        "playerName": "Khalil Dorsey",
-        "position": "CB",
-        "teamId": "det",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Khalil Dorsey (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Khalil Dorsey (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Penei Sewell (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Penei Sewell (OT) is listed as Out (Undisclosed)."
       },
       {
         "id": "det-inj-4569323",
@@ -5418,17 +5320,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Thomas Harper (S) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "det-inj-4361861",
-        "playerName": "Tyler Lacy",
-        "position": "DT",
+        "id": "det-inj-4685461",
+        "playerName": "Derrick Moore",
+        "position": "DE",
         "teamId": "det",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Tyler Lacy (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Tyler Lacy (DT) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Derrick Moore (DE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Derrick Moore (DE) is listed as Out (Undisclosed)."
       },
       {
         "id": "det-inj-4566092",
@@ -5437,24 +5339,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "det",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Ennis Rakestraw Jr. (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Ennis Rakestraw Jr. (CB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "det-inj-3139387",
-        "playerName": "D.J. Reed",
-        "position": "CB",
-        "teamId": "det",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "D.J. Reed (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "D.J. Reed (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Ennis Rakestraw Jr. (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Ennis Rakestraw Jr. (CB) is listed as Out (Undisclosed)."
       },
       {
         "id": "det-inj-4611506",
@@ -5477,8 +5366,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 7",
-        "updatedAt": "Nov 7",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
         "details": "Jack Campbell (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jack Campbell (LB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -5494,6 +5383,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 25",
         "details": "Damone Clark (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Damone Clark (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "det-inj-5103940",
+        "playerName": "Skyler Gill-Howard",
+        "position": "DT",
+        "teamId": "det",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 25",
+        "updatedAt": "Nov 25",
+        "details": "Skyler Gill-Howard (DT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Skyler Gill-Howard (DT) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "det-inj-4372099",
@@ -5546,6 +5448,32 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Sep 22",
         "details": "Avonte Maddox (CB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Avonte Maddox (CB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "det-inj-5209589",
+        "playerName": "Giovanni Manu",
+        "position": "OT",
+        "teamId": "det",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Aug 31",
+        "updatedAt": "Aug 31",
+        "details": "Giovanni Manu (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Giovanni Manu (OT) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "det-inj-4361788",
+        "playerName": "Cade Mays",
+        "position": "C",
+        "teamId": "det",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Cade Mays (C) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Cade Mays (C) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -5571,7 +5499,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "California",
         "experience": "11 yrs exp",
-        "statsHighlight": "20 CAR, 23 YDS, 1 TD"
+        "statsHighlight": "34 CAR, 55 YDS, 1 TD"
       },
       {
         "id": "p-det-4429795",
@@ -5580,10 +5508,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 0,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Alabama",
         "experience": "4 yrs exp",
-        "statsHighlight": "199 CAR, 1000 YDS, 11 TD"
+        "statsHighlight": "260 CAR, 1337 YDS, 17 TD"
       },
       {
         "id": "p-det-4361529",
@@ -5607,7 +5535,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "USC",
         "experience": "6 yrs exp",
-        "statsHighlight": "65 REC, 755 YDS, 7 TD"
+        "statsHighlight": "83 REC, 999 YDS, 8 TD"
       },
       {
         "id": "p-det-4426388",
@@ -5619,7 +5547,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Alabama",
         "experience": "5 yrs exp",
-        "statsHighlight": "32 REC, 518 YDS, 5 TD"
+        "statsHighlight": "43 REC, 707 YDS, 6 TD"
       },
       {
         "id": "p-det-4430027",
@@ -5631,7 +5559,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa",
         "experience": "4 yrs exp",
-        "statsHighlight": "36 REC, 415 YDS, 3 TD"
+        "statsHighlight": "46 REC, 544 YDS, 4 TD"
       },
       {
         "id": "p-det-4372099",
@@ -5676,7 +5604,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 8,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685461.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Michigan",
         "experience": "Rookie",
         "statsHighlight": "Starter • DE #8 • Michigan • Rookie"
@@ -5730,16 +5658,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #53 • Saginaw Valley State • 4 yrs exp"
       },
       {
-        "id": "p-det-4241411",
-        "name": "Malcolm Rodriguez",
+        "id": "p-det-4035434",
+        "name": "Devin White",
         "position": "LB",
-        "number": 44,
+        "number": 45,
         "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241411.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035434.png",
         "status": "Active",
-        "college": "Oklahoma State",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • LB #44 • Oklahoma State • 5 yrs exp"
+        "college": "LSU",
+        "experience": "8 yrs exp",
+        "statsHighlight": "Starter • LB #45 • LSU • 8 yrs exp"
       },
       {
         "id": "p-det-4038849",
@@ -5772,7 +5700,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 4,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3139387.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Kansas State",
         "experience": "9 yrs exp",
         "statsHighlight": "Starter • CB #4 • Kansas State • 9 yrs exp"
@@ -5790,16 +5718,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #23 • Temple • 8 yrs exp"
       },
       {
-        "id": "p-det-4360383",
-        "name": "Kerby Joseph",
+        "id": "p-det-3045463",
+        "name": "Chuck Clark",
         "position": "S",
-        "number": 31,
+        "number": 36,
         "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360383.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3045463.png",
         "status": "Active",
-        "college": "Illinois",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • S #31 • Illinois • 5 yrs exp"
+        "college": "Virginia Tech",
+        "experience": "10 yrs exp",
+        "statsHighlight": "Starter • S #36 • Virginia Tech • 10 yrs exp"
+      },
+      {
+        "id": "p-det-4241217",
+        "name": "Larry Borom",
+        "position": "OT",
+        "number": 79,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241217.png",
+        "status": "Active",
+        "college": "Missouri",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • OT #79 • Missouri • 6 yrs exp"
       },
       {
         "id": "p-det-5081450",
@@ -5812,18 +5752,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Clemson",
         "experience": "Rookie",
         "statsHighlight": "Starter • OT #76 • Clemson • Rookie"
-      },
-      {
-        "id": "p-det-4373825",
-        "name": "Penei Sewell",
-        "position": "OT",
-        "number": 58,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4373825.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • OT #58 • Oregon • 6 yrs exp"
       },
       {
         "id": "p-det-4427864",
@@ -5850,16 +5778,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • G #69 • Georgia • 2 yrs exp"
       },
       {
-        "id": "p-det-4361788",
-        "name": "Cade Mays",
-        "position": "C",
-        "number": 64,
+        "id": "p-det-4361425",
+        "name": "Juice Scruggs",
+        "position": "G",
+        "number": 70,
         "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361788.png",
-        "status": "Out",
-        "college": "Tennessee",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • C #64 • Tennessee • 5 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361425.png",
+        "status": "Active",
+        "college": "Penn State",
+        "experience": "4 yrs exp",
+        "statsHighlight": "Starter • G #70 • Penn State • 4 yrs exp"
       },
       {
         "id": "p-det-4689936",
@@ -5916,10 +5844,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 33,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4912274.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Utah",
         "experience": "3 yrs exp",
-        "statsHighlight": "36 CAR, 163 YDS"
+        "statsHighlight": "52 CAR, 231 YDS"
       },
       {
         "id": "p-det-4383429",
@@ -5944,18 +5872,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Northwestern",
         "experience": "6 yrs exp",
         "statsHighlight": "RB #38 • Northwestern • 6 yrs exp"
-      },
-      {
-        "id": "p-det-4432545",
-        "name": "Jabari Small",
-        "position": "RB",
-        "number": 26,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432545.png",
-        "status": "Active",
-        "college": "Tennessee",
-        "experience": "1 yr exp",
-        "statsHighlight": "RB #26 • Tennessee • 1 yr exp"
       },
       {
         "id": "p-det-2580216",
@@ -6078,37 +5994,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #92 • Houston • 6 yrs exp"
       },
       {
-        "id": "p-det-4685442",
-        "name": "Anthony Lucas",
-        "position": "DE",
-        "number": 61,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685442.png",
-        "status": "Active",
-        "college": "USC",
-        "experience": "Rookie",
-        "statsHighlight": "DE #61 • USC • Rookie"
-      },
-      {
-        "id": "p-det-5103940",
-        "name": "Skyler Gill-Howard",
-        "position": "DT",
-        "number": 50,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5103940.png",
-        "status": "Active",
-        "college": "Texas Tech",
-        "experience": "Rookie",
-        "statsHighlight": "DT #50 • Texas Tech • Rookie"
-      },
-      {
         "id": "p-det-4361861",
         "name": "Tyler Lacy",
         "position": "DT",
         "number": 93,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361861.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Oklahoma State",
         "experience": "4 yrs exp",
         "statsHighlight": "DT #93 • Oklahoma State • 4 yrs exp"
@@ -6124,6 +6016,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "LSU",
         "experience": "3 yrs exp",
         "statsHighlight": "DT #94 • LSU • 3 yrs exp"
+      },
+      {
+        "id": "p-det-5103940",
+        "name": "Skyler Gill-Howard",
+        "position": "DT",
+        "number": 50,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5103940.png",
+        "status": "IR",
+        "college": "Texas Tech",
+        "experience": "Rookie",
+        "statsHighlight": "DT #50 • Texas Tech • Rookie"
       },
       {
         "id": "p-det-4034861",
@@ -6144,7 +6048,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 35,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4036507.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Michigan State",
         "experience": "7 yrs exp",
         "statsHighlight": "LB #35 • Michigan State • 7 yrs exp"
@@ -6162,6 +6066,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #40 • Auburn • 6 yrs exp"
       },
       {
+        "id": "p-det-4569465",
+        "name": "Jack Campbell",
+        "position": "LB",
+        "number": 46,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569465.png",
+        "status": "IR",
+        "college": "Iowa",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #46 • Iowa • 4 yrs exp"
+      },
+      {
         "id": "p-det-4038432",
         "name": "Amen Ogbongbemiga",
         "position": "LB",
@@ -6177,25 +6093,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-det-4689333",
         "name": "Tyrus Wheat",
         "position": "LB",
-        "number": 59,
+        "number": 90,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4689333.png",
         "status": "Active",
         "college": "Mississippi State",
         "experience": "4 yrs exp",
-        "statsHighlight": "LB #59 • Mississippi State • 4 yrs exp"
-      },
-      {
-        "id": "p-det-4569465",
-        "name": "Jack Campbell",
-        "position": "LB",
-        "number": 46,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569465.png",
-        "status": "IR",
-        "college": "Iowa",
-        "experience": "4 yrs exp",
-        "statsHighlight": "LB #46 • Iowa • 4 yrs exp"
+        "statsHighlight": "LB #90 • Mississippi State • 4 yrs exp"
       },
       {
         "id": "p-det-4362636",
@@ -6210,16 +6114,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #11 • LSU • 5 yrs exp"
       },
       {
-        "id": "p-det-4035434",
-        "name": "Devin White",
+        "id": "p-det-4241411",
+        "name": "Malcolm Rodriguez",
         "position": "LB",
-        "number": 45,
+        "number": 44,
         "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035434.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241411.png",
         "status": "IR",
-        "college": "LSU",
-        "experience": "8 yrs exp",
-        "statsHighlight": "LB #45 • LSU • 8 yrs exp"
+        "college": "Oklahoma State",
+        "experience": "5 yrs exp",
+        "statsHighlight": "LB #44 • Oklahoma State • 5 yrs exp"
       },
       {
         "id": "p-det-4896353",
@@ -6232,18 +6136,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Michigan",
         "experience": "Rookie",
         "statsHighlight": "LB #41 • Michigan • Rookie"
-      },
-      {
-        "id": "p-det-4567219",
-        "name": "Owen Pappoe",
-        "position": "LB",
-        "number": 51,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567219.png",
-        "status": "Active",
-        "college": "Auburn",
-        "experience": "4 yrs exp",
-        "statsHighlight": "LB #51 • Auburn • 4 yrs exp"
       },
       {
         "id": "p-det-5093004",
@@ -6264,7 +6156,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 30,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4027919.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Northern Arizona",
         "experience": "6 yrs exp",
         "statsHighlight": "CB #30 • Northern Arizona • 6 yrs exp"
@@ -6276,10 +6168,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 2,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4566092.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Missouri",
         "experience": "3 yrs exp",
         "statsHighlight": "CB #2 • Missouri • 3 yrs exp"
+      },
+      {
+        "id": "p-det-5143915",
+        "name": "Nick Whiteside",
+        "position": "CB",
+        "number": 38,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5143915.png",
+        "status": "Active",
+        "college": "Saginaw Valley State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "CB #38 • Saginaw Valley State • 2 yrs exp"
       },
       {
         "id": "p-det-3123938",
@@ -6294,18 +6198,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #29 • Pittsburgh • 9 yrs exp"
       },
       {
-        "id": "p-det-3045463",
-        "name": "Chuck Clark",
-        "position": "S",
-        "number": 36,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3045463.png",
-        "status": "Active",
-        "college": "Virginia Tech",
-        "experience": "10 yrs exp",
-        "statsHighlight": "S #36 • Virginia Tech • 10 yrs exp"
-      },
-      {
         "id": "p-det-4372459",
         "name": "Christian Izien",
         "position": "S",
@@ -6316,6 +6208,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Rutgers",
         "experience": "4 yrs exp",
         "statsHighlight": "S #5 • Rutgers • 4 yrs exp"
+      },
+      {
+        "id": "p-det-4360383",
+        "name": "Kerby Joseph",
+        "position": "S",
+        "number": 31,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360383.png",
+        "status": "Active",
+        "college": "Illinois",
+        "experience": "5 yrs exp",
+        "statsHighlight": "S #31 • Illinois • 5 yrs exp"
       },
       {
         "id": "p-det-4361939",
@@ -6342,18 +6246,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #12 • Notre Dame • 3 yrs exp"
       },
       {
-        "id": "p-det-4241217",
-        "name": "Larry Borom",
-        "position": "OT",
-        "number": 79,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241217.png",
-        "status": "Active",
-        "college": "Missouri",
-        "experience": "6 yrs exp",
-        "statsHighlight": "OT #79 • Missouri • 6 yrs exp"
-      },
-      {
         "id": "p-det-5209589",
         "name": "Giovanni Manu",
         "position": "OT",
@@ -6366,6 +6258,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #59 • British Columbia • 3 yrs exp"
       },
       {
+        "id": "p-det-4373825",
+        "name": "Penei Sewell",
+        "position": "OT",
+        "number": 58,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4373825.png",
+        "status": "Out",
+        "college": "Oregon",
+        "experience": "6 yrs exp",
+        "statsHighlight": "OT #58 • Oregon • 6 yrs exp"
+      },
+      {
         "id": "p-det-4608890",
         "name": "Miles Frazier",
         "position": "G",
@@ -6376,18 +6280,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "LSU",
         "experience": "2 yrs exp",
         "statsHighlight": "G #71 • LSU • 2 yrs exp"
-      },
-      {
-        "id": "p-det-4361425",
-        "name": "Juice Scruggs",
-        "position": "G",
-        "number": 70,
-        "teamId": "det",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361425.png",
-        "status": "Active",
-        "college": "Penn State",
-        "experience": "4 yrs exp",
-        "statsHighlight": "G #70 • Penn State • 4 yrs exp"
       },
       {
         "id": "p-det-4611506",
@@ -6412,6 +6304,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Ohio State",
         "experience": "1 yr exp",
         "statsHighlight": "C #65 • Ohio State • 1 yr exp"
+      },
+      {
+        "id": "p-det-4361788",
+        "name": "Cade Mays",
+        "position": "C",
+        "number": 64,
+        "teamId": "det",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361788.png",
+        "status": "IR",
+        "college": "Tennessee",
+        "experience": "5 yrs exp",
+        "statsHighlight": "C #64 • Tennessee • 5 yrs exp"
       }
     ]
   },
@@ -6428,24 +6332,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
     "stadium": "Highmark Stadium",
     "record": {
-      "wins": 8,
-      "losses": 1,
+      "wins": 10,
+      "losses": 2,
       "ties": 0
     },
     "rankInDivision": "Active in AFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Miami Dolphins",
-      "opponentAbbr": "MIA",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
-      "time": "10:00 AM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "week": 14,
+      "opponent": "Green Bay Packers",
+      "opponentAbbr": "GB",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
+      "time": "5:20 PM",
+      "network": "NBC",
+      "broadcastNetwork": "NBC",
       "spread": "BUF Live Line",
-      "stadium": "Highmark Stadium",
-      "venue": "Highmark Stadium",
+      "stadium": "Lambeau Field",
+      "venue": "Lambeau Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -6573,10 +6477,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Miami Dolphins",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "26-9",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -6585,10 +6490,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Kansas City Chiefs",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
         "isHome": true,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "13-10",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -6597,10 +6503,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New England Patriots",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "24-26",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -6665,56 +6572,30 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "buf-inj-4573699",
-        "playerName": "Jackson Hawes",
-        "position": "TE",
+        "id": "buf-inj-4259166",
+        "playerName": "Terrel Bernard",
+        "position": "LB",
         "teamId": "buf",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jackson Hawes (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Jackson Hawes (TE) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Terrel Bernard (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Terrel Bernard (LB) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "buf-inj-4385690",
-        "playerName": "Dalton Kincaid",
-        "position": "TE",
-        "teamId": "buf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Dalton Kincaid (TE) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "Dalton Kincaid (TE) is listed as Doubtful (Undisclosed)."
-      },
-      {
-        "id": "buf-inj-4379778",
-        "playerName": "Christian Benford",
-        "position": "CB",
-        "teamId": "buf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Christian Benford (CB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Christian Benford (CB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "buf-inj-4036060",
-        "playerName": "Damar Hamlin",
-        "position": "S",
+        "id": "buf-inj-4362506",
+        "playerName": "Greg Rousseau",
+        "position": "LB",
         "teamId": "buf",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Damar Hamlin (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Damar Hamlin (S) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Greg Rousseau (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Greg Rousseau (LB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "buf-inj-4684527",
@@ -6723,24 +6604,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "buf",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "T.J. Sanders (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "T.J. Sanders (DT) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "buf-inj-4568624",
-        "playerName": "Dorian Williams",
-        "position": "LB",
-        "teamId": "buf",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Dorian Williams (LB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Dorian Williams (LB) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "T.J. Sanders (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "T.J. Sanders (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "buf-inj-4685347",
@@ -6763,8 +6631,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 9",
-        "updatedAt": "Nov 9",
+        "lastUpdated": "Dec 2",
+        "updatedAt": "Dec 2",
         "details": "Joshua Palmer (WR) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Joshua Palmer (WR) is listed as Injured Reserve (Undisclosed)."
       },
@@ -6818,7 +6686,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Wyoming",
         "experience": "9 yrs exp",
-        "statsHighlight": "66 CAR, 290 YDS, 11 TD"
+        "statsHighlight": "81 CAR, 403 YDS, 11 TD"
       },
       {
         "id": "p-buf-4379399",
@@ -6830,7 +6698,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Georgia",
         "experience": "5 yrs exp",
-        "statsHighlight": "187 CAR, 971 YDS, 9 TD"
+        "statsHighlight": "256 CAR, 1230 YDS, 12 TD"
       },
       {
         "id": "p-buf-4635008",
@@ -6854,7 +6722,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Maryland",
         "experience": "9 yrs exp",
-        "statsHighlight": "23 REC, 375 YDS, 3 TD"
+        "statsHighlight": "37 REC, 516 YDS, 4 TD"
       },
       {
         "id": "p-buf-4373678",
@@ -6866,7 +6734,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Boise State",
         "experience": "5 yrs exp",
-        "statsHighlight": "33 REC, 438 YDS, 1 TD"
+        "statsHighlight": "46 REC, 662 YDS, 2 TD"
       },
       {
         "id": "p-buf-4385690",
@@ -6875,10 +6743,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 86,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
-        "status": "Doubtful",
+        "status": "Active",
         "college": "Utah",
         "experience": "4 yrs exp",
-        "statsHighlight": "32 REC, 487 YDS, 2 TD"
+        "statsHighlight": "38 REC, 541 YDS, 3 TD"
       },
       {
         "id": "p-buf-4039303",
@@ -6899,7 +6767,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 15,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Miami",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • LB #15 • Miami • 6 yrs exp"
@@ -6911,7 +6779,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 98,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4684527.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "South Carolina",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • DT #98 • South Carolina • 2 yrs exp"
@@ -6935,7 +6803,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 8,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259166.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Baylor",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • LB #8 • Baylor • 5 yrs exp"
@@ -6959,7 +6827,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 42,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4568624.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Tulane",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • LB #42 • Tulane • 4 yrs exp"
@@ -6983,7 +6851,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 47,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4379778.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Villanova",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #47 • Villanova • 5 yrs exp"
@@ -7106,7 +6974,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Florida",
         "experience": "Rookie",
-        "statsHighlight": "Starter • P #39 • Florida • Rookie"
+        "statsHighlight": "1/1, 30 YDS"
       },
       {
         "id": "p-buf-2976549",
@@ -7133,18 +7001,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #11 • Houston • 8 yrs exp"
       },
       {
-        "id": "p-buf-4039034",
-        "name": "Shane Buechele",
-        "position": "QB",
-        "number": 6,
-        "teamId": "buf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039034.png",
-        "status": "Active",
-        "college": "SMU",
-        "experience": "4 yrs exp",
-        "statsHighlight": "QB #6 • SMU • 4 yrs exp"
-      },
-      {
         "id": "p-buf-3915411",
         "name": "Ty Johnson",
         "position": "RB",
@@ -7166,7 +7022,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Kentucky",
         "experience": "3 yrs exp",
-        "statsHighlight": "16 CAR, 52 YDS"
+        "statsHighlight": "21 CAR, 61 YDS"
       },
       {
         "id": "p-buf-4683153",
@@ -7235,7 +7091,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 85,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4573699.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Georgia Tech",
         "experience": "2 yrs exp",
         "statsHighlight": "TE #85 • Georgia Tech • 2 yrs exp"
@@ -7373,6 +7229,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #56 • Troy • 3 yrs exp"
       },
       {
+        "id": "p-buf-2978313",
+        "name": "Shaq Thompson",
+        "position": "LB",
+        "number": 45,
+        "teamId": "buf",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2978313.png",
+        "status": "Active",
+        "college": "Washington",
+        "experience": "11 yrs exp",
+        "statsHighlight": "LB #45 • Washington • 11 yrs exp"
+      },
+      {
         "id": "p-buf-4688931",
         "name": "Maxwell Hairston",
         "position": "CB",
@@ -7409,16 +7277,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #43 • Virginia Tech • 2 yrs exp"
       },
       {
-        "id": "p-buf-4682749",
-        "name": "Kani Walker",
+        "id": "p-buf-3042717",
+        "name": "Tre'Davious White",
         "position": "CB",
-        "number": 41,
+        "number": 27,
         "teamId": "buf",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4682749.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3042717.png",
         "status": "Active",
-        "college": "Arkansas",
-        "experience": "Rookie",
-        "statsHighlight": "CB #41 • Arkansas • Rookie"
+        "college": "LSU",
+        "experience": "9 yrs exp",
+        "statsHighlight": "CB #27 • LSU • 9 yrs exp"
       },
       {
         "id": "p-buf-4036060",
@@ -7427,7 +7295,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 3,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4036060.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Pittsburgh",
         "experience": "6 yrs exp",
         "statsHighlight": "S #3 • Pittsburgh • 6 yrs exp"
@@ -7531,21 +7399,21 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
     "stadium": "Lincoln Financial Field",
     "record": {
-      "wins": 2,
-      "losses": 7,
+      "wins": 4,
+      "losses": 8,
       "ties": 0
     },
     "rankInDivision": "Active in NFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Pittsburgh Steelers",
-      "opponentAbbr": "PIT",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "week": 14,
+      "opponent": "Indianapolis Colts",
+      "opponentAbbr": "IND",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
       "isHome": true,
-      "date": "Sun, Nov 22",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "PHI Live Line",
       "stadium": "Lincoln Financial Field",
       "venue": "Lincoln Financial Field",
@@ -7676,10 +7544,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Pittsburgh Steelers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "19-16",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -7688,10 +7557,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Dallas Cowboys",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
         "isHome": false,
-        "timeOrScore": "1:30 PM",
+        "timeOrScore": "39-38",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -7700,10 +7570,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Arizona Cardinals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
         "isHome": false,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "38-39",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -7768,43 +7639,69 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "phi-inj-4429013",
-        "playerName": "Tank Bigsby",
-        "position": "RB",
-        "teamId": "phi",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 6",
-        "updatedAt": "Oct 6",
-        "details": "Tank Bigsby (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Tank Bigsby (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "phi-inj-4360238",
-        "playerName": "Dameon Pierce",
-        "position": "RB",
-        "teamId": "phi",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 6",
-        "updatedAt": "Nov 6",
-        "details": "Dameon Pierce (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dameon Pierce (RB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "phi-inj-4428850",
-        "playerName": "Dontayvion Wicks",
-        "position": "WR",
+        "id": "phi-inj-3121023",
+        "playerName": "Dallas Goedert",
+        "position": "TE",
         "teamId": "phi",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Dontayvion Wicks (WR) is listed as Out (Undisclosed).",
-        "practiceStatus": "Dontayvion Wicks (WR) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Dallas Goedert (TE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Dallas Goedert (TE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "phi-inj-3139368",
+        "playerName": "Marcus Epps",
+        "position": "S",
+        "teamId": "phi",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Marcus Epps (S) is listed as Out (Undisclosed).",
+        "practiceStatus": "Marcus Epps (S) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "phi-inj-2971027",
+        "playerName": "Jonathan Jones",
+        "position": "CB",
+        "teamId": "phi",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jonathan Jones (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jonathan Jones (CB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "phi-inj-4432777",
+        "playerName": "Jeremiah Trotter Jr.",
+        "position": "LB",
+        "teamId": "phi",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Jeremiah Trotter Jr. (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Jeremiah Trotter Jr. (LB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "phi-inj-4245185",
+        "playerName": "Riq Woolen",
+        "position": "CB",
+        "teamId": "phi",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Riq Woolen (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Riq Woolen (CB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "phi-inj-3917657",
@@ -7813,24 +7710,24 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "phi",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Zack Baun (LB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Zack Baun (LB) is listed as Out (Undisclosed)."
+        "status": "IR",
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Zack Baun (LB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Zack Baun (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "phi-inj-4431573",
-        "playerName": "Smael Mondon Jr.",
-        "position": "LB",
+        "id": "phi-inj-4429013",
+        "playerName": "Tank Bigsby",
+        "position": "RB",
         "teamId": "phi",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Smael Mondon Jr. (LB) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "Smael Mondon Jr. (LB) is listed as Doubtful (Undisclosed)."
+        "status": "IR",
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
+        "details": "Tank Bigsby (RB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Tank Bigsby (RB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "phi-inj-4259590",
@@ -7853,8 +7750,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 19",
-        "updatedAt": "Oct 19",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Jalen Hurts (QB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jalen Hurts (QB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -7885,17 +7782,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Andre' Sam (S) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "phi-inj-4431545",
-        "playerName": "Will Shipley",
-        "position": "RB",
+        "id": "phi-inj-4428850",
+        "playerName": "Dontayvion Wicks",
+        "position": "WR",
         "teamId": "phi",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Will Shipley (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Will Shipley (RB) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Dontayvion Wicks (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Dontayvion Wicks (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "phi-inj-4686104",
@@ -7946,7 +7843,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Penn State",
         "experience": "9 yrs exp",
-        "statsHighlight": "69 CAR, 296 YDS, 3 TD"
+        "statsHighlight": "104 CAR, 478 YDS, 6 TD"
       },
       {
         "id": "p-phi-4241478",
@@ -7958,7 +7855,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Alabama",
         "experience": "6 yrs exp",
-        "statsHighlight": "26 REC, 310 YDS, 2 TD"
+        "statsHighlight": "46 REC, 611 YDS, 5 TD"
       },
       {
         "id": "p-phi-3121023",
@@ -7967,10 +7864,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 88,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3121023.png",
-        "status": "Active",
+        "status": "Out",
         "college": "South Dakota State",
         "experience": "9 yrs exp",
-        "statsHighlight": "31 REC, 308 YDS, 2 TD"
+        "statsHighlight": "33 REC, 355 YDS, 2 TD"
       },
       {
         "id": "p-phi-4685759",
@@ -7991,7 +7888,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 53,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917657.png",
-        "status": "Out",
+        "status": "IR",
         "college": "Wisconsin",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • LB #53 • Wisconsin • 7 yrs exp"
@@ -8022,7 +7919,7 @@ export const NFL_TEAMS: NFLTeam[] = [
       },
       {
         "id": "p-phi-4360698",
-        "name": "Joe Milton",
+        "name": "Joe Milton III",
         "position": "QB",
         "number": 14,
         "teamId": "phi",
@@ -8030,7 +7927,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Tennessee",
         "experience": "3 yrs exp",
-        "statsHighlight": "18/34, 169 YDS"
+        "statsHighlight": "65/114, 796 YDS, 5 TD, 3 INT"
+      },
+      {
+        "id": "p-phi-4715355",
+        "name": "Darius Cooper",
+        "position": "WR",
+        "number": 80,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
+        "status": "Active",
+        "college": "Tarleton State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • WR #80 • Tarleton State • 2 yrs exp"
       },
       {
         "id": "p-phi-4870795",
@@ -8042,19 +7951,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "USC",
         "experience": "Rookie",
-        "statsHighlight": "37 REC, 312 YDS, 1 TD"
-      },
-      {
-        "id": "p-phi-4428850",
-        "name": "Dontayvion Wicks",
-        "position": "WR",
-        "number": 13,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428850.png",
-        "status": "Out",
-        "college": "Virginia",
-        "experience": "4 yrs exp",
-        "statsHighlight": "Starter • WR #13 • Virginia • 4 yrs exp"
+        "statsHighlight": "46 REC, 387 YDS, 2 TD"
       },
       {
         "id": "p-phi-4362116",
@@ -8117,16 +8014,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #3 • Georgia • 4 yrs exp"
       },
       {
-        "id": "p-phi-4245185",
-        "name": "Riq Woolen",
-        "position": "CB",
-        "number": 2,
+        "id": "p-phi-4432777",
+        "name": "Jeremiah Trotter Jr.",
+        "position": "LB",
+        "number": 54,
         "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
-        "status": "Active",
-        "college": "UTSA",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • CB #2 • UTSA • 5 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432777.png",
+        "status": "Questionable",
+        "college": "Clemson",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • LB #54 • Clemson • 3 yrs exp"
+      },
+      {
+        "id": "p-phi-2971027",
+        "name": "Jonathan Jones",
+        "position": "CB",
+        "number": 31,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
+        "status": "Out",
+        "college": "Auburn",
+        "experience": "11 yrs exp",
+        "statsHighlight": "Starter • CB #31 • Auburn • 11 yrs exp"
       },
       {
         "id": "p-phi-3139368",
@@ -8135,7 +8044,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 29,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3139368.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Wyoming",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • S #29 • Wyoming • 8 yrs exp"
@@ -8273,28 +8182,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #18 • North Dakota State • Rookie"
       },
       {
-        "id": "p-phi-4685279",
-        "name": "Jaydon Blue",
-        "position": "RB",
-        "number": 30,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685279.png",
-        "status": "Active",
-        "college": "Texas",
-        "experience": "2 yrs exp",
-        "statsHighlight": "RB #30 • Texas • 2 yrs exp"
-      },
-      {
         "id": "p-phi-4431545",
         "name": "Will Shipley",
         "position": "RB",
         "number": 28,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431545.png",
-        "status": "IR",
+        "status": "Active",
         "college": "Clemson",
         "experience": "3 yrs exp",
-        "statsHighlight": "RB #28 • Clemson • 3 yrs exp"
+        "statsHighlight": "40 CAR, 143 YDS, 1 TD"
       },
       {
         "id": "p-phi-4429013",
@@ -8309,40 +8206,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #8 • Auburn • 4 yrs exp"
       },
       {
-        "id": "p-phi-4241555",
-        "name": "Elijah Mitchell",
+        "id": "p-phi-4239934",
+        "name": "AJ Dillon",
         "position": "RB",
-        "number": 38,
+        "number": 34,
         "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241555.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4239934.png",
         "status": "Active",
-        "college": "Louisiana",
-        "experience": "6 yrs exp",
-        "statsHighlight": "RB #38 • Louisiana • 6 yrs exp"
-      },
-      {
-        "id": "p-phi-4360238",
-        "name": "Dameon Pierce",
-        "position": "RB",
-        "number": 39,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360238.png",
-        "status": "Questionable",
-        "college": "Florida",
-        "experience": "5 yrs exp",
-        "statsHighlight": "37 CAR, 96 YDS, 2 TD"
-      },
-      {
-        "id": "p-phi-4715355",
-        "name": "Darius Cooper",
-        "position": "WR",
-        "number": 80,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4715355.png",
-        "status": "Active",
-        "college": "Tarleton State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "WR #80 • Tarleton State • 2 yrs exp"
+        "college": "Boston College",
+        "experience": "7 yrs exp",
+        "statsHighlight": "RB #34 • Boston College • 7 yrs exp"
       },
       {
         "id": "p-phi-3926231",
@@ -8367,6 +8240,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Ole Miss",
         "experience": "6 yrs exp",
         "statsHighlight": "WR #19 • Ole Miss • 6 yrs exp"
+      },
+      {
+        "id": "p-phi-4428850",
+        "name": "Dontayvion Wicks",
+        "position": "WR",
+        "number": 13,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428850.png",
+        "status": "IR",
+        "college": "Virginia",
+        "experience": "4 yrs exp",
+        "statsHighlight": "WR #13 • Virginia • 4 yrs exp"
       },
       {
         "id": "p-phi-4686104",
@@ -8405,18 +8290,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #83 • Oregon • 9 yrs exp"
       },
       {
-        "id": "p-phi-15835",
-        "name": "Zach Ertz",
-        "position": "TE",
-        "number": 86,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/15835.png",
-        "status": "Active",
-        "college": "Stanford",
-        "experience": "14 yrs exp",
-        "statsHighlight": "TE #86 • Stanford • 14 yrs exp"
-      },
-      {
         "id": "p-phi-4241374",
         "name": "Grant Calcaterra",
         "position": "TE",
@@ -8429,8 +8302,20 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #81 • SMU • 5 yrs exp"
       },
       {
+        "id": "p-phi-15835",
+        "name": "Zach Ertz",
+        "position": "TE",
+        "number": 86,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/15835.png",
+        "status": "Active",
+        "college": "Stanford",
+        "experience": "14 yrs exp",
+        "statsHighlight": "TE #86 • Stanford • 14 yrs exp"
+      },
+      {
         "id": "p-phi-4240585",
-        "name": "AJ Epenesa",
+        "name": "A.J. Epenesa",
         "position": "DE",
         "number": 57,
         "teamId": "phi",
@@ -8439,6 +8324,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Iowa",
         "experience": "7 yrs exp",
         "statsHighlight": "DE #57 • Iowa • 7 yrs exp"
+      },
+      {
+        "id": "p-phi-4429731",
+        "name": "Gabe Hall",
+        "position": "DT",
+        "number": 96,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429731.png",
+        "status": "Active",
+        "college": "Baylor",
+        "experience": "1 yr exp",
+        "statsHighlight": "DT #96 • Baylor • 1 yr exp"
       },
       {
         "id": "p-phi-4569586",
@@ -8451,6 +8348,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Nebraska",
         "experience": "2 yrs exp",
         "statsHighlight": "DT #95 • Nebraska • 2 yrs exp"
+      },
+      {
+        "id": "p-phi-4372051",
+        "name": "Chance Campbell",
+        "position": "LB",
+        "number": 59,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372051.png",
+        "status": "Active",
+        "college": "Ole Miss",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #59 • Ole Miss • 4 yrs exp"
       },
       {
         "id": "p-phi-4257591",
@@ -8483,34 +8392,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 42,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431573.png",
-        "status": "Doubtful",
+        "status": "Active",
         "college": "Georgia",
         "experience": "2 yrs exp",
         "statsHighlight": "LB #42 • Georgia • 2 yrs exp"
       },
       {
-        "id": "p-phi-4432777",
-        "name": "Jeremiah Trotter Jr.",
+        "id": "p-phi-4691903",
+        "name": "Mason Reiger",
         "position": "LB",
-        "number": 54,
+        "number": 90,
         "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432777.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4691903.png",
         "status": "Active",
-        "college": "Clemson",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #54 • Clemson • 3 yrs exp"
-      },
-      {
-        "id": "p-phi-5165139",
-        "name": "Keyshawn James-Newby",
-        "position": "LB",
-        "number": 50,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png",
-        "status": "Active",
-        "college": "New Mexico",
+        "college": "Wisconsin",
         "experience": "Rookie",
-        "statsHighlight": "LB #50 • New Mexico • Rookie"
+        "statsHighlight": "LB #90 • Wisconsin • Rookie"
       },
       {
         "id": "p-phi-4240456",
@@ -8525,16 +8422,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #35 • Duke • 6 yrs exp"
       },
       {
-        "id": "p-phi-2971027",
-        "name": "Jonathan Jones",
+        "id": "p-phi-4428992",
+        "name": "Kelee Ringo",
         "position": "CB",
-        "number": 31,
+        "number": 7,
         "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2971027.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428992.png",
         "status": "Active",
-        "college": "Auburn",
-        "experience": "11 yrs exp",
-        "statsHighlight": "CB #31 • Auburn • 11 yrs exp"
+        "college": "Georgia",
+        "experience": "4 yrs exp",
+        "statsHighlight": "CB #7 • Georgia • 4 yrs exp"
+      },
+      {
+        "id": "p-phi-4245185",
+        "name": "Riq Woolen",
+        "position": "CB",
+        "number": 2,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4245185.png",
+        "status": "Questionable",
+        "college": "UTSA",
+        "experience": "5 yrs exp",
+        "statsHighlight": "CB #2 • UTSA • 5 yrs exp"
       },
       {
         "id": "p-phi-4218312",
@@ -8547,18 +8456,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Valdosta State",
         "experience": "10 yrs exp",
         "statsHighlight": "CB #23 • Valdosta State • 10 yrs exp"
-      },
-      {
-        "id": "p-phi-4428992",
-        "name": "Kelee Ringo",
-        "position": "CB",
-        "number": 7,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428992.png",
-        "status": "Active",
-        "college": "Georgia",
-        "experience": "4 yrs exp",
-        "statsHighlight": "CB #7 • Georgia • 4 yrs exp"
       },
       {
         "id": "p-phi-4689651",
@@ -8585,6 +8482,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #41 • Penn State • 3 yrs exp"
       },
       {
+        "id": "p-phi-4693345",
+        "name": "Cole Wisniewski",
+        "position": "S",
+        "number": 21,
+        "teamId": "phi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4693345.png",
+        "status": "Active",
+        "college": "Texas Tech",
+        "experience": "Rookie",
+        "statsHighlight": "S #21 • Texas Tech • Rookie"
+      },
+      {
         "id": "p-phi-4878896",
         "name": "Tucker Large",
         "position": "S",
@@ -8609,18 +8518,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #32 • LSU • 1 yr exp"
       },
       {
-        "id": "p-phi-4693345",
-        "name": "Cole Wisniewski",
-        "position": "S",
-        "number": 21,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4693345.png",
-        "status": "Active",
-        "college": "Texas Tech",
-        "experience": "Rookie",
-        "statsHighlight": "S #21 • Texas Tech • Rookie"
-      },
-      {
         "id": "p-phi-4240015",
         "name": "John Ojukwu",
         "position": "OT",
@@ -8636,13 +8533,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-phi-4696203",
         "name": "Ajani Cornelius",
         "position": "OT",
-        "number": 65,
+        "number": 74,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4696203.png",
         "status": "Active",
         "college": "Oregon",
         "experience": "2 yrs exp",
-        "statsHighlight": "OT #65 • Oregon • 2 yrs exp"
+        "statsHighlight": "OT #74 • Oregon • 2 yrs exp"
       },
       {
         "id": "p-phi-4432738",
@@ -8667,18 +8564,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "North Carolina",
         "experience": "2 yrs exp",
         "statsHighlight": "C #61 • North Carolina • 2 yrs exp"
-      },
-      {
-        "id": "p-phi-4430814",
-        "name": "Jake Majors",
-        "position": "C",
-        "number": 75,
-        "teamId": "phi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430814.png",
-        "status": "Active",
-        "college": "Texas",
-        "experience": "1 yr exp",
-        "statsHighlight": "C #75 • Texas • 1 yr exp"
       }
     ]
   },
@@ -8695,24 +8580,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
     "stadium": "U.S. Bank Stadium",
     "record": {
-      "wins": 7,
-      "losses": 2,
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     "rankInDivision": "Active in NFC North",
     "nextGame": {
-      "week": 11,
-      "opponent": "San Francisco 49ers",
-      "opponentAbbr": "SF",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "week": 14,
+      "opponent": "New England Patriots",
+      "opponentAbbr": "NE",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
       "isHome": false,
-      "date": "Sun, Nov 22",
-      "time": "5:20 PM",
-      "network": "NBC",
-      "broadcastNetwork": "NBC",
+      "date": "Thu, Dec 10",
+      "time": "5:15 PM",
+      "network": "Prime Video",
+      "broadcastNetwork": "Prime Video",
       "spread": "MIN Live Line",
-      "stadium": "Estadio Banorte",
-      "venue": "Estadio Banorte",
+      "stadium": "Gillette Stadium",
+      "venue": "Gillette Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -8840,10 +8725,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "San Francisco 49ers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
         "isHome": false,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "10-35",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -8852,10 +8738,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Atlanta Falcons",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "28-14",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -8864,10 +8751,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Carolina Panthers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "30-17",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -8932,17 +8820,69 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "min-inj-3917315",
-        "playerName": "Kyler Murray",
-        "position": "QB",
+        "id": "min-inj-4361985",
+        "playerName": "Christian Darrisaw",
+        "position": "OT",
+        "teamId": "min",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Christian Darrisaw (OT) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Christian Darrisaw (OT) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "min-inj-4690210",
+        "playerName": "Joe Huber",
+        "position": "G",
+        "teamId": "min",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Joe Huber (G) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Joe Huber (G) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "min-inj-4430656",
+        "playerName": "Myles Price",
+        "position": "WR",
         "teamId": "min",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Kyler Murray (QB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Kyler Murray (QB) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Myles Price (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Myles Price (WR) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "min-inj-3728281",
+        "playerName": "Blake Cashman",
+        "position": "LB",
+        "teamId": "min",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Blake Cashman (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Blake Cashman (LB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "min-inj-5091793",
+        "playerName": "Charles Demmings",
+        "position": "CB",
+        "teamId": "min",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Charles Demmings (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Charles Demmings (CB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "min-inj-4044540",
@@ -8951,24 +8891,24 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "min",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Isaiah Rodgers (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Isaiah Rodgers (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Isaiah Rodgers (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Isaiah Rodgers (CB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "min-inj-4568007",
-        "playerName": "Jay Ward",
-        "position": "S",
+        "id": "min-inj-3133487",
+        "playerName": "Andrew Van Ginkel",
+        "position": "LB",
         "teamId": "min",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Jay Ward (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Jay Ward (S) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Andrew Van Ginkel (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Andrew Van Ginkel (LB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "min-inj-3115373",
@@ -8990,11 +8930,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "min",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Jordan Addison (WR) is listed as Out (Undisclosed).",
-        "practiceStatus": "Jordan Addison (WR) is listed as Out (Undisclosed)."
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jordan Addison (WR) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Jordan Addison (WR) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "min-inj-4608794",
@@ -9098,7 +9038,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Michigan State",
         "experience": "15 yrs exp",
-        "statsHighlight": "21/31, 207 YDS, 2 TD, 1 INT"
+        "statsHighlight": "94/140, 1010 YDS, 5 TD, 4 INT"
       },
       {
         "id": "p-min-3917315",
@@ -9107,7 +9047,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 1,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917315.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Oklahoma",
         "experience": "8 yrs exp",
         "statsHighlight": "29 CAR, 167 YDS"
@@ -9122,7 +9062,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "UTEP",
         "experience": "10 yrs exp",
-        "statsHighlight": "126 CAR, 521 YDS, 3 TD"
+        "statsHighlight": "154 CAR, 647 YDS, 5 TD"
       },
       {
         "id": "p-min-4360569",
@@ -9134,7 +9074,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Georgia Tech",
         "experience": "5 yrs exp",
-        "statsHighlight": "60 CAR, 241 YDS, 1 TD"
+        "statsHighlight": "97 CAR, 392 YDS, 3 TD"
       },
       {
         "id": "p-min-4262921",
@@ -9146,19 +9086,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "LSU",
         "experience": "7 yrs exp",
-        "statsHighlight": "40 REC, 467 YDS, 4 TD"
-      },
-      {
-        "id": "p-min-3886598",
-        "name": "Jauan Jennings",
-        "position": "WR",
-        "number": 14,
-        "teamId": "min",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3886598.png",
-        "status": "Active",
-        "college": "Tennessee",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • WR #14 • Tennessee • 6 yrs exp"
+        "statsHighlight": "68 REC, 846 YDS, 5 TD"
       },
       {
         "id": "p-min-4429205",
@@ -9167,10 +9095,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 3,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429205.png",
-        "status": "Out",
+        "status": "Questionable",
         "college": "USC",
         "experience": "4 yrs exp",
-        "statsHighlight": "18 REC, 277 YDS, 1 TD"
+        "statsHighlight": "22 REC, 298 YDS, 1 TD"
       },
       {
         "id": "p-min-4036133",
@@ -9182,7 +9110,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa",
         "experience": "8 yrs exp",
-        "statsHighlight": "35 REC, 328 YDS, 3 TD"
+        "statsHighlight": "50 REC, 524 YDS, 4 TD"
+      },
+      {
+        "id": "p-min-4565185",
+        "name": "Tai Felton",
+        "position": "WR",
+        "number": 13,
+        "teamId": "min",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4565185.png",
+        "status": "Active",
+        "college": "Maryland",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • WR #13 • Maryland • 2 yrs exp"
       },
       {
         "id": "p-min-4602019",
@@ -9227,7 +9167,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 51,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3728281.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Minnesota",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • LB #51 • Minnesota • 8 yrs exp"
@@ -9251,7 +9191,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 43,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3133487.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Wisconsin",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • LB #43 • Wisconsin • 8 yrs exp"
@@ -9299,7 +9239,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 2,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4044540.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Massachusetts",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • CB #2 • Massachusetts • 6 yrs exp"
@@ -9335,7 +9275,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 71,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361985.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Virginia Tech",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • OT #71 • Virginia Tech • 6 yrs exp"
@@ -9371,7 +9311,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 60,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4690210.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Wisconsin",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • G #60 • Wisconsin • 2 yrs exp"
@@ -9446,7 +9386,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "North Dakota State",
         "experience": "11 yrs exp",
-        "statsHighlight": "31/64, 357 YDS, 3 TD, 2 INT"
+        "statsHighlight": "34/69, 386 YDS, 3 TD, 2 INT"
       },
       {
         "id": "p-min-4573398",
@@ -9485,18 +9425,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #21 • Wake Forest • Rookie"
       },
       {
-        "id": "p-min-4565185",
-        "name": "Tai Felton",
-        "position": "WR",
-        "number": 13,
-        "teamId": "min",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4565185.png",
-        "status": "Active",
-        "college": "Maryland",
-        "experience": "2 yrs exp",
-        "statsHighlight": "WR #13 • Maryland • 2 yrs exp"
-      },
-      {
         "id": "p-min-4360637",
         "name": "Jeshaun Jones",
         "position": "WR",
@@ -9515,34 +9443,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 4,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430656.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Indiana",
         "experience": "2 yrs exp",
         "statsHighlight": "WR #4 • Indiana • 2 yrs exp"
       },
       {
-        "id": "p-min-4712579",
-        "name": "Dillon Bell",
+        "id": "p-min-4241983",
+        "name": "Cody White",
         "position": "WR",
-        "number": 89,
+        "number": 0,
         "teamId": "min",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4712579.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241983.png",
         "status": "Active",
-        "college": "Georgia",
-        "experience": "Rookie",
-        "statsHighlight": "WR #89 • Georgia • Rookie"
-      },
-      {
-        "id": "p-min-4708049",
-        "name": "Gavin Bartholomew",
-        "position": "TE",
-        "number": 86,
-        "teamId": "min",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4708049.png",
-        "status": "Active",
-        "college": "Pittsburgh",
-        "experience": "2 yrs exp",
-        "statsHighlight": "TE #86 • Pittsburgh • 2 yrs exp"
+        "college": "Michigan State",
+        "experience": "Active Roster",
+        "statsHighlight": "WR #0 • Michigan State • Active Roster"
       },
       {
         "id": "p-min-4433959",
@@ -9555,6 +9471,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Georgia",
         "experience": "2 yrs exp",
         "statsHighlight": "TE #85 • Georgia • 2 yrs exp"
+      },
+      {
+        "id": "p-min-4708049",
+        "name": "Gavin Bartholomew",
+        "position": "TE",
+        "number": 86,
+        "teamId": "min",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4708049.png",
+        "status": "Active",
+        "college": "Pittsburgh",
+        "experience": "2 yrs exp",
+        "statsHighlight": "TE #86 • Pittsburgh • 2 yrs exp"
       },
       {
         "id": "p-min-3921690",
@@ -9701,13 +9629,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #98 • Air Force • 3 yrs exp"
       },
       {
+        "id": "p-min-4574008",
+        "name": "Kenny Dyson Jr.",
+        "position": "LB",
+        "number": 54,
+        "teamId": "min",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4574008.png",
+        "status": "Active",
+        "college": "Bryant",
+        "experience": "1 yr exp",
+        "statsHighlight": "LB #54 • Bryant • 1 yr exp"
+      },
+      {
         "id": "p-min-5091793",
         "name": "Charles Demmings",
         "position": "CB",
         "number": 20,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5091793.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Stephen F. Austin",
         "experience": "Rookie",
         "statsHighlight": "CB #20 • Stephen F. Austin • Rookie"
@@ -9755,7 +9695,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 24,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4568007.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "LSU",
         "experience": "4 yrs exp",
         "statsHighlight": "S #24 • LSU • 4 yrs exp"
@@ -9809,6 +9749,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #72 • UConn • 4 yrs exp"
       },
       {
+        "id": "p-min-4367995",
+        "name": "Henry Byrd",
+        "position": "G",
+        "number": 68,
+        "teamId": "min",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367995.png",
+        "status": "Active",
+        "college": "Princeton",
+        "experience": "1 yr exp",
+        "statsHighlight": "G #68 • Princeton • 1 yr exp"
+      },
+      {
         "id": "p-min-4431553",
         "name": "Donovan Jackson",
         "position": "G",
@@ -9859,24 +9811,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
     "stadium": "Lambeau Field",
     "record": {
-      "wins": 6,
-      "losses": 4,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "rankInDivision": "Active in NFC North",
     "nextGame": {
-      "week": 12,
-      "opponent": "Los Angeles Rams",
-      "opponentAbbr": "LAR",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "isHome": false,
-      "date": "Wed, Nov 25",
-      "time": "5:00 PM",
-      "network": "Netflix",
-      "broadcastNetwork": "Netflix",
+      "week": 14,
+      "opponent": "Buffalo Bills",
+      "opponentAbbr": "BUF",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "isHome": true,
+      "date": "Sun, Dec 13",
+      "time": "5:20 PM",
+      "network": "NBC",
+      "broadcastNetwork": "NBC",
       "spread": "GB Live Line",
-      "stadium": "SoFi Stadium",
-      "venue": "SoFi Stadium",
+      "stadium": "Lambeau Field",
+      "venue": "Lambeau Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -10017,10 +9969,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Los Angeles Rams",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
         "isHome": false,
-        "timeOrScore": "5:00 PM",
+        "timeOrScore": "13-26",
         "tvNetwork": "Netflix",
         "broadcastNetwork": "Netflix",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -10029,10 +9982,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New Orleans Saints",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "33-20",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -10097,56 +10051,17 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "gb-inj-4047365",
-        "playerName": "Josh Jacobs",
-        "position": "RB",
-        "teamId": "gb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Josh Jacobs (RB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Josh Jacobs (RB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "gb-inj-4259305",
-        "playerName": "Bo Melton",
-        "position": "WR",
-        "teamId": "gb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 15",
-        "updatedAt": "Nov 15",
-        "details": "Bo Melton (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Bo Melton (WR) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "gb-inj-4430191",
-        "playerName": "Skyy Moore",
-        "position": "WR",
-        "teamId": "gb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Skyy Moore (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Skyy Moore (WR) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "gb-inj-4426411",
-        "playerName": "Sean Rhyan",
+        "id": "gb-inj-4242390",
+        "playerName": "Aaron Banks",
         "position": "G",
         "teamId": "gb",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Sean Rhyan (G) is listed as Out (Undisclosed).",
-        "practiceStatus": "Sean Rhyan (G) is listed as Out (Undisclosed)."
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Aaron Banks (G) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Aaron Banks (G) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "gb-inj-14931",
@@ -10156,36 +10071,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
         "details": "Kevin Zeitler (G) is listed as Out (Undisclosed).",
         "practiceStatus": "Kevin Zeitler (G) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "gb-inj-5076652",
-        "playerName": "Brandon Cisse",
-        "position": "CB",
-        "teamId": "gb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Brandon Cisse (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Brandon Cisse (CB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "gb-inj-3124005",
-        "playerName": "Zaire Franklin",
-        "position": "LB",
-        "teamId": "gb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Zaire Franklin (LB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Zaire Franklin (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "gb-inj-4240435",
@@ -10247,8 +10136,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 17",
-        "updatedAt": "Oct 17",
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
         "details": "Jonathan Ford (DT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jonathan Ford (DT) is listed as Injured Reserve (Undisclosed)."
       },
@@ -10286,10 +10175,62 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Oct 22",
-        "updatedAt": "Oct 22",
+        "lastUpdated": "Nov 22",
+        "updatedAt": "Nov 22",
         "details": "Luke Musgrave (TE) is listed as Out (Undisclosed).",
         "practiceStatus": "Luke Musgrave (TE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "gb-inj-4683059",
+        "playerName": "Collin Oliver",
+        "position": "DE",
+        "teamId": "gb",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 1",
+        "updatedAt": "Sep 1",
+        "details": "Collin Oliver (DE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Collin Oliver (DE) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "gb-inj-4362249",
+        "playerName": "Jayden Reed",
+        "position": "WR",
+        "teamId": "gb",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 30",
+        "updatedAt": "Sep 30",
+        "details": "Jayden Reed (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Jayden Reed (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "gb-inj-4360086",
+        "playerName": "Josh Whyle",
+        "position": "TE",
+        "teamId": "gb",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 14",
+        "updatedAt": "Nov 14",
+        "details": "Josh Whyle (TE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Josh Whyle (TE) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "gb-inj-4361027",
+        "playerName": "Thomas Yassmin",
+        "position": "TE",
+        "teamId": "gb",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Aug 31",
+        "updatedAt": "Aug 31",
+        "details": "Thomas Yassmin (TE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Thomas Yassmin (TE) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -10315,7 +10256,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Utah State",
         "experience": "7 yrs exp",
-        "statsHighlight": "232/368, 2838 YDS, 20 TD, 7 INT"
+        "statsHighlight": "268/428, 3380 YDS, 24 TD, 10 INT"
       },
       {
         "id": "p-gb-4047365",
@@ -10324,10 +10265,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 8,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4047365.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Alabama",
         "experience": "8 yrs exp",
-        "statsHighlight": "36 CAR, 80 YDS, 1 TD"
+        "statsHighlight": "54 CAR, 149 YDS, 1 TD"
       },
       {
         "id": "p-gb-4701936",
@@ -10339,7 +10280,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Texas",
         "experience": "2 yrs exp",
-        "statsHighlight": "58 REC, 853 YDS, 5 TD"
+        "statsHighlight": "65 REC, 1028 YDS, 6 TD"
       },
       {
         "id": "p-gb-4248528",
@@ -10351,7 +10292,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "North Dakota State",
         "experience": "5 yrs exp",
-        "statsHighlight": "52 REC, 916 YDS, 7 TD"
+        "statsHighlight": "60 REC, 1084 YDS, 9 TD"
       },
       {
         "id": "p-gb-4362249",
@@ -10375,7 +10316,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "South Dakota State",
         "experience": "4 yrs exp",
-        "statsHighlight": "37 REC, 370 YDS, 3 TD"
+        "statsHighlight": "42 REC, 411 YDS, 3 TD"
       },
       {
         "id": "p-gb-4361423",
@@ -10384,7 +10325,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 1,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361423.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Penn State",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • DE #1 • Penn State • 6 yrs exp"
@@ -10396,7 +10337,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 44,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3124005.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Syracuse",
         "experience": "9 yrs exp",
         "statsHighlight": "Starter • LB #44 • Syracuse • 9 yrs exp"
@@ -10424,18 +10365,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "TCU",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • WR #83 • TCU • 2 yrs exp"
-      },
-      {
-        "id": "p-gb-4683643",
-        "name": "Barryn Sorrell",
-        "position": "DE",
-        "number": 99,
-        "teamId": "gb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683643.png",
-        "status": "Active",
-        "college": "Texas",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • DE #99 • Texas • 2 yrs exp"
       },
       {
         "id": "p-gb-4686906",
@@ -10504,7 +10433,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 2,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5076652.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "South Carolina",
         "experience": "Rookie",
         "statsHighlight": "Starter • CB #2 • South Carolina • Rookie"
@@ -10576,7 +10505,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 75,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426411.png",
-        "status": "Out",
+        "status": "Active",
         "college": "UCLA",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • G #75 • UCLA • 5 yrs exp"
@@ -10663,19 +10592,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa",
         "experience": "2 yrs exp",
-        "statsHighlight": "52 CAR, 214 YDS, 1 TD"
-      },
-      {
-        "id": "p-gb-4429023",
-        "name": "MarShawn Lloyd",
-        "position": "RB",
-        "number": 32,
-        "teamId": "gb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429023.png",
-        "status": "Active",
-        "college": "USC",
-        "experience": "3 yrs exp",
-        "statsHighlight": "61 CAR, 162 YDS, 2 TD"
+        "statsHighlight": "65 CAR, 239 YDS, 1 TD"
       },
       {
         "id": "p-gb-3149687",
@@ -10690,13 +10607,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #30 • BYU • 4 yrs exp"
       },
       {
+        "id": "p-gb-4429023",
+        "name": "MarShawn Lloyd",
+        "position": "RB",
+        "number": 32,
+        "teamId": "gb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429023.png",
+        "status": "Active",
+        "college": "USC",
+        "experience": "3 yrs exp",
+        "statsHighlight": "62 CAR, 172 YDS, 2 TD"
+      },
+      {
         "id": "p-gb-4259305",
         "name": "Bo Melton",
         "position": "WR",
         "number": 16,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259305.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Rutgers",
         "experience": "3 yrs exp",
         "statsHighlight": "WR #16 • Rutgers • 3 yrs exp"
@@ -10708,7 +10637,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 23,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430191.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Western Michigan",
         "experience": "5 yrs exp",
         "statsHighlight": "WR #23 • Western Michigan • 5 yrs exp"
@@ -10786,18 +10715,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #84 • Utah • 1 yr exp"
       },
       {
-        "id": "p-gb-4429466",
-        "name": "Drake Dabney",
-        "position": "TE",
-        "number": 49,
-        "teamId": "gb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429466.png",
-        "status": "Active",
-        "college": "TCU",
-        "experience": "1 yr exp",
-        "statsHighlight": "TE #49 • TCU • 1 yr exp"
-      },
-      {
         "id": "p-gb-4361776",
         "name": "Brenton Cox Jr.",
         "position": "DE",
@@ -10808,6 +10725,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Florida",
         "experience": "4 yrs exp",
         "statsHighlight": "DE #57 • Florida • 4 yrs exp"
+      },
+      {
+        "id": "p-gb-4683643",
+        "name": "Barryn Sorrell",
+        "position": "DE",
+        "number": 99,
+        "teamId": "gb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683643.png",
+        "status": "Active",
+        "college": "Texas",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DE #99 • Texas • 2 yrs exp"
       },
       {
         "id": "p-gb-4685315",
@@ -10856,6 +10785,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Oregon",
         "experience": "3 yrs exp",
         "statsHighlight": "DT #97 • Oregon • 3 yrs exp"
+      },
+      {
+        "id": "p-gb-4426347",
+        "name": "Mazi Smith",
+        "position": "DT",
+        "number": 63,
+        "teamId": "gb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426347.png",
+        "status": "Active",
+        "college": "Michigan",
+        "experience": "5 yrs exp",
+        "statsHighlight": "DT #63 • Michigan • 5 yrs exp"
       },
       {
         "id": "p-gb-4429136",
@@ -11032,22 +10973,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 65,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242390.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Notre Dame",
         "experience": "6 yrs exp",
         "statsHighlight": "G #65 • Notre Dame • 6 yrs exp"
-      },
-      {
-        "id": "p-gb-4240090",
-        "name": "Mekhi Becton",
-        "position": "G",
-        "number": 74,
-        "teamId": "gb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240090.png",
-        "status": "Active",
-        "college": "Louisville",
-        "experience": "7 yrs exp",
-        "statsHighlight": "G #74 • Louisville • 7 yrs exp"
       },
       {
         "id": "p-gb-2312707",
@@ -11060,6 +10989,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Cincinnati",
         "experience": "2 yrs exp",
         "statsHighlight": "G #73 • Cincinnati • 2 yrs exp"
+      },
+      {
+        "id": "p-gb-4240090",
+        "name": "Mekhi Becton",
+        "position": "G",
+        "number": 74,
+        "teamId": "gb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240090.png",
+        "status": "Active",
+        "college": "Louisville",
+        "experience": "7 yrs exp",
+        "statsHighlight": "G #74 • Louisville • 7 yrs exp"
       },
       {
         "id": "p-gb-4360887",
@@ -11112,24 +11053,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
     "stadium": "NRG Stadium",
     "record": {
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 7,
       "ties": 0
     },
     "rankInDivision": "Active in AFC South",
     "nextGame": {
-      "week": 12,
-      "opponent": "Baltimore Ravens",
-      "opponentAbbr": "BAL",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-      "isHome": true,
-      "date": "Sun, Nov 29",
+      "week": 14,
+      "opponent": "Washington Commanders",
+      "opponentAbbr": "WSH",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "CBS",
       "broadcastNetwork": "CBS",
       "spread": "HOU Live Line",
-      "stadium": "Reliant Stadium",
-      "venue": "Reliant Stadium",
+      "stadium": "Northwest Stadium",
+      "venue": "Northwest Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -11270,10 +11211,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Baltimore Ravens",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "26-23",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -11282,10 +11224,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Pittsburgh Steelers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
         "isHome": false,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "10-13",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -11350,56 +11293,30 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "hou-inj-4362732",
-        "playerName": "Jake Andrews",
-        "position": "C",
-        "teamId": "hou",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Jake Andrews (C) is listed as Out (Undisclosed).",
-        "practiceStatus": "Jake Andrews (C) is listed as Out (Undisclosed)."
-      },
-      {
         "id": "hou-inj-4429022",
         "playerName": "Kayshon Boutte",
         "position": "WR",
         "teamId": "hou",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Kayshon Boutte (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Kayshon Boutte (WR) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "hou-inj-4429693",
+        "playerName": "Aireontae Ersery",
+        "position": "OT",
+        "teamId": "hou",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Kayshon Boutte (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Kayshon Boutte (WR) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "hou-inj-4432708",
-        "playerName": "Marvin Harrison Jr.",
-        "position": "WR",
-        "teamId": "hou",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Marvin Harrison Jr. (WR) is listed as Out (Undisclosed).",
-        "practiceStatus": "Marvin Harrison Jr. (WR) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "hou-inj-4362504",
-        "playerName": "Brevin Jordan",
-        "position": "TE",
-        "teamId": "hou",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Brevin Jordan (TE) is listed as Out (Undisclosed).",
-        "practiceStatus": "Brevin Jordan (TE) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Aireontae Ersery (OT) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Aireontae Ersery (OT) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "hou-inj-4429939",
@@ -11415,19 +11332,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jawhar Jordan (RB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "hou-inj-4429059",
-        "playerName": "Woody Marks",
-        "position": "RB",
-        "teamId": "hou",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Woody Marks (RB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Woody Marks (RB) is listed as Out (Undisclosed)."
-      },
-      {
         "id": "hou-inj-4586312",
         "playerName": "Jaylin Noel",
         "position": "WR",
@@ -11441,43 +11345,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jaylin Noel (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "hou-inj-4839498",
-        "playerName": "Keylan Rutledge",
-        "position": "G",
-        "teamId": "hou",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Keylan Rutledge (G) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Keylan Rutledge (G) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "hou-inj-3045474",
-        "playerName": "Wyatt Teller",
-        "position": "G",
+        "id": "hou-inj-4372716",
+        "playerName": "Nikko Remigio",
+        "position": "WR",
         "teamId": "hou",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Wyatt Teller (G) is listed as Out (Undisclosed).",
-        "practiceStatus": "Wyatt Teller (G) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Nikko Remigio (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Nikko Remigio (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "hou-inj-4428656",
-        "playerName": "Nate Thomas",
-        "position": "OT",
+        "id": "hou-inj-4033812",
+        "playerName": "Jake Hansen",
+        "position": "LB",
         "teamId": "hou",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Nate Thomas (OT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Nate Thomas (OT) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jake Hansen (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jake Hansen (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "hou-inj-2976560",
@@ -11487,23 +11378,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Danielle Hunter (DE) is listed as Out (Undisclosed).",
         "practiceStatus": "Danielle Hunter (DE) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "hou-inj-2970204",
-        "playerName": "Sheldon Rankins",
-        "position": "DT",
-        "teamId": "hou",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Sheldon Rankins (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Sheldon Rankins (DT) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "hou-inj-3919117",
@@ -11513,8 +11391,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
         "details": "Azeez Al-Shaair (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Azeez Al-Shaair (LB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -11543,6 +11421,71 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 31",
         "details": "Solomon Byrd (DE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Solomon Byrd (DE) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "hou-inj-2969921",
+        "playerName": "Mario Edwards Jr.",
+        "position": "DT",
+        "teamId": "hou",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 30",
+        "updatedAt": "Sep 30",
+        "details": "Mario Edwards Jr. (DT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Mario Edwards Jr. (DT) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "hou-inj-4243321",
+        "playerName": "Ali Gaye",
+        "position": "DE",
+        "teamId": "hou",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Aug 31",
+        "updatedAt": "Aug 31",
+        "details": "Ali Gaye (DE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Ali Gaye (DE) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "hou-inj-4879242",
+        "playerName": "Sam Hagen",
+        "position": "G",
+        "teamId": "hou",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 1",
+        "updatedAt": "Sep 1",
+        "details": "Sam Hagen (G) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Sam Hagen (G) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "hou-inj-4877706",
+        "playerName": "Jayden Higgins",
+        "position": "WR",
+        "teamId": "hou",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 8",
+        "updatedAt": "Sep 8",
+        "details": "Jayden Higgins (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Jayden Higgins (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "hou-inj-4374066",
+        "playerName": "Dylan Horton",
+        "position": "DE",
+        "teamId": "hou",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Aug 25",
+        "updatedAt": "Aug 25",
+        "details": "Dylan Horton (DE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Dylan Horton (DE) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -11568,7 +11511,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "4 yrs exp",
-        "statsHighlight": "29 CAR, 147 YDS, 1 TD"
+        "statsHighlight": "36 CAR, 177 YDS, 1 TD"
       },
       {
         "id": "p-hou-4035538",
@@ -11580,7 +11523,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa State",
         "experience": "8 yrs exp",
-        "statsHighlight": "78 CAR, 245 YDS, 2 TD"
+        "statsHighlight": "98 CAR, 290 YDS, 2 TD"
       },
       {
         "id": "p-hou-4258173",
@@ -11592,7 +11535,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Michigan",
         "experience": "6 yrs exp",
-        "statsHighlight": "40 REC, 536 YDS, 6 TD"
+        "statsHighlight": "49 REC, 653 YDS, 6 TD"
       },
       {
         "id": "p-hou-4432708",
@@ -11601,7 +11544,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 18,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432708.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Ohio State",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • WR #18 • Ohio State • 3 yrs exp"
@@ -11628,7 +11571,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Stanford",
         "experience": "9 yrs exp",
-        "statsHighlight": "37 REC, 386 YDS, 1 TD"
+        "statsHighlight": "41 REC, 417 YDS, 2 TD"
       },
       {
         "id": "p-hou-4685724",
@@ -11676,7 +11619,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa State",
         "experience": "4 yrs exp",
-        "statsHighlight": "Starter • WR #19 • Iowa State • 4 yrs exp"
+        "statsHighlight": "35 REC, 452 YDS, 3 TD"
       },
       {
         "id": "p-hou-2970204",
@@ -11685,7 +11628,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 98,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2970204.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Louisville",
         "experience": "11 yrs exp",
         "statsHighlight": "Starter • DT #98 • Louisville • 11 yrs exp"
@@ -11709,7 +11652,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 35,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4033812.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Illinois",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • LB #35 • Illinois • 5 yrs exp"
@@ -11805,7 +11748,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 79,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429693.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Minnesota",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • OT #79 • Minnesota • 2 yrs exp"
@@ -11841,7 +11784,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 66,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4839498.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Georgia Tech",
         "experience": "Rookie",
         "statsHighlight": "Starter • G #66 • Georgia Tech • Rookie"
@@ -11913,10 +11856,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 4,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
-        "status": "Out",
+        "status": "Active",
         "college": "USC",
         "experience": "2 yrs exp",
-        "statsHighlight": "107 CAR, 391 YDS, 2 TD"
+        "statsHighlight": "124 CAR, 449 YDS, 2 TD"
       },
       {
         "id": "p-hou-4362478",
@@ -11955,28 +11898,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #25 • Louisville • 1 yr exp"
       },
       {
-        "id": "p-hou-2983509",
-        "name": "Dare Ogunbowale",
-        "position": "RB",
-        "number": 23,
-        "teamId": "hou",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2983509.png",
-        "status": "Active",
-        "college": "Wisconsin",
-        "experience": "9 yrs exp",
-        "statsHighlight": "RB #23 • Wisconsin • 9 yrs exp"
-      },
-      {
         "id": "p-hou-4429022",
         "name": "Kayshon Boutte",
         "position": "WR",
         "number": 14,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429022.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "LSU",
         "experience": "4 yrs exp",
-        "statsHighlight": "21 REC, 359 YDS, 3 TD"
+        "statsHighlight": "WR #14 • LSU • 4 yrs exp"
       },
       {
         "id": "p-hou-4372716",
@@ -11985,7 +11916,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 88,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372716.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Fresno State",
         "experience": "2 yrs exp",
         "statsHighlight": "WR #88 • Fresno State • 2 yrs exp"
@@ -12027,28 +11958,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #82 • Boston College • Rookie"
       },
       {
-        "id": "p-hou-3843945",
-        "name": "Foster Moreau",
-        "position": "TE",
-        "number": 87,
+        "id": "p-hou-4575558",
+        "name": "Josh Kelly",
+        "position": "WR",
+        "number": 85,
         "teamId": "hou",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3843945.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4575558.png",
         "status": "Active",
-        "college": "LSU",
-        "experience": "8 yrs exp",
-        "statsHighlight": "TE #87 • LSU • 8 yrs exp"
-      },
-      {
-        "id": "p-hou-4362504",
-        "name": "Brevin Jordan",
-        "position": "TE",
-        "number": 9,
-        "teamId": "hou",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362504.png",
-        "status": "Out",
-        "college": "Miami",
-        "experience": "6 yrs exp",
-        "statsHighlight": "TE #9 • Miami • 6 yrs exp"
+        "college": "Texas Tech",
+        "experience": "1 yr exp",
+        "statsHighlight": "WR #85 • Texas Tech • 1 yr exp"
       },
       {
         "id": "p-hou-4695705",
@@ -12063,6 +11982,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #83 • Michigan • Rookie"
       },
       {
+        "id": "p-hou-3843945",
+        "name": "Foster Moreau",
+        "position": "TE",
+        "number": 87,
+        "teamId": "hou",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3843945.png",
+        "status": "Active",
+        "college": "LSU",
+        "experience": "8 yrs exp",
+        "statsHighlight": "TE #87 • LSU • 8 yrs exp"
+      },
+      {
         "id": "p-hou-4426496",
         "name": "Cade Stover",
         "position": "TE",
@@ -12073,6 +12004,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Ohio State",
         "experience": "3 yrs exp",
         "statsHighlight": "TE #8 • Ohio State • 3 yrs exp"
+      },
+      {
+        "id": "p-hou-4362504",
+        "name": "Brevin Jordan",
+        "position": "TE",
+        "number": 9,
+        "teamId": "hou",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362504.png",
+        "status": "Active",
+        "college": "Miami",
+        "experience": "6 yrs exp",
+        "statsHighlight": "TE #9 • Miami • 6 yrs exp"
       },
       {
         "id": "p-hou-16734",
@@ -12183,16 +12126,40 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #97 • Florida State • 11 yrs exp"
       },
       {
-        "id": "p-hou-4241250",
-        "name": "Jake Hummel",
+        "id": "p-hou-4051069",
+        "name": "Caleb Johnson",
         "position": "LB",
-        "number": 33,
+        "number": 47,
         "teamId": "hou",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241250.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4051069.png",
         "status": "Active",
-        "college": "Iowa State",
+        "college": "Houston Christian",
         "experience": "5 yrs exp",
-        "statsHighlight": "LB #33 • Iowa State • 5 yrs exp"
+        "statsHighlight": "LB #47 • Houston Christian • 5 yrs exp"
+      },
+      {
+        "id": "p-hou-4361707",
+        "name": "Chad Muma",
+        "position": "LB",
+        "number": 49,
+        "teamId": "hou",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361707.png",
+        "status": "Active",
+        "college": "Wyoming",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #49 • Wyoming • 4 yrs exp"
+      },
+      {
+        "id": "p-hou-4241394",
+        "name": "Kenneth Murray Jr.",
+        "position": "LB",
+        "number": 50,
+        "teamId": "hou",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241394.png",
+        "status": "Active",
+        "college": "Oklahoma",
+        "experience": "7 yrs exp",
+        "statsHighlight": "LB #50 • Oklahoma • 7 yrs exp"
       },
       {
         "id": "p-hou-3919117",
@@ -12205,6 +12172,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Florida Atlantic",
         "experience": "8 yrs exp",
         "statsHighlight": "LB #0 • Florida Atlantic • 8 yrs exp"
+      },
+      {
+        "id": "p-hou-4241250",
+        "name": "Jake Hummel",
+        "position": "LB",
+        "number": 33,
+        "teamId": "hou",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241250.png",
+        "status": "IR",
+        "college": "Iowa State",
+        "experience": "5 yrs exp",
+        "statsHighlight": "LB #33 • Iowa State • 5 yrs exp"
       },
       {
         "id": "p-hou-3071353",
@@ -12231,18 +12210,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #52 • Louisiana • 1 yr exp"
       },
       {
-        "id": "p-hou-4241394",
-        "name": "Kenneth Murray Jr.",
-        "position": "LB",
-        "number": 50,
-        "teamId": "hou",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241394.png",
-        "status": "Active",
-        "college": "Oklahoma",
-        "experience": "7 yrs exp",
-        "statsHighlight": "LB #50 • Oklahoma • 7 yrs exp"
-      },
-      {
         "id": "p-hou-4594277",
         "name": "Jaylin Smith",
         "position": "CB",
@@ -12265,18 +12232,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Central Arkansas",
         "experience": "9 yrs exp",
         "statsHighlight": "CB #11 • Central Arkansas • 9 yrs exp"
-      },
-      {
-        "id": "p-hou-4240059",
-        "name": "Ja'Marcus Ingram",
-        "position": "CB",
-        "number": 20,
-        "teamId": "hou",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240059.png",
-        "status": "Active",
-        "college": "Buffalo",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #20 • Buffalo • 3 yrs exp"
       },
       {
         "id": "p-hou-4037584",
@@ -12345,7 +12300,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 78,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428656.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Louisiana",
         "experience": "3 yrs exp",
         "statsHighlight": "OT #78 • Louisiana • 3 yrs exp"
@@ -12381,7 +12336,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 75,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3045474.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Virginia Tech",
         "experience": "9 yrs exp",
         "statsHighlight": "G #75 • Virginia Tech • 9 yrs exp"
@@ -12405,7 +12360,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 60,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362732.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Troy",
         "experience": "4 yrs exp",
         "statsHighlight": "C #60 • Troy • 4 yrs exp"
@@ -12425,21 +12380,21 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
     "stadium": "Northwest Stadium",
     "record": {
-      "wins": 3,
-      "losses": 5,
+      "wins": 5,
+      "losses": 6,
       "ties": 1
     },
     "rankInDivision": "Active in NFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Cincinnati Bengals",
-      "opponentAbbr": "CIN",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "week": 14,
+      "opponent": "Houston Texans",
+      "opponentAbbr": "HOU",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
       "isHome": true,
-      "date": "Mon, Nov 23",
-      "time": "5:15 PM",
-      "network": "ESPN",
-      "broadcastNetwork": "ESPN",
+      "date": "Sun, Dec 13",
+      "time": "10:00 AM",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "WSH Live Line",
       "stadium": "Northwest Stadium",
       "venue": "Northwest Stadium",
@@ -12570,10 +12525,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Cincinnati Bengals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
         "isHome": true,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "22-20",
         "tvNetwork": "ESPN",
         "broadcastNetwork": "ESPN",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -12582,10 +12538,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Arizona Cardinals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "27-17",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -12594,10 +12551,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Tennessee Titans",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "20-27",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -12662,17 +12620,17 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "wsh-inj-4567156",
-        "playerName": "Treylon Burks",
-        "position": "WR",
+        "id": "wsh-inj-4426348",
+        "playerName": "Jayden Daniels",
+        "position": "QB",
         "teamId": "wsh",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Treylon Burks (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Treylon Burks (WR) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jayden Daniels (QB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Jayden Daniels (QB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "wsh-inj-4602667",
@@ -12688,17 +12646,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jaylin Lane (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "wsh-inj-4697815",
-        "playerName": "Rachaad White",
-        "position": "RB",
+        "id": "wsh-inj-4426948",
+        "playerName": "Luke McCaffrey",
+        "position": "WR",
         "teamId": "wsh",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Rachaad White (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Rachaad White (RB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Luke McCaffrey (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Luke McCaffrey (WR) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "wsh-inj-5081432",
+        "playerName": "Antonio Williams",
+        "position": "WR",
+        "teamId": "wsh",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Antonio Williams (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Antonio Williams (WR) is listed as Out (Undisclosed)."
       },
       {
         "id": "wsh-inj-4361357",
@@ -12714,30 +12685,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Javontae Jean-Baptiste (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "wsh-inj-4360378",
-        "playerName": "Quan Martin",
-        "position": "S",
+        "id": "wsh-inj-4239694",
+        "playerName": "Amik Robertson",
+        "position": "CB",
         "teamId": "wsh",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Quan Martin (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Quan Martin (S) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "wsh-inj-4361577",
-        "playerName": "Dyami Brown",
-        "position": "WR",
-        "teamId": "wsh",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 7",
-        "updatedAt": "Nov 7",
-        "details": "Dyami Brown (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Dyami Brown (WR) is listed as Injured Reserve (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Amik Robertson (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Amik Robertson (CB) is listed as Out (Undisclosed)."
       },
       {
         "id": "wsh-inj-4426901",
@@ -12753,17 +12711,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Leo Chenal (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "wsh-inj-4575131",
-        "playerName": "Jacory Croskey-Merritt",
-        "position": "RB",
+        "id": "wsh-inj-4361090",
+        "playerName": "Ale Kaho",
+        "position": "LB",
         "teamId": "wsh",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jacory Croskey-Merritt (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jacory Croskey-Merritt (RB) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
+        "details": "Ale Kaho (LB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Ale Kaho (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "wsh-inj-4259491",
@@ -12825,8 +12783,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
+        "lastUpdated": "Nov 20",
+        "updatedAt": "Nov 20",
         "details": "Laremy Tunsil (OT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Laremy Tunsil (OT) is listed as Injured Reserve (Undisclosed)."
       }
@@ -12851,10 +12809,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 5,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "LSU",
         "experience": "3 yrs exp",
-        "statsHighlight": "42 CAR, 280 YDS, 2 TD"
+        "statsHighlight": "54 CAR, 366 YDS, 2 TD"
       },
       {
         "id": "p-wsh-3068267",
@@ -12875,10 +12833,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 1,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4697815.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Arizona State",
         "experience": "5 yrs exp",
-        "statsHighlight": "65 CAR, 275 YDS, 1 TD"
+        "statsHighlight": "69 CAR, 287 YDS, 1 TD"
       },
       {
         "id": "p-wsh-2976212",
@@ -12890,7 +12848,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Maryland",
         "experience": "12 yrs exp",
-        "statsHighlight": "36 REC, 386 YDS, 6 TD"
+        "statsHighlight": "50 REC, 527 YDS, 6 TD"
       },
       {
         "id": "p-wsh-3121422",
@@ -12914,7 +12872,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Maryland",
         "experience": "5 yrs exp",
-        "statsHighlight": "27 REC, 263 YDS"
+        "statsHighlight": "Starter • TE #85 • Maryland • 5 yrs exp"
       },
       {
         "id": "p-wsh-3127273",
@@ -12929,16 +12887,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #4 • Washington State • 9 yrs exp"
       },
       {
+        "id": "p-wsh-4575131",
+        "name": "Jacory Croskey-Merritt",
+        "position": "RB",
+        "number": 22,
+        "teamId": "wsh",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
+        "status": "Active",
+        "college": "Arizona",
+        "experience": "2 yrs exp",
+        "statsHighlight": "106 CAR, 352 YDS, 6 TD"
+      },
+      {
         "id": "p-wsh-4567156",
         "name": "Treylon Burks",
         "position": "WR",
         "number": 13,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567156.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Arkansas",
         "experience": "5 yrs exp",
-        "statsHighlight": "Starter • WR #13 • Arkansas • 5 yrs exp"
+        "statsHighlight": "19 REC, 384 YDS, 2 TD"
       },
       {
         "id": "p-wsh-5081432",
@@ -12947,10 +12917,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 14,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5081432.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Clemson",
         "experience": "Rookie",
-        "statsHighlight": "28 REC, 326 YDS, 2 TD"
+        "statsHighlight": "41 REC, 480 YDS, 2 TD"
       },
       {
         "id": "p-wsh-3928979",
@@ -13025,6 +12995,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #52 • Ohio State • Rookie"
       },
       {
+        "id": "p-wsh-4574689",
+        "name": "Trey Amos",
+        "position": "CB",
+        "number": 23,
+        "teamId": "wsh",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4574689.png",
+        "status": "Active",
+        "college": "Ole Miss",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • CB #23 • Ole Miss • 2 yrs exp"
+      },
+      {
         "id": "p-wsh-3943270",
         "name": "Rasul Douglas",
         "position": "CB",
@@ -13043,22 +13025,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 2,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4239694.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Louisiana Tech",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • CB #2 • Louisiana Tech • 7 yrs exp"
-      },
-      {
-        "id": "p-wsh-4574689",
-        "name": "Trey Amos",
-        "position": "CB",
-        "number": 23,
-        "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4574689.png",
-        "status": "Questionable",
-        "college": "Ole Miss",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • CB #23 • Ole Miss • 2 yrs exp"
       },
       {
         "id": "p-wsh-4426403",
@@ -13190,7 +13160,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oregon",
         "experience": "12 yrs exp",
-        "statsHighlight": "33/51, 340 YDS, 4 TD"
+        "statsHighlight": "47/75, 580 YDS, 4 TD"
       },
       {
         "id": "p-wsh-4432722",
@@ -13217,18 +13187,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #34 • UTSA • Rookie"
       },
       {
-        "id": "p-wsh-4575131",
-        "name": "Jacory Croskey-Merritt",
-        "position": "RB",
-        "number": 22,
-        "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4575131.png",
-        "status": "IR",
-        "college": "Arizona",
-        "experience": "2 yrs exp",
-        "statsHighlight": "67 CAR, 239 YDS, 2 TD"
-      },
-      {
         "id": "p-wsh-3127586",
         "name": "Jeremy McNichols",
         "position": "RB",
@@ -13241,16 +13199,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #26 • Boise State • 6 yrs exp"
       },
       {
-        "id": "p-wsh-4421446",
-        "name": "Craig Reynolds",
+        "id": "p-wsh-2548591",
+        "name": "Billy Kilmer",
         "position": "RB",
-        "number": 32,
+        "number": 17,
         "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4421446.png",
+        "avatarUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
         "status": "Active",
-        "college": "Kutztown",
-        "experience": "7 yrs exp",
-        "statsHighlight": "RB #32 • Kutztown • 7 yrs exp"
+        "college": "UCLA",
+        "experience": "Active Roster",
+        "statsHighlight": "RB #17 • UCLA • Active Roster"
+      },
+      {
+        "id": "p-wsh-4361577",
+        "name": "Dyami Brown",
+        "position": "WR",
+        "number": 6,
+        "teamId": "wsh",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361577.png",
+        "status": "Active",
+        "college": "North Carolina",
+        "experience": "6 yrs exp",
+        "statsHighlight": "WR #6 • North Carolina • 6 yrs exp"
       },
       {
         "id": "p-wsh-3930066",
@@ -13268,25 +13238,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-wsh-4426948",
         "name": "Luke McCaffrey",
         "position": "WR",
-        "number": 11,
+        "number": 15,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426948.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Rice",
         "experience": "3 yrs exp",
-        "statsHighlight": "WR #11 • Rice • 3 yrs exp"
-      },
-      {
-        "id": "p-wsh-4361577",
-        "name": "Dyami Brown",
-        "position": "WR",
-        "number": 6,
-        "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361577.png",
-        "status": "IR",
-        "college": "North Carolina",
-        "experience": "6 yrs exp",
-        "statsHighlight": "WR #6 • North Carolina • 6 yrs exp"
+        "statsHighlight": "WR #15 • Rice • 3 yrs exp"
       },
       {
         "id": "p-wsh-4602667",
@@ -13313,16 +13271,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #86 • UNLV • Rookie"
       },
       {
-        "id": "p-wsh-4689334",
-        "name": "Malik Heath",
+        "id": "p-wsh-4692796",
+        "name": "Nick DeGennaro",
         "position": "WR",
-        "number": 0,
+        "number": 88,
         "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4689334.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4692796.png",
         "status": "Active",
-        "college": "Ole Miss",
-        "experience": "3 yrs exp",
-        "statsHighlight": "WR #0 • Ole Miss • 3 yrs exp"
+        "college": "James Madison",
+        "experience": "Rookie",
+        "statsHighlight": "WR #88 • James Madison • Rookie"
       },
       {
         "id": "p-wsh-4690923",
@@ -13371,18 +13329,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Arkansas",
         "experience": "9 yrs exp",
         "statsHighlight": "DE #91 • Arkansas • 9 yrs exp"
-      },
-      {
-        "id": "p-wsh-4428343",
-        "name": "Ricky Barber",
-        "position": "DT",
-        "number": 50,
-        "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428343.png",
-        "status": "Active",
-        "college": "UCF",
-        "experience": "1 yr exp",
-        "statsHighlight": "DT #50 • UCF • 1 yr exp"
       },
       {
         "id": "p-wsh-4430560",
@@ -13481,16 +13427,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #41 • Notre Dame • 3 yrs exp"
       },
       {
-        "id": "p-wsh-4361090",
-        "name": "Ale Kaho",
+        "id": "p-wsh-4429185",
+        "name": "Austin Keys",
         "position": "LB",
-        "number": 51,
+        "number": 57,
         "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361090.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429185.png",
         "status": "Active",
-        "college": "UCLA",
-        "experience": "2 yrs exp",
-        "statsHighlight": "LB #51 • UCLA • 2 yrs exp"
+        "college": "Auburn",
+        "experience": "3 yrs exp",
+        "statsHighlight": "LB #57 • Auburn • 3 yrs exp"
       },
       {
         "id": "p-wsh-4426901",
@@ -13503,6 +13449,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Wisconsin",
         "experience": "5 yrs exp",
         "statsHighlight": "LB #54 • Wisconsin • 5 yrs exp"
+      },
+      {
+        "id": "p-wsh-4361090",
+        "name": "Ale Kaho",
+        "position": "LB",
+        "number": 51,
+        "teamId": "wsh",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361090.png",
+        "status": "IR",
+        "college": "UCLA",
+        "experience": "2 yrs exp",
+        "statsHighlight": "LB #51 • UCLA • 2 yrs exp"
       },
       {
         "id": "p-wsh-2971586",
@@ -13529,25 +13487,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #0 • Michigan • 3 yrs exp"
       },
       {
-        "id": "p-wsh-3122797",
-        "name": "Isaac Yiadom",
-        "position": "CB",
-        "number": 37,
-        "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3122797.png",
-        "status": "Active",
-        "college": "Boston College",
-        "experience": "9 yrs exp",
-        "statsHighlight": "CB #37 • Boston College • 9 yrs exp"
-      },
-      {
         "id": "p-wsh-4360378",
         "name": "Quan Martin",
         "position": "S",
         "number": 20,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360378.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Illinois",
         "experience": "4 yrs exp",
         "statsHighlight": "S #20 • Illinois • 4 yrs exp"
@@ -13577,16 +13523,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #35 • Louisiana • 5 yrs exp"
       },
       {
-        "id": "p-wsh-4261606",
-        "name": "Darren Hall",
-        "position": "S",
-        "number": 41,
+        "id": "p-wsh-5153070",
+        "name": "Esa Pole",
+        "position": "OT",
+        "number": 77,
         "teamId": "wsh",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5153070.png",
         "status": "Active",
-        "college": "San Diego State",
-        "experience": "5 yrs exp",
-        "statsHighlight": "S #41 • San Diego State • 5 yrs exp"
+        "college": "Washington State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "OT #77 • Washington State • 2 yrs exp"
       },
       {
         "id": "p-wsh-3051890",
@@ -13663,24 +13609,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
     "stadium": "Acrisure Stadium",
     "record": {
-      "wins": 6,
-      "losses": 3,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "rankInDivision": "Active in AFC North",
     "nextGame": {
-      "week": 11,
-      "opponent": "Philadelphia Eagles",
-      "opponentAbbr": "PHI",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "week": 14,
+      "opponent": "Jacksonville Jaguars",
+      "opponentAbbr": "JAX",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
       "isHome": false,
-      "date": "Sun, Nov 22",
-      "time": "10:00 AM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "date": "Mon, Dec 14",
+      "time": "5:15 PM",
+      "network": "ESPN",
+      "broadcastNetwork": "ESPN",
       "spread": "PIT Live Line",
-      "stadium": "Lincoln Financial Field",
-      "venue": "Lincoln Financial Field",
+      "stadium": "EverBank Stadium",
+      "venue": "EverBank Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -13808,10 +13754,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Philadelphia Eagles",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "16-19",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -13820,10 +13767,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Denver Broncos",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
         "isHome": true,
-        "timeOrScore": "12:00 PM",
+        "timeOrScore": "27-5",
         "tvNetwork": "Prime Video",
         "broadcastNetwork": "Prime Video",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -13832,10 +13780,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Houston Texans",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
         "isHome": true,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "13-10",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -13900,30 +13849,43 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "pit-inj-4429164",
-        "playerName": "Nick Herbig",
-        "position": "LB",
+        "id": "pit-inj-4038815",
+        "playerName": "Rico Dowdle",
+        "position": "RB",
         "teamId": "pit",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Nick Herbig (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Nick Herbig (LB) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Rico Dowdle (RB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Rico Dowdle (RB) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "pit-inj-4242207",
-        "playerName": "Patrick Queen",
+        "id": "pit-inj-4567979",
+        "playerName": "Brandin Echols",
+        "position": "CB",
+        "teamId": "pit",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Brandin Echols (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Brandin Echols (CB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "pit-inj-4431590",
+        "playerName": "Jack Sawyer",
         "position": "LB",
         "teamId": "pit",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Patrick Queen (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Patrick Queen (LB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jack Sawyer (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jack Sawyer (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "pit-inj-5192448",
@@ -13952,30 +13914,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jack Driscoll (OT) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "pit-inj-4431258",
-        "playerName": "Gennings Dunker",
-        "position": "G",
-        "teamId": "pit",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Gennings Dunker (G) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Gennings Dunker (G) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "pit-inj-3929846",
         "playerName": "DeShon Elliott",
         "position": "S",
         "teamId": "pit",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "DeShon Elliott (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "DeShon Elliott (S) is listed as Questionable (Undisclosed)."
+        "status": "IR",
+        "lastUpdated": "Dec 3",
+        "updatedAt": "Dec 3",
+        "details": "DeShon Elliott (S) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "DeShon Elliott (S) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "pit-inj-4429743",
@@ -13989,6 +13938,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "May 5",
         "details": "Daequan Hardy (CB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Daequan Hardy (CB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "pit-inj-4682980",
+        "playerName": "Derrick Harmon",
+        "position": "DT",
+        "teamId": "pit",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "Derrick Harmon (DT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Derrick Harmon (DT) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "pit-inj-3047495",
@@ -14043,30 +14005,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Mason McCormick (G) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "pit-inj-4035687",
-        "playerName": "Michael Pittman Jr.",
+        "id": "pit-inj-4035656",
+        "playerName": "Ben Skowronek",
         "position": "WR",
         "teamId": "pit",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Michael Pittman Jr. (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Michael Pittman Jr. (WR) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "pit-inj-4431492",
-        "playerName": "Roman Wilson",
-        "position": "WR",
-        "teamId": "pit",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Roman Wilson (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Roman Wilson (WR) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 26",
+        "updatedAt": "Nov 26",
+        "details": "Ben Skowronek (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Ben Skowronek (WR) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -14083,28 +14032,16 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "starPlayers": [
       {
-        "id": "p-pit-8439",
-        "name": "Aaron Rodgers",
-        "position": "QB",
-        "number": 8,
-        "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/8439.png",
-        "status": "Active",
-        "college": "California",
-        "experience": "22 yrs exp",
-        "statsHighlight": "190/317, 2014 YDS, 15 TD, 6 INT"
-      },
-      {
         "id": "p-pit-4038815",
         "name": "Rico Dowdle",
         "position": "RB",
         "number": 13,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4038815.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "South Carolina",
         "experience": "7 yrs exp",
-        "statsHighlight": "51 CAR, 200 YDS, 1 TD"
+        "statsHighlight": "69 CAR, 286 YDS, 1 TD"
       },
       {
         "id": "p-pit-4569987",
@@ -14116,7 +14053,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma State",
         "experience": "5 yrs exp",
-        "statsHighlight": "30 REC, 320 YDS, 1 TD"
+        "statsHighlight": "36 REC, 345 YDS, 1 TD"
       },
       {
         "id": "p-pit-4047650",
@@ -14128,7 +14065,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ole Miss",
         "experience": "8 yrs exp",
-        "statsHighlight": "35 REC, 432 YDS, 2 TD"
+        "statsHighlight": "43 REC, 529 YDS, 3 TD"
       },
       {
         "id": "p-pit-4035687",
@@ -14137,7 +14074,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 11,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035687.png",
-        "status": "IR",
+        "status": "Active",
         "college": "USC",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • WR #11 • USC • 7 yrs exp"
@@ -14179,6 +14116,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #90 • Wisconsin • 10 yrs exp"
       },
       {
+        "id": "p-pit-3116407",
+        "name": "Mason Rudolph",
+        "position": "QB",
+        "number": 2,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
+        "status": "Active",
+        "college": "Oklahoma State",
+        "experience": "9 yrs exp",
+        "statsHighlight": "30/48, 430 YDS, 2 TD, 1 INT"
+      },
+      {
         "id": "p-pit-4685261",
         "name": "Germie Bernard",
         "position": "WR",
@@ -14188,19 +14137,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Alabama",
         "experience": "Rookie",
-        "statsHighlight": "32 REC, 284 YDS, 1 TD"
+        "statsHighlight": "40 REC, 389 YDS, 1 TD"
       },
       {
-        "id": "p-pit-4035656",
-        "name": "Ben Skowronek",
-        "position": "WR",
-        "number": 15,
+        "id": "p-pit-4430947",
+        "name": "Yahya Black",
+        "position": "DE",
+        "number": 94,
         "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035656.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430947.png",
         "status": "Active",
-        "college": "Notre Dame",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • WR #15 • Notre Dame • 6 yrs exp"
+        "college": "Iowa",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • DE #94 • Iowa • 2 yrs exp"
       },
       {
         "id": "p-pit-4426694",
@@ -14213,18 +14162,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Wisconsin",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • DT #95 • Wisconsin • 4 yrs exp"
-      },
-      {
-        "id": "p-pit-4682980",
-        "name": "Derrick Harmon",
-        "position": "DT",
-        "number": 99,
-        "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4682980.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • DT #99 • Oregon • 2 yrs exp"
       },
       {
         "id": "p-pit-13977",
@@ -14257,7 +14194,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 6,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242207.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "LSU",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • LB #6 • LSU • 7 yrs exp"
@@ -14287,6 +14224,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #35 • Auburn • 8 yrs exp"
       },
       {
+        "id": "p-pit-4685327",
+        "name": "Daylen Everette",
+        "position": "CB",
+        "number": 23,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685327.png",
+        "status": "Active",
+        "college": "Georgia",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • CB #23 • Georgia • Rookie"
+      },
+      {
         "id": "p-pit-3045373",
         "name": "Jalen Ramsey",
         "position": "CB",
@@ -14297,18 +14246,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Florida State",
         "experience": "11 yrs exp",
         "statsHighlight": "Starter • CB #5 • Florida State • 11 yrs exp"
-      },
-      {
-        "id": "p-pit-4363034",
-        "name": "Asante Samuel Jr.",
-        "position": "CB",
-        "number": 22,
-        "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4363034.png",
-        "status": "Active",
-        "college": "Florida State",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • CB #22 • Florida State • 6 yrs exp"
       },
       {
         "id": "p-pit-4570044",
@@ -14323,16 +14260,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • S #3 • Penn State • 5 yrs exp"
       },
       {
-        "id": "p-pit-3929846",
-        "name": "DeShon Elliott",
+        "id": "p-pit-4820584",
+        "name": "Robert Spears-Jennings",
         "position": "S",
-        "number": 25,
+        "number": 28,
         "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3929846.png",
-        "status": "Questionable",
-        "college": "Texas",
-        "experience": "9 yrs exp",
-        "statsHighlight": "Starter • S #25 • Texas • 9 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4820584.png",
+        "status": "Active",
+        "college": "Oklahoma",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • S #28 • Oklahoma • Rookie"
       },
       {
         "id": "p-pit-4427170",
@@ -14443,18 +14380,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • FB #37 • Indiana • Rookie"
       },
       {
-        "id": "p-pit-3116407",
-        "name": "Mason Rudolph",
-        "position": "QB",
-        "number": 2,
-        "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png",
-        "status": "Active",
-        "college": "Oklahoma State",
-        "experience": "9 yrs exp",
-        "statsHighlight": "1/4, 2 YDS"
-      },
-      {
         "id": "p-pit-4429955",
         "name": "Will Howard",
         "position": "QB",
@@ -14488,7 +14413,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Central Michigan",
         "experience": "1 yr exp",
-        "statsHighlight": "8 CAR, 49 YDS"
+        "statsHighlight": "10 CAR, 52 YDS"
       },
       {
         "id": "p-pit-4037457",
@@ -14515,6 +14440,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #29 • Navy • Rookie"
       },
       {
+        "id": "p-pit-4694237",
+        "name": "Max Hurleman",
+        "position": "WR",
+        "number": 84,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4694237.png",
+        "status": "Active",
+        "college": "Notre Dame",
+        "experience": "1 yr exp",
+        "statsHighlight": "WR #84 • Notre Dame • 1 yr exp"
+      },
+      {
         "id": "p-pit-5081338",
         "name": "Kaden Wetjen",
         "position": "WR",
@@ -14533,7 +14470,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 14,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431492.png",
-        "status": "IR",
+        "status": "Active",
         "college": "Michigan",
         "experience": "3 yrs exp",
         "statsHighlight": "WR #14 • Michigan • 3 yrs exp"
@@ -14551,6 +14488,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #85 • SUNY Cortland • 1 yr exp"
       },
       {
+        "id": "p-pit-4035656",
+        "name": "Ben Skowronek",
+        "position": "WR",
+        "number": 15,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035656.png",
+        "status": "IR",
+        "college": "Notre Dame",
+        "experience": "6 yrs exp",
+        "statsHighlight": "WR #15 • Notre Dame • 6 yrs exp"
+      },
+      {
         "id": "p-pit-2975674",
         "name": "Robert Tonyan",
         "position": "TE",
@@ -14561,18 +14510,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Indiana State",
         "experience": "8 yrs exp",
         "statsHighlight": "TE #85 • Indiana State • 8 yrs exp"
-      },
-      {
-        "id": "p-pit-4430947",
-        "name": "Yahya Black",
-        "position": "DE",
-        "number": 94,
-        "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430947.png",
-        "status": "Active",
-        "college": "Iowa",
-        "experience": "2 yrs exp",
-        "statsHighlight": "DE #94 • Iowa • 2 yrs exp"
       },
       {
         "id": "p-pit-4431533",
@@ -14611,6 +14548,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #69 • Rutgers • 8 yrs exp"
       },
       {
+        "id": "p-pit-4240759",
+        "name": "Esezi Otomewo",
+        "position": "DT",
+        "number": 93,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240759.png",
+        "status": "Active",
+        "college": "Minnesota",
+        "experience": "4 yrs exp",
+        "statsHighlight": "DT #93 • Minnesota • 4 yrs exp"
+      },
+      {
+        "id": "p-pit-4682980",
+        "name": "Derrick Harmon",
+        "position": "DT",
+        "number": 99,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4682980.png",
+        "status": "IR",
+        "college": "Oregon",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DT #99 • Oregon • 2 yrs exp"
+      },
+      {
         "id": "p-pit-4569474",
         "name": "Logan Lee",
         "position": "DT",
@@ -14641,7 +14602,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 51,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429164.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Wisconsin",
         "experience": "4 yrs exp",
         "statsHighlight": "LB #51 • Wisconsin • 4 yrs exp"
@@ -14665,10 +14626,34 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 33,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431590.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Ohio State",
         "experience": "2 yrs exp",
         "statsHighlight": "LB #33 • Ohio State • 2 yrs exp"
+      },
+      {
+        "id": "p-pit-4360308",
+        "name": "KJ Henry",
+        "position": "LB",
+        "number": 57,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360308.png",
+        "status": "Active",
+        "college": "Clemson",
+        "experience": "3 yrs exp",
+        "statsHighlight": "LB #57 • Clemson • 3 yrs exp"
+      },
+      {
+        "id": "p-pit-4428909",
+        "name": "Jacoby Windmon",
+        "position": "LB",
+        "number": 53,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428909.png",
+        "status": "Active",
+        "college": "Michigan State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "LB #53 • Michigan State • 2 yrs exp"
       },
       {
         "id": "p-pit-4567979",
@@ -14677,34 +14662,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 26,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567979.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Kentucky",
         "experience": "6 yrs exp",
         "statsHighlight": "CB #26 • Kentucky • 6 yrs exp"
       },
       {
-        "id": "p-pit-4685327",
-        "name": "Daylen Everette",
+        "id": "p-pit-4363034",
+        "name": "Asante Samuel Jr.",
         "position": "CB",
-        "number": 23,
+        "number": 22,
         "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685327.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4363034.png",
         "status": "Active",
-        "college": "Georgia",
-        "experience": "Rookie",
-        "statsHighlight": "CB #23 • Georgia • Rookie"
-      },
-      {
-        "id": "p-pit-3932886",
-        "name": "Sean Murphy-Bunting",
-        "position": "CB",
-        "number": 27,
-        "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3932886.png",
-        "status": "Active",
-        "college": "Central Michigan",
-        "experience": "7 yrs exp",
-        "statsHighlight": "CB #27 • Central Michigan • 7 yrs exp"
+        "college": "Florida State",
+        "experience": "6 yrs exp",
+        "statsHighlight": "CB #22 • Florida State • 6 yrs exp"
       },
       {
         "id": "p-pit-4692628",
@@ -14717,6 +14690,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Arkansas",
         "experience": "1 yr exp",
         "statsHighlight": "CB #40 • Arkansas • 1 yr exp"
+      },
+      {
+        "id": "p-pit-3932886",
+        "name": "Sean Murphy-Bunting",
+        "position": "CB",
+        "number": 27,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3932886.png",
+        "status": "Active",
+        "college": "Central Michigan",
+        "experience": "7 yrs exp",
+        "statsHighlight": "CB #27 • Central Michigan • 7 yrs exp"
       },
       {
         "id": "p-pit-4429743",
@@ -14743,16 +14728,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #34 • Central Michigan • 2 yrs exp"
       },
       {
-        "id": "p-pit-4820584",
-        "name": "Robert Spears-Jennings",
+        "id": "p-pit-4426882",
+        "name": "Sebastian Castro",
         "position": "S",
-        "number": 28,
+        "number": 49,
         "teamId": "pit",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4820584.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426882.png",
         "status": "Active",
-        "college": "Oklahoma",
-        "experience": "Rookie",
-        "statsHighlight": "S #28 • Oklahoma • Rookie"
+        "college": "Iowa",
+        "experience": "2 yrs exp",
+        "statsHighlight": "S #49 • Iowa • 2 yrs exp"
+      },
+      {
+        "id": "p-pit-3929846",
+        "name": "DeShon Elliott",
+        "position": "S",
+        "number": 25,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3929846.png",
+        "status": "IR",
+        "college": "Texas",
+        "experience": "9 yrs exp",
+        "statsHighlight": "S #25 • Texas • 9 yrs exp"
       },
       {
         "id": "p-pit-4570898",
@@ -14785,7 +14782,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 73,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431258.png",
-        "status": "IR",
+        "status": "Active",
         "college": "Iowa",
         "experience": "Rookie",
         "statsHighlight": "G #73 • Iowa • Rookie"
@@ -14801,6 +14798,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "South Dakota State",
         "experience": "3 yrs exp",
         "statsHighlight": "G #66 • South Dakota State • 3 yrs exp"
+      },
+      {
+        "id": "p-pit-4426368",
+        "name": "Doug Nester",
+        "position": "G",
+        "number": 72,
+        "teamId": "pit",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426368.png",
+        "status": "Active",
+        "college": "West Virginia",
+        "experience": "1 yr exp",
+        "statsHighlight": "G #72 • West Virginia • 1 yr exp"
       },
       {
         "id": "p-pit-4035253",
@@ -14830,23 +14839,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "Mercedes-Benz Stadium",
     "record": {
       "wins": 3,
-      "losses": 7,
+      "losses": 9,
       "ties": 0
     },
     "rankInDivision": "Active in NFC South",
     "nextGame": {
-      "week": 12,
-      "opponent": "Minnesota Vikings",
-      "opponentAbbr": "MIN",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "week": 14,
+      "opponent": "Cleveland Browns",
+      "opponentAbbr": "CLE",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
       "isHome": false,
-      "date": "Sun, Nov 29",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "ATL Live Line",
-      "stadium": "U.S. Bank Stadium",
-      "venue": "U.S. Bank Stadium",
+      "stadium": "Huntington Bank Field",
+      "venue": "Huntington Bank Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -14987,10 +14996,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Minnesota Vikings",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "14-28",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -14999,10 +15009,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Detroit Lions",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "12-20",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -15067,30 +15078,82 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "atl-inj-4870612",
-        "playerName": "Zachariah Branch",
+        "id": "atl-inj-4431210",
+        "playerName": "Beaux Collins",
+        "position": "WR",
+        "teamId": "atl",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Beaux Collins (WR) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Beaux Collins (WR) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "atl-inj-4361409",
+        "playerName": "Jahan Dotson",
         "position": "WR",
         "teamId": "atl",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Zachariah Branch (WR) is listed as Out (Undisclosed).",
-        "practiceStatus": "Zachariah Branch (WR) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jahan Dotson (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jahan Dotson (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "atl-inj-4037626",
-        "playerName": "Divine Deablo",
-        "position": "LB",
+        "id": "atl-inj-3043275",
+        "playerName": "Austin Hooper",
+        "position": "TE",
+        "teamId": "atl",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Austin Hooper (TE) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Austin Hooper (TE) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "atl-inj-4360423",
+        "playerName": "Michael Penix Jr.",
+        "position": "QB",
         "teamId": "atl",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Divine Deablo (LB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Divine Deablo (LB) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Michael Penix Jr. (QB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Michael Penix Jr. (QB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "atl-inj-4431194",
+        "playerName": "Billy Bowman Jr.",
+        "position": "CB",
+        "teamId": "atl",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Billy Bowman Jr. (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Billy Bowman Jr. (CB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "atl-inj-4360386",
+        "playerName": "Sydney Brown",
+        "position": "S",
+        "teamId": "atl",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Sydney Brown (S) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Sydney Brown (S) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "atl-inj-4685597",
@@ -15117,6 +15180,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 31",
         "details": "JD Bertrand (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "JD Bertrand (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "atl-inj-4037626",
+        "playerName": "Divine Deablo",
+        "position": "LB",
+        "teamId": "atl",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
+        "details": "Divine Deablo (LB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Divine Deablo (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "atl-inj-3045527",
@@ -15195,32 +15271,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Nov 7",
         "details": "Brian Robinson Jr. (RB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Brian Robinson Jr. (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "atl-inj-4241401",
-        "playerName": "Trey Sermon",
-        "position": "RB",
-        "teamId": "atl",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Sep 8",
-        "updatedAt": "Sep 8",
-        "details": "Trey Sermon (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Trey Sermon (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "atl-inj-5150660",
-        "playerName": "Anterio Thompson",
-        "position": "DT",
-        "teamId": "atl",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Oct 30",
-        "updatedAt": "Oct 30",
-        "details": "Anterio Thompson (DT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Anterio Thompson (DT) is listed as Out (Undisclosed)."
       }
     ],
     "highlights": [
@@ -15243,22 +15293,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 9,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Washington",
         "experience": "3 yrs exp",
-        "statsHighlight": "24 CAR, 94 YDS"
-      },
-      {
-        "id": "p-atl-4241479",
-        "name": "Tua Tagovailoa",
-        "position": "QB",
-        "number": 1,
-        "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241479.png",
-        "status": "Active",
-        "college": "Alabama",
-        "experience": "7 yrs exp",
-        "statsHighlight": "Starter • QB #1 • Alabama • 7 yrs exp"
+        "statsHighlight": "30 CAR, 111 YDS, 1 TD"
       },
       {
         "id": "p-atl-4430807",
@@ -15270,7 +15308,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Texas",
         "experience": "4 yrs exp",
-        "statsHighlight": "185 CAR, 951 YDS, 6 TD"
+        "statsHighlight": "43 REC, 362 YDS, 1 TD"
       },
       {
         "id": "p-atl-4426502",
@@ -15282,7 +15320,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "USC",
         "experience": "5 yrs exp",
-        "statsHighlight": "50 REC, 801 YDS, 1 TD"
+        "statsHighlight": "64 REC, 997 YDS, 2 TD"
       },
       {
         "id": "p-atl-4360248",
@@ -15294,7 +15332,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Florida",
         "experience": "5 yrs exp",
-        "statsHighlight": "29 REC, 270 YDS, 4 TD"
+        "statsHighlight": "Starter • TE #8 • Florida • 5 yrs exp"
+      },
+      {
+        "id": "p-atl-4870612",
+        "name": "Zachariah Branch",
+        "position": "WR",
+        "number": 17,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
+        "status": "Active",
+        "college": "Georgia",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • WR #17 • Georgia • Rookie"
       },
       {
         "id": "p-atl-4361409",
@@ -15303,22 +15353,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 4,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361409.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Penn State",
         "experience": "5 yrs exp",
         "statsHighlight": "19 REC, 416 YDS, 2 TD"
-      },
-      {
-        "id": "p-atl-3917914",
-        "name": "Olamide Zaccheaus",
-        "position": "WR",
-        "number": 14,
-        "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917914.png",
-        "status": "Active",
-        "college": "Virginia",
-        "experience": "8 yrs exp",
-        "statsHighlight": "Starter • WR #14 • Virginia • 8 yrs exp"
       },
       {
         "id": "p-atl-4361510",
@@ -15381,18 +15419,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #53 • Oklahoma • Rookie"
       },
       {
-        "id": "p-atl-4037626",
-        "name": "Divine Deablo",
-        "position": "LB",
-        "number": 0,
-        "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4037626.png",
-        "status": "Out",
-        "college": "Virginia Tech",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • LB #0 • Virginia Tech • 6 yrs exp"
-      },
-      {
         "id": "p-atl-5081394",
         "name": "James Pearce Jr.",
         "position": "LB",
@@ -15403,6 +15429,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Tennessee",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • LB #27 • Tennessee • 2 yrs exp"
+      },
+      {
+        "id": "p-atl-4685502",
+        "name": "Harold Perkins Jr.",
+        "position": "LB",
+        "number": 56,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685502.png",
+        "status": "Active",
+        "college": "LSU",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • LB #56 • LSU • Rookie"
       },
       {
         "id": "p-atl-4240596",
@@ -15435,7 +15473,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 29,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360386.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Illinois",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • S #29 • Illinois • 4 yrs exp"
@@ -15528,13 +15566,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-atl-4372066",
         "name": "Jake Moody",
         "position": "PK",
-        "number": 45,
+        "number": 39,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372066.png",
         "status": "Active",
         "college": "Michigan",
         "experience": "4 yrs exp",
-        "statsHighlight": "Starter • PK #45 • Michigan • 4 yrs exp"
+        "statsHighlight": "Starter • PK #39 • Michigan • 4 yrs exp"
       },
       {
         "id": "p-atl-3931395",
@@ -15570,7 +15608,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "TCU",
         "experience": "16 yrs exp",
-        "statsHighlight": "QB #13 • TCU • 16 yrs exp"
+        "statsHighlight": "23/40, 253 YDS, 1 TD, 2 INT"
       },
       {
         "id": "p-atl-5344782",
@@ -15582,19 +15620,31 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Minnesota St Moorhead",
         "experience": "Rookie",
-        "statsHighlight": "8/15, 59 YDS, 1 INT"
+        "statsHighlight": "QB #18 • Minnesota St Moorhead • Rookie"
       },
       {
         "id": "p-atl-4035886",
         "name": "Khalil Herbert",
         "position": "RB",
-        "number": 40,
+        "number": 25,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035886.png",
         "status": "Active",
         "college": "Virginia Tech",
         "experience": "6 yrs exp",
-        "statsHighlight": "RB #40 • Virginia Tech • 6 yrs exp"
+        "statsHighlight": "RB #25 • Virginia Tech • 6 yrs exp"
+      },
+      {
+        "id": "p-atl-4685477",
+        "name": "Jam Miller",
+        "position": "RB",
+        "number": 38,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685477.png",
+        "status": "Active",
+        "college": "Alabama",
+        "experience": "Rookie",
+        "statsHighlight": "RB #38 • Alabama • Rookie"
       },
       {
         "id": "p-atl-4241474",
@@ -15633,28 +15683,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #19 • Alcorn State • 2 yrs exp"
       },
       {
-        "id": "p-atl-4870612",
-        "name": "Zachariah Branch",
-        "position": "WR",
-        "number": 17,
-        "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
-        "status": "Out",
-        "college": "Georgia",
-        "experience": "Rookie",
-        "statsHighlight": "WR #17 • Georgia • Rookie"
-      },
-      {
         "id": "p-atl-4431210",
         "name": "Beaux Collins",
         "position": "WR",
         "number": 88,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431210.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Notre Dame",
         "experience": "2 yrs exp",
         "statsHighlight": "WR #88 • Notre Dame • 2 yrs exp"
+      },
+      {
+        "id": "p-atl-3917914",
+        "name": "Olamide Zaccheaus",
+        "position": "WR",
+        "number": 14,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917914.png",
+        "status": "Active",
+        "college": "Virginia",
+        "experience": "8 yrs exp",
+        "statsHighlight": "WR #14 • Virginia • 8 yrs exp"
       },
       {
         "id": "p-atl-4035020",
@@ -15675,7 +15725,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 81,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3043275.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Stanford",
         "experience": "11 yrs exp",
         "statsHighlight": "TE #81 • Stanford • 11 yrs exp"
@@ -15765,16 +15815,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #90 • Alabama • 9 yrs exp"
       },
       {
-        "id": "p-atl-4685502",
-        "name": "Harold Perkins Jr.",
+        "id": "p-atl-4360255",
+        "name": "Brian Asamoah II",
         "position": "LB",
-        "number": 56,
+        "number": 41,
         "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685502.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360255.png",
         "status": "Active",
-        "college": "LSU",
-        "experience": "Rookie",
-        "statsHighlight": "LB #56 • LSU • Rookie"
+        "college": "Oklahoma",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #41 • Oklahoma • 4 yrs exp"
       },
       {
         "id": "p-atl-4240849",
@@ -15813,16 +15863,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #22 • Louisville • 4 yrs exp"
       },
       {
-        "id": "p-atl-4567099",
-        "name": "Christian Harris",
+        "id": "p-atl-4428872",
+        "name": "JD Bertrand",
         "position": "LB",
-        "number": 45,
+        "number": 40,
         "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567099.png",
-        "status": "Active",
-        "college": "Alabama",
-        "experience": "5 yrs exp",
-        "statsHighlight": "LB #45 • Alabama • 5 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428872.png",
+        "status": "IR",
+        "college": "Notre Dame",
+        "experience": "3 yrs exp",
+        "statsHighlight": "LB #40 • Notre Dame • 3 yrs exp"
       },
       {
         "id": "p-atl-4685597",
@@ -15837,16 +15887,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #11 • Georgia • 2 yrs exp"
       },
       {
-        "id": "p-atl-4428872",
-        "name": "JD Bertrand",
+        "id": "p-atl-4037626",
+        "name": "Divine Deablo",
         "position": "LB",
-        "number": 40,
+        "number": 0,
         "teamId": "atl",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428872.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4037626.png",
         "status": "IR",
-        "college": "Notre Dame",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #40 • Notre Dame • 3 yrs exp"
+        "college": "Virginia Tech",
+        "experience": "6 yrs exp",
+        "statsHighlight": "LB #0 • Virginia Tech • 6 yrs exp"
       },
       {
         "id": "p-atl-4243457",
@@ -15879,7 +15929,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 33,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431194.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Oklahoma",
         "experience": "2 yrs exp",
         "statsHighlight": "CB #33 • Oklahoma • 2 yrs exp"
@@ -15945,6 +15995,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #34 • Florida State • 4 yrs exp"
       },
       {
+        "id": "p-atl-4360287",
+        "name": "Delarrin Turner-Yell",
+        "position": "S",
+        "number": 32,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360287.png",
+        "status": "IR",
+        "college": "Oklahoma",
+        "experience": "4 yrs exp",
+        "statsHighlight": "S #32 • Oklahoma • 4 yrs exp"
+      },
+      {
+        "id": "p-atl-4261606",
+        "name": "Darren Hall",
+        "position": "S",
+        "number": 41,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
+        "status": "Active",
+        "college": "San Diego State",
+        "experience": "5 yrs exp",
+        "statsHighlight": "S #41 • San Diego State • 5 yrs exp"
+      },
+      {
         "id": "p-atl-4683194",
         "name": "Ethan Onianwa",
         "position": "OT",
@@ -15996,13 +16070,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-atl-4243220",
         "name": "Andrew Vorhees",
         "position": "G",
-        "number": 72,
+        "number": 74,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243220.png",
         "status": "Active",
         "college": "USC",
         "experience": "3 yrs exp",
-        "statsHighlight": "G #72 • USC • 3 yrs exp"
+        "statsHighlight": "G #74 • USC • 3 yrs exp"
+      },
+      {
+        "id": "p-atl-4685332",
+        "name": "Kam Dewberry",
+        "position": "G",
+        "number": 61,
+        "teamId": "atl",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685332.png",
+        "status": "Active",
+        "college": "Alabama",
+        "experience": "Rookie",
+        "statsHighlight": "G #61 • Alabama • Rookie"
       },
       {
         "id": "p-atl-4685590",
@@ -16031,24 +16117,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
     "stadium": "Raymond James Stadium",
     "record": {
-      "wins": 3,
-      "losses": 6,
+      "wins": 4,
+      "losses": 8,
       "ties": 0
     },
     "rankInDivision": "Active in NFC South",
     "nextGame": {
-      "week": 11,
-      "opponent": "Detroit Lions",
-      "opponentAbbr": "DET",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "week": 14,
+      "opponent": "Baltimore Ravens",
+      "opponentAbbr": "BAL",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "isHome": false,
-      "date": "Sun, Nov 22",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "Fox",
       "broadcastNetwork": "Fox",
       "spread": "TB Live Line",
-      "stadium": "Ford Field",
-      "venue": "Ford Field",
+      "stadium": "M&T Bank Stadium",
+      "venue": "M&T Bank Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -16176,10 +16262,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Detroit Lions",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "21-31",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -16188,10 +16275,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Carolina Panthers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
         "isHome": true,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "20-38",
         "tvNetwork": "ESPN",
         "broadcastNetwork": "ESPN",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -16200,10 +16288,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Los Angeles Chargers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "20-12",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -16268,32 +16357,6 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "tb-inj-3052587",
-        "playerName": "Baker Mayfield",
-        "position": "QB",
-        "teamId": "tb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Baker Mayfield (QB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Baker Mayfield (QB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "tb-inj-4686334",
-        "playerName": "Yaya Diaby",
-        "position": "LB",
-        "teamId": "tb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Yaya Diaby (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Yaya Diaby (LB) is listed as Questionable (Undisclosed)."
-      },
-      {
         "id": "tb-inj-4034790",
         "playerName": "Antoine Winfield Jr.",
         "position": "S",
@@ -16301,62 +16364,36 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Antoine Winfield Jr. (S) is listed as Out (Undisclosed).",
         "practiceStatus": "Antoine Winfield Jr. (S) is listed as Out (Undisclosed)."
       },
       {
-        "id": "tb-inj-4248533",
-        "playerName": "Josh Hayes",
+        "id": "tb-inj-4371733",
+        "playerName": "Kenny Gainwell",
+        "position": "RB",
+        "teamId": "tb",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 2",
+        "updatedAt": "Dec 2",
+        "details": "Kenny Gainwell (RB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Kenny Gainwell (RB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "tb-inj-4816107",
+        "playerName": "Benjamin Morrison",
         "position": "CB",
         "teamId": "tb",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Josh Hayes (CB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Josh Hayes (CB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "tb-inj-4427677",
-        "playerName": "Mohamed Kamara",
-        "position": "LB",
-        "teamId": "tb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 31",
-        "updatedAt": "Aug 31",
-        "details": "Mohamed Kamara (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Mohamed Kamara (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "tb-inj-4430834",
-        "playerName": "Jalen McMillan",
-        "position": "WR",
-        "teamId": "tb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 9",
-        "updatedAt": "Nov 9",
-        "details": "Jalen McMillan (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jalen McMillan (WR) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "tb-inj-3909013",
-        "playerName": "Christian Rozeboom",
-        "position": "LB",
-        "teamId": "tb",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 22",
-        "updatedAt": "Oct 22",
-        "details": "Christian Rozeboom (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Christian Rozeboom (LB) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 28",
+        "updatedAt": "Nov 28",
+        "details": "Benjamin Morrison (CB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Benjamin Morrison (CB) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -16379,10 +16416,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 6,
         "teamId": "tb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Oklahoma",
         "experience": "9 yrs exp",
-        "statsHighlight": "86/142, 922 YDS, 3 TD, 4 INT"
+        "statsHighlight": "32 CAR, 156 YDS, 2 TD"
       },
       {
         "id": "p-tb-4596448",
@@ -16394,7 +16431,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oregon",
         "experience": "3 yrs exp",
-        "statsHighlight": "167 CAR, 825 YDS, 7 TD"
+        "statsHighlight": "230 CAR, 1122 YDS, 10 TD"
       },
       {
         "id": "p-tb-4567750",
@@ -16406,7 +16443,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "2 yrs exp",
-        "statsHighlight": "31 REC, 278 YDS, 2 TD"
+        "statsHighlight": "45 REC, 427 YDS, 3 TD"
       },
       {
         "id": "p-tb-3116165",
@@ -16418,7 +16455,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Penn State",
         "experience": "10 yrs exp",
-        "statsHighlight": "29 REC, 259 YDS"
+        "statsHighlight": "41 REC, 345 YDS"
       },
       {
         "id": "p-tb-4430834",
@@ -16427,7 +16464,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 11,
         "teamId": "tb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430834.png",
-        "status": "IR",
+        "status": "Active",
         "college": "Washington",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • WR #11 • Washington • 3 yrs exp"
@@ -16442,7 +16479,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Washington",
         "experience": "5 yrs exp",
-        "statsHighlight": "Starter • TE #88 • Washington • 5 yrs exp"
+        "statsHighlight": "33 REC, 337 YDS"
       },
       {
         "id": "p-tb-3134362",
@@ -16469,16 +16506,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • S #31 • Minnesota • 7 yrs exp"
       },
       {
-        "id": "p-tb-4608810",
-        "name": "Tez Johnson",
+        "id": "p-tb-5220680",
+        "name": "Ted Hurst III",
         "position": "WR",
-        "number": 15,
+        "number": 17,
         "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4608810.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5220680.png",
         "status": "Active",
-        "college": "Oregon",
-        "experience": "2 yrs exp",
-        "statsHighlight": "11 REC, 254 YDS, 1 TD"
+        "college": "Georgia State",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • WR #17 • Georgia State • Rookie"
       },
       {
         "id": "p-tb-4427673",
@@ -16535,7 +16572,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 0,
         "teamId": "tb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4686334.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Louisville",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • LB #0 • Louisville • 4 yrs exp"
@@ -16565,18 +16602,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #27 • Sam Houston • 5 yrs exp"
       },
       {
-        "id": "p-tb-4816107",
-        "name": "Benjamin Morrison",
-        "position": "CB",
-        "number": 21,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4816107.png",
-        "status": "Active",
-        "college": "Notre Dame",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • CB #21 • Notre Dame • 2 yrs exp"
-      },
-      {
         "id": "p-tb-4912847",
         "name": "Jacob Parrish",
         "position": "CB",
@@ -16587,6 +16612,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Kansas State",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • CB #25 • Kansas State • 2 yrs exp"
+      },
+      {
+        "id": "p-tb-5093694",
+        "name": "Keionte Scott",
+        "position": "CB",
+        "number": 22,
+        "teamId": "tb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5093694.png",
+        "status": "Active",
+        "college": "Miami",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • CB #22 • Miami • Rookie"
       },
       {
         "id": "p-tb-4428522",
@@ -16706,7 +16743,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Kansas",
         "experience": "Rookie",
-        "statsHighlight": "22 CAR, 123 YDS"
+        "statsHighlight": "60/98, 501 YDS, 3 TD, 5 INT"
       },
       {
         "id": "p-tb-3120590",
@@ -16721,18 +16758,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #16 • North Dakota State • 7 yrs exp"
       },
       {
-        "id": "p-tb-4371733",
-        "name": "Kenny Gainwell",
-        "position": "RB",
-        "number": 1,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4371733.png",
-        "status": "Active",
-        "college": "Memphis",
-        "experience": "6 yrs exp",
-        "statsHighlight": "63 CAR, 305 YDS"
-      },
-      {
         "id": "p-tb-4430871",
         "name": "Sean Tucker",
         "position": "RB",
@@ -16743,6 +16768,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Syracuse",
         "experience": "4 yrs exp",
         "statsHighlight": "RB #44 • Syracuse • 4 yrs exp"
+      },
+      {
+        "id": "p-tb-4371733",
+        "name": "Kenny Gainwell",
+        "position": "RB",
+        "number": 1,
+        "teamId": "tb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4371733.png",
+        "status": "IR",
+        "college": "Memphis",
+        "experience": "6 yrs exp",
+        "statsHighlight": "67 CAR, 321 YDS"
       },
       {
         "id": "p-tb-4568024",
@@ -16757,18 +16794,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #18 • LSU • 2 yrs exp"
       },
       {
-        "id": "p-tb-5220680",
-        "name": "Ted Hurst III",
-        "position": "WR",
-        "number": 17,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5220680.png",
-        "status": "Active",
-        "college": "Georgia State",
-        "experience": "Rookie",
-        "statsHighlight": "WR #17 • Georgia State • Rookie"
-      },
-      {
         "id": "p-tb-5097554",
         "name": "Kameron Johnson",
         "position": "WR",
@@ -16781,16 +16806,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #19 • Barton • 3 yrs exp"
       },
       {
-        "id": "p-tb-4372505",
-        "name": "Payne Durham",
-        "position": "TE",
-        "number": 87,
+        "id": "p-tb-4608810",
+        "name": "Tez Johnson",
+        "position": "WR",
+        "number": 15,
         "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372505.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4608810.png",
         "status": "Active",
-        "college": "Purdue",
-        "experience": "4 yrs exp",
-        "statsHighlight": "TE #87 • Purdue • 4 yrs exp"
+        "college": "Oregon",
+        "experience": "2 yrs exp",
+        "statsHighlight": "WR #15 • Oregon • 2 yrs exp"
       },
       {
         "id": "p-tb-4890373",
@@ -16803,6 +16828,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "LSU",
         "experience": "Rookie",
         "statsHighlight": "TE #84 • LSU • Rookie"
+      },
+      {
+        "id": "p-tb-4372505",
+        "name": "Payne Durham",
+        "position": "TE",
+        "number": 87,
+        "teamId": "tb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372505.png",
+        "status": "Active",
+        "college": "Purdue",
+        "experience": "4 yrs exp",
+        "statsHighlight": "TE #87 • Purdue • 4 yrs exp"
       },
       {
         "id": "p-tb-4034779",
@@ -16889,6 +16926,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #97 • Miami • 9 yrs exp"
       },
       {
+        "id": "p-tb-3909013",
+        "name": "Christian Rozeboom",
+        "position": "LB",
+        "number": 52,
+        "teamId": "tb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3909013.png",
+        "status": "Active",
+        "college": "South Dakota State",
+        "experience": "6 yrs exp",
+        "statsHighlight": "LB #52 • South Dakota State • 6 yrs exp"
+      },
+      {
         "id": "p-tb-5085355",
         "name": "David Walker",
         "position": "LB",
@@ -16901,18 +16950,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #51 • Central Arkansas • 2 yrs exp"
       },
       {
-        "id": "p-tb-3909013",
-        "name": "Christian Rozeboom",
-        "position": "LB",
-        "number": 52,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3909013.png",
-        "status": "IR",
-        "college": "South Dakota State",
-        "experience": "6 yrs exp",
-        "statsHighlight": "LB #52 • South Dakota State • 6 yrs exp"
-      },
-      {
         "id": "p-tb-3894856",
         "name": "Anthony Nelson",
         "position": "LB",
@@ -16923,18 +16960,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Iowa",
         "experience": "8 yrs exp",
         "statsHighlight": "LB #98 • Iowa • 8 yrs exp"
-      },
-      {
-        "id": "p-tb-4427677",
-        "name": "Mohamed Kamara",
-        "position": "LB",
-        "number": 59,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427677.png",
-        "status": "IR",
-        "college": "Colorado State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "LB #59 • Colorado State • 2 yrs exp"
       },
       {
         "id": "p-tb-4683096",
@@ -16973,28 +16998,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #38 • Florida State • 3 yrs exp"
       },
       {
-        "id": "p-tb-5093694",
-        "name": "Keionte Scott",
-        "position": "CB",
-        "number": 22,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5093694.png",
-        "status": "Active",
-        "college": "Miami",
-        "experience": "Rookie",
-        "statsHighlight": "CB #22 • Miami • Rookie"
-      },
-      {
         "id": "p-tb-4248533",
         "name": "Josh Hayes",
         "position": "CB",
         "number": 32,
         "teamId": "tb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4248533.png",
-        "status": "IR",
+        "status": "Questionable",
         "college": "Kansas State",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #32 • Kansas State • 4 yrs exp"
+      },
+      {
+        "id": "p-tb-4816107",
+        "name": "Benjamin Morrison",
+        "position": "CB",
+        "number": 21,
+        "teamId": "tb",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4816107.png",
+        "status": "IR",
+        "college": "Notre Dame",
+        "experience": "2 yrs exp",
+        "statsHighlight": "CB #21 • Notre Dame • 2 yrs exp"
       },
       {
         "id": "p-tb-2575164",
@@ -17019,18 +17044,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Syracuse",
         "experience": "6 yrs exp",
         "statsHighlight": "S #5 • Syracuse • 6 yrs exp"
-      },
-      {
-        "id": "p-tb-4566165",
-        "name": "JJ Roberts",
-        "position": "S",
-        "number": 36,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4566165.png",
-        "status": "Active",
-        "college": "Marshall",
-        "experience": "2 yrs exp",
-        "statsHighlight": "S #36 • Marshall • 2 yrs exp"
       },
       {
         "id": "p-tb-4690787",
@@ -17079,18 +17092,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Notre Dame",
         "experience": "Rookie",
         "statsHighlight": "G #75 • Notre Dame • Rookie"
-      },
-      {
-        "id": "p-tb-4427140",
-        "name": "Trevor Keegan",
-        "position": "G",
-        "number": 69,
-        "teamId": "tb",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427140.png",
-        "status": "Active",
-        "college": "Michigan",
-        "experience": "3 yrs exp",
-        "statsHighlight": "G #69 • Michigan • 3 yrs exp"
       }
     ]
   },
@@ -17107,24 +17108,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
     "stadium": "Soldier Field",
     "record": {
-      "wins": 7,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
     "rankInDivision": "Active in NFC North",
     "nextGame": {
-      "week": 11,
-      "opponent": "New Orleans Saints",
-      "opponentAbbr": "NO",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
+      "week": 14,
+      "opponent": "Miami Dolphins",
+      "opponentAbbr": "MIA",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "CHI Live Line",
-      "stadium": "Soldier Field",
-      "venue": "Soldier Field",
+      "stadium": "Hard Rock Stadium",
+      "venue": "Hard Rock Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -17252,10 +17253,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New Orleans Saints",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "21-13",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -17264,10 +17266,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Detroit Lions",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "39-35",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -17276,10 +17279,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Jacksonville Jaguars",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "27-9",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -17344,17 +17348,43 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "chi-inj-4869748",
-        "playerName": "Zavion Thomas",
-        "position": "WR",
+        "id": "chi-inj-4723086",
+        "playerName": "Colston Loveland",
+        "position": "TE",
+        "teamId": "chi",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Colston Loveland (TE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Colston Loveland (TE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "chi-inj-4431611",
+        "playerName": "Caleb Williams",
+        "position": "QB",
         "teamId": "chi",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Zavion Thomas (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Zavion Thomas (WR) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Caleb Williams (QB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Caleb Williams (QB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "chi-inj-4240459",
+        "playerName": "Josh Blackwell",
+        "position": "CB",
+        "teamId": "chi",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Josh Blackwell (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Josh Blackwell (CB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "chi-inj-4361093",
@@ -17364,8 +17394,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
         "details": "Kyler Gordon (CB) is listed as Out (Undisclosed).",
         "practiceStatus": "Kyler Gordon (CB) is listed as Out (Undisclosed)."
       },
@@ -17390,8 +17420,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 28",
-        "updatedAt": "Oct 28",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Coby Bryant (S) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Coby Bryant (S) is listed as Injured Reserve (Undisclosed)."
       },
@@ -17481,8 +17511,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Sep 1",
-        "updatedAt": "Sep 1",
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
         "details": "Hayden Large (TE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Hayden Large (TE) is listed as Injured Reserve (Undisclosed)."
       },
@@ -17511,32 +17541,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Nov 5",
         "details": "Zavier Scott (RB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Zavier Scott (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "chi-inj-4241611",
-        "playerName": "Nephi Sewell",
-        "position": "LB",
-        "teamId": "chi",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 25",
-        "updatedAt": "Aug 25",
-        "details": "Nephi Sewell (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Nephi Sewell (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "chi-inj-3116726",
-        "playerName": "Kentavius Street",
-        "position": "DT",
-        "teamId": "chi",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 4",
-        "updatedAt": "Nov 4",
-        "details": "Kentavius Street (DT) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Kentavius Street (DT) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -17559,10 +17563,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 18,
         "teamId": "chi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "USC",
         "experience": "3 yrs exp",
-        "statsHighlight": "31 CAR, 145 YDS, 2 TD"
+        "statsHighlight": "41 CAR, 169 YDS, 2 TD"
       },
       {
         "id": "p-chi-4259545",
@@ -17574,7 +17578,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Georgia",
         "experience": "7 yrs exp",
-        "statsHighlight": "155 CAR, 576 YDS, 10 TD"
+        "statsHighlight": "189 CAR, 727 YDS, 11 TD"
       },
       {
         "id": "p-chi-4685278",
@@ -17586,7 +17590,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Missouri",
         "experience": "2 yrs exp",
-        "statsHighlight": "49 REC, 644 YDS, 4 TD"
+        "statsHighlight": "59 REC, 733 YDS, 4 TD"
       },
       {
         "id": "p-chi-4431299",
@@ -17598,7 +17602,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Washington",
         "experience": "3 yrs exp",
-        "statsHighlight": "32 REC, 528 YDS, 1 TD"
+        "statsHighlight": "47 REC, 789 YDS, 5 TD"
       },
       {
         "id": "p-chi-4723086",
@@ -17607,10 +17611,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 84,
         "teamId": "chi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4723086.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Michigan",
         "experience": "2 yrs exp",
-        "statsHighlight": "37 REC, 363 YDS, 2 TD"
+        "statsHighlight": "41 REC, 397 YDS, 3 TD"
       },
       {
         "id": "p-chi-4258595",
@@ -17721,16 +17725,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #53 • Wisconsin • 8 yrs exp"
       },
       {
-        "id": "p-chi-4241007",
-        "name": "D'Marco Jackson",
+        "id": "p-chi-4430822",
+        "name": "Noah Sewell",
         "position": "LB",
-        "number": 48,
+        "number": 44,
         "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241007.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430822.png",
         "status": "Active",
-        "college": "App State",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • LB #48 • App State • 5 yrs exp"
+        "college": "Oregon",
+        "experience": "4 yrs exp",
+        "statsHighlight": "Starter • LB #44 • Oregon • 4 yrs exp"
       },
       {
         "id": "p-chi-4361093",
@@ -17757,16 +17761,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #21 • Buffalo • 7 yrs exp"
       },
       {
-        "id": "p-chi-4426374",
-        "name": "Tyrique Stevenson Sr.",
+        "id": "p-chi-4870953",
+        "name": "Malik Muhammad II",
         "position": "CB",
-        "number": 29,
+        "number": 24,
         "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426374.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870953.png",
         "status": "Active",
-        "college": "Miami",
-        "experience": "4 yrs exp",
-        "statsHighlight": "Starter • CB #29 • Miami • 4 yrs exp"
+        "college": "Texas",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • CB #24 • Texas • Rookie"
       },
       {
         "id": "p-chi-4954445",
@@ -17901,18 +17905,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "35/53, 355 YDS, 2 TD, 1 INT"
       },
       {
-        "id": "p-chi-4431580",
-        "name": "Miller Moss",
-        "position": "QB",
-        "number": 16,
-        "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431580.png",
-        "status": "Active",
-        "college": "Louisville",
-        "experience": "Rookie",
-        "statsHighlight": "QB #16 • Louisville • Rookie"
-      },
-      {
         "id": "p-chi-4608686",
         "name": "Kyle Monangai",
         "position": "RB",
@@ -17922,7 +17914,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Rutgers",
         "experience": "2 yrs exp",
-        "statsHighlight": "60 CAR, 324 YDS, 3 TD"
+        "statsHighlight": "88 CAR, 412 YDS, 5 TD"
+      },
+      {
+        "id": "p-chi-4243315",
+        "name": "Salvon Ahmed",
+        "position": "RB",
+        "number": 36,
+        "teamId": "chi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243315.png",
+        "status": "Active",
+        "college": "Washington",
+        "experience": "5 yrs exp",
+        "statsHighlight": "RB #36 • Washington • 5 yrs exp"
       },
       {
         "id": "p-chi-4426386",
@@ -17961,25 +17965,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #38 • UCLA • 3 yrs exp"
       },
       {
-        "id": "p-chi-4243315",
-        "name": "Salvon Ahmed",
-        "position": "RB",
-        "number": 36,
-        "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243315.png",
-        "status": "Active",
-        "college": "Washington",
-        "experience": "5 yrs exp",
-        "statsHighlight": "RB #36 • Washington • 5 yrs exp"
-      },
-      {
         "id": "p-chi-4869748",
         "name": "Zavion Thomas",
         "position": "WR",
         "number": 13,
         "teamId": "chi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4869748.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "LSU",
         "experience": "Rookie",
         "statsHighlight": "WR #13 • LSU • Rookie"
@@ -17995,18 +17987,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas A&M",
         "experience": "2 yrs exp",
         "statsHighlight": "WR #9 • Texas A&M • 2 yrs exp"
-      },
-      {
-        "id": "p-chi-5065495",
-        "name": "Kaden Davis",
-        "position": "WR",
-        "number": 81,
-        "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5065495.png",
-        "status": "Active",
-        "college": "Northwest Missouri State",
-        "experience": "1 yr exp",
-        "statsHighlight": "WR #81 • Northwest Missouri State • 1 yr exp"
       },
       {
         "id": "p-chi-4685504",
@@ -18055,6 +18035,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "NFL",
         "experience": "2 yrs exp",
         "statsHighlight": "TE #86 • NFL • 2 yrs exp"
+      },
+      {
+        "id": "p-chi-4379769",
+        "name": "Qadir Ismail",
+        "position": "TE",
+        "number": 0,
+        "teamId": "chi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4379769.png",
+        "status": "Active",
+        "college": "Samford",
+        "experience": "1 yr exp",
+        "statsHighlight": "TE #0 • Samford • 1 yr exp"
       },
       {
         "id": "p-chi-4683553",
@@ -18165,6 +18157,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #91 • Wake Forest • Rookie"
       },
       {
+        "id": "p-chi-4911952",
+        "name": "Keyshaun Elliott",
+        "position": "LB",
+        "number": 49,
+        "teamId": "chi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4911952.png",
+        "status": "Active",
+        "college": "Arizona State",
+        "experience": "Rookie",
+        "statsHighlight": "LB #49 • Arizona State • Rookie"
+      },
+      {
+        "id": "p-chi-4241007",
+        "name": "D'Marco Jackson",
+        "position": "LB",
+        "number": 48,
+        "teamId": "chi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241007.png",
+        "status": "Active",
+        "college": "App State",
+        "experience": "5 yrs exp",
+        "statsHighlight": "LB #48 • App State • 5 yrs exp"
+      },
+      {
         "id": "p-chi-4372576",
         "name": "Jack Sanborn",
         "position": "LB",
@@ -18177,18 +18193,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #57 • Wisconsin • 5 yrs exp"
       },
       {
-        "id": "p-chi-4430822",
-        "name": "Noah Sewell",
-        "position": "LB",
-        "number": 44,
-        "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430822.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "4 yrs exp",
-        "statsHighlight": "LB #44 • Oregon • 4 yrs exp"
-      },
-      {
         "id": "p-chi-4245655",
         "name": "Tony Fields II",
         "position": "LB",
@@ -18199,18 +18203,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "West Virginia",
         "experience": "6 yrs exp",
         "statsHighlight": "LB #43 • West Virginia • 6 yrs exp"
-      },
-      {
-        "id": "p-chi-4911952",
-        "name": "Keyshaun Elliott",
-        "position": "LB",
-        "number": 49,
-        "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4911952.png",
-        "status": "Active",
-        "college": "Arizona State",
-        "experience": "Rookie",
-        "statsHighlight": "LB #49 • Arizona State • Rookie"
       },
       {
         "id": "p-chi-4429970",
@@ -18228,13 +18220,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-chi-4241611",
         "name": "Nephi Sewell",
         "position": "LB",
-        "number": 45,
+        "number": 46,
         "teamId": "chi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241611.png",
         "status": "IR",
         "college": "Utah",
         "experience": "3 yrs exp",
-        "statsHighlight": "LB #45 • Utah • 3 yrs exp"
+        "statsHighlight": "LB #46 • Utah • 3 yrs exp"
       },
       {
         "id": "p-chi-4240459",
@@ -18243,22 +18235,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 39,
         "teamId": "chi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240459.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Duke",
         "experience": "5 yrs exp",
         "statsHighlight": "CB #39 • Duke • 5 yrs exp"
-      },
-      {
-        "id": "p-chi-4870953",
-        "name": "Malik Muhammad II",
-        "position": "CB",
-        "number": 24,
-        "teamId": "chi",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870953.png",
-        "status": "Active",
-        "college": "Texas",
-        "experience": "Rookie",
-        "statsHighlight": "CB #24 • Texas • Rookie"
       },
       {
         "id": "p-chi-4429067",
@@ -18271,6 +18251,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Utah",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #20 • Utah • 4 yrs exp"
+      },
+      {
+        "id": "p-chi-4426374",
+        "name": "Tyrique Stevenson Sr.",
+        "position": "CB",
+        "number": 29,
+        "teamId": "chi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426374.png",
+        "status": "Active",
+        "college": "Miami",
+        "experience": "4 yrs exp",
+        "statsHighlight": "CB #29 • Miami • 4 yrs exp"
       },
       {
         "id": "p-chi-4917592",
@@ -18369,6 +18361,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #74 • Clemson • 4 yrs exp"
       },
       {
+        "id": "p-chi-4571810",
+        "name": "C.J. Hanson",
+        "position": "G",
+        "number": 0,
+        "teamId": "chi",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4571810.png",
+        "status": "Active",
+        "college": "Holy Cross",
+        "experience": "3 yrs exp",
+        "statsHighlight": "G #0 • Holy Cross • 3 yrs exp"
+      },
+      {
         "id": "p-chi-4686907",
         "name": "Logan Jones",
         "position": "C",
@@ -18395,24 +18399,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
     "stadium": "AT&T Stadium",
     "record": {
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 7,
       "ties": 0
     },
     "rankInDivision": "Active in NFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Tennessee Titans",
-      "opponentAbbr": "TEN",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
-      "time": "10:00 AM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "week": 13,
+      "opponent": "Seattle Seahawks",
+      "opponentAbbr": "SEA",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "isHome": false,
+      "date": "Mon, Dec 7",
+      "time": "5:15 PM",
+      "network": "ESPN",
+      "broadcastNetwork": "ESPN",
       "spread": "DAL Live Line",
-      "stadium": "AT&T Stadium",
-      "venue": "AT&T Stadium",
+      "stadium": "Lumen Field",
+      "venue": "Lumen Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -18553,10 +18557,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Tennessee Titans",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "51-30",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -18565,10 +18570,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Philadelphia Eagles",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
         "isHome": true,
-        "timeOrScore": "1:30 PM",
+        "timeOrScore": "38-39",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -18577,10 +18583,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Seattle Seahawks",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
         "isHome": false,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "LIVE 0-0",
         "tvNetwork": "ESPN",
         "broadcastNetwork": "ESPN",
-        "status": "SCHEDULED"
+        "status": "LIVE"
       },
       {
         "week": 15,
@@ -18633,19 +18639,6 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "dal-inj-4685263",
-        "playerName": "Tyler Booker",
-        "position": "G",
-        "teamId": "dal",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Tyler Booker (G) is listed as Out (Undisclosed).",
-        "practiceStatus": "Tyler Booker (G) is listed as Out (Undisclosed)."
-      },
-      {
         "id": "dal-inj-4242355",
         "playerName": "Jake Ferguson",
         "position": "TE",
@@ -18653,10 +18646,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Jake Ferguson (TE) is listed as Out (Undisclosed).",
         "practiceStatus": "Jake Ferguson (TE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "dal-inj-4362066",
+        "playerName": "Elijah Klein",
+        "position": "G",
+        "teamId": "dal",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Elijah Klein (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Elijah Klein (G) is listed as Out (Undisclosed)."
       },
       {
         "id": "dal-inj-4426485",
@@ -18666,23 +18672,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Jonathan Mingo (WR) is listed as Out (Undisclosed).",
         "practiceStatus": "Jonathan Mingo (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "dal-inj-4372096",
-        "playerName": "Luke Schoonmaker",
-        "position": "TE",
+        "id": "dal-inj-3676833",
+        "playerName": "KaVontae Turpin",
+        "position": "WR",
         "teamId": "dal",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Luke Schoonmaker (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Luke Schoonmaker (TE) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "KaVontae Turpin (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "KaVontae Turpin (WR) is listed as Out (Undisclosed)."
       },
       {
         "id": "dal-inj-4685266",
@@ -18691,11 +18697,37 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "dal",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jaishawn Barham (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Jaishawn Barham (LB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jaishawn Barham (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jaishawn Barham (LB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "dal-inj-4702577",
+        "playerName": "Devin Moore",
+        "position": "CB",
+        "teamId": "dal",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Devin Moore (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Devin Moore (CB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "dal-inj-4685120",
+        "playerName": "T.J. Bass",
+        "position": "G",
+        "teamId": "dal",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "T.J. Bass (G) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "T.J. Bass (G) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "dal-inj-4248911",
@@ -18704,24 +18736,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "dal",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "DaRon Bland (CB) is listed as Out (Undisclosed).",
-        "practiceStatus": "DaRon Bland (CB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "dal-inj-3929850",
-        "playerName": "P.J. Locke",
-        "position": "S",
-        "teamId": "dal",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "P.J. Locke (S) is listed as Out (Undisclosed).",
-        "practiceStatus": "P.J. Locke (S) is listed as Out (Undisclosed)."
+        "status": "IR",
+        "lastUpdated": "Nov 23",
+        "updatedAt": "Nov 23",
+        "details": "DaRon Bland (CB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "DaRon Bland (CB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "dal-inj-4240603",
@@ -18731,8 +18750,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Sep 12",
-        "updatedAt": "Sep 12",
+        "lastUpdated": "Dec 4",
+        "updatedAt": "Dec 4",
         "details": "Malik Davis (RB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Malik Davis (RB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -18789,43 +18808,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Matt Hennessy (C) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "dal-inj-4710067",
-        "playerName": "Malachi Lawrence",
-        "position": "LB",
+        "id": "dal-inj-4870960",
+        "playerName": "LT Overton",
+        "position": "DT",
         "teamId": "dal",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 7",
-        "updatedAt": "Nov 7",
-        "details": "Malachi Lawrence (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Malachi Lawrence (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "dal-inj-4702577",
-        "playerName": "Devin Moore",
-        "position": "CB",
-        "teamId": "dal",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 11",
-        "updatedAt": "Nov 11",
-        "details": "Devin Moore (CB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Devin Moore (CB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "dal-inj-4043089",
-        "playerName": "Jalen Thompson",
-        "position": "S",
-        "teamId": "dal",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jalen Thompson (S) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jalen Thompson (S) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "LT Overton (DT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "LT Overton (DT) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -18851,7 +18844,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Mississippi State",
         "experience": "11 yrs exp",
-        "statsHighlight": "29 CAR, 109 YDS, 1 TD"
+        "statsHighlight": "35 CAR, 137 YDS, 3 TD"
       },
       {
         "id": "p-dal-4361579",
@@ -18863,7 +18856,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "North Carolina",
         "experience": "6 yrs exp",
-        "statsHighlight": "170 CAR, 692 YDS, 9 TD"
+        "statsHighlight": "217 CAR, 860 YDS, 12 TD"
       },
       {
         "id": "p-dal-4241389",
@@ -18875,7 +18868,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma",
         "experience": "7 yrs exp",
-        "statsHighlight": "77 REC, 976 YDS, 8 TD"
+        "statsHighlight": "95 REC, 1242 YDS, 9 TD"
       },
       {
         "id": "p-dal-4426354",
@@ -18887,7 +18880,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Georgia",
         "experience": "5 yrs exp",
-        "statsHighlight": "50 REC, 678 YDS, 5 TD"
+        "statsHighlight": "62 REC, 847 YDS, 6 TD"
       },
       {
         "id": "p-dal-4242355",
@@ -18932,7 +18925,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 26,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4248911.png",
-        "status": "Out",
+        "status": "IR",
         "college": "Fresno State",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #26 • Fresno State • 5 yrs exp"
@@ -18947,7 +18940,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Southeast Missouri State",
         "experience": "3 yrs exp",
-        "statsHighlight": "38 REC, 466 YDS, 3 TD"
+        "statsHighlight": "39 REC, 477 YDS, 3 TD"
       },
       {
         "id": "p-dal-3122752",
@@ -19010,6 +19003,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #53 • TCU • 4 yrs exp"
       },
       {
+        "id": "p-dal-4384549",
+        "name": "Cobie Durant",
+        "position": "CB",
+        "number": 2,
+        "teamId": "dal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4384549.png",
+        "status": "Active",
+        "college": "South Carolina State",
+        "experience": "5 yrs exp",
+        "statsHighlight": "Starter • CB #2 • South Carolina State • 5 yrs exp"
+      },
+      {
         "id": "p-dal-4426506",
         "name": "Joey Porter Jr.",
         "position": "CB",
@@ -19046,16 +19051,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • S #24 • Ohio State • 10 yrs exp"
       },
       {
-        "id": "p-dal-3929850",
-        "name": "P.J. Locke",
+        "id": "p-dal-4043089",
+        "name": "Jalen Thompson",
         "position": "S",
-        "number": 1,
+        "number": 34,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3929850.png",
-        "status": "Out",
-        "college": "Texas",
-        "experience": "7 yrs exp",
-        "statsHighlight": "Starter • S #1 • Texas • 7 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4043089.png",
+        "status": "Active",
+        "college": "Washington State",
+        "experience": "8 yrs exp",
+        "statsHighlight": "Starter • S #34 • Washington State • 8 yrs exp"
       },
       {
         "id": "p-dal-4609048",
@@ -19088,7 +19093,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 52,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685263.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Alabama",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • G #52 • Alabama • 2 yrs exp"
@@ -19178,6 +19183,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #16 • North Carolina • 5 yrs exp"
       },
       {
+        "id": "p-dal-4599739",
+        "name": "Kendre Miller",
+        "position": "RB",
+        "number": 31,
+        "teamId": "dal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4599739.png",
+        "status": "Active",
+        "college": "TCU",
+        "experience": "4 yrs exp",
+        "statsHighlight": "RB #31 • TCU • 4 yrs exp"
+      },
+      {
         "id": "p-dal-4429676",
         "name": "Tyler Goodson",
         "position": "RB",
@@ -19200,18 +19217,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Florida",
         "experience": "3 yrs exp",
         "statsHighlight": "RB #20 • Florida • 3 yrs exp"
-      },
-      {
-        "id": "p-dal-4429202",
-        "name": "Israel Abanikanda",
-        "position": "RB",
-        "number": 37,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429202.png",
-        "status": "Active",
-        "college": "Pittsburgh",
-        "experience": "3 yrs exp",
-        "statsHighlight": "RB #37 • Pittsburgh • 3 yrs exp"
       },
       {
         "id": "p-dal-4808759",
@@ -19244,22 +19249,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 9,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3676833.png",
-        "status": "Active",
+        "status": "Out",
         "college": "TCU",
         "experience": "5 yrs exp",
         "statsHighlight": "WR #9 • TCU • 5 yrs exp"
       },
       {
-        "id": "p-dal-4685409",
-        "name": "Jordan Hudson",
+        "id": "p-dal-3051738",
+        "name": "Marquez Valdes-Scantling",
         "position": "WR",
-        "number": 18,
+        "number": 0,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685409.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051738.png",
         "status": "Active",
-        "college": "SMU",
-        "experience": "Rookie",
-        "statsHighlight": "WR #18 • SMU • Rookie"
+        "college": "South Florida",
+        "experience": "9 yrs exp",
+        "statsHighlight": "WR #0 • South Florida • 9 yrs exp"
       },
       {
         "id": "p-dal-4360967",
@@ -19280,7 +19285,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 86,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372096.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Michigan",
         "experience": "4 yrs exp",
         "statsHighlight": "TE #86 • Michigan • 4 yrs exp"
@@ -19340,7 +19345,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 99,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870960.png",
-        "status": "Active",
+        "status": "IR",
         "college": "Alabama",
         "experience": "Rookie",
         "statsHighlight": "DT #99 • Alabama • Rookie"
@@ -19358,6 +19363,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #94 • Virginia Tech • Rookie"
       },
       {
+        "id": "p-dal-4429249",
+        "name": "Justin Barron",
+        "position": "LB",
+        "number": 45,
+        "teamId": "dal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429249.png",
+        "status": "Active",
+        "college": "Syracuse",
+        "experience": "1 yr exp",
+        "statsHighlight": "LB #45 • Syracuse • 1 yr exp"
+      },
+      {
         "id": "p-dal-4240608",
         "name": "James Houston",
         "position": "LB",
@@ -19370,28 +19387,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #41 • Jackson State • 5 yrs exp"
       },
       {
-        "id": "p-dal-4427816",
-        "name": "Marist Liufau",
+        "id": "p-dal-4710067",
+        "name": "Malachi Lawrence",
         "position": "LB",
-        "number": 35,
+        "number": 57,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427816.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710067.png",
         "status": "Active",
-        "college": "Notre Dame",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #35 • Notre Dame • 3 yrs exp"
-      },
-      {
-        "id": "p-dal-13976",
-        "name": "Von Miller",
-        "position": "LB",
-        "number": 40,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/13976.png",
-        "status": "Active",
-        "college": "Texas A&M",
-        "experience": "16 yrs exp",
-        "statsHighlight": "LB #40 • Texas A&M • 16 yrs exp"
+        "college": "UCF",
+        "experience": "Rookie",
+        "statsHighlight": "LB #57 • UCF • Rookie"
       },
       {
         "id": "p-dal-4362088",
@@ -19412,70 +19417,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 55,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685266.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Michigan",
         "experience": "Rookie",
         "statsHighlight": "LB #55 • Michigan • Rookie"
       },
       {
-        "id": "p-dal-4429249",
-        "name": "Justin Barron",
+        "id": "p-dal-4427816",
+        "name": "Marist Liufau",
         "position": "LB",
-        "number": 45,
+        "number": 35,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429249.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427816.png",
         "status": "Active",
-        "college": "Syracuse",
-        "experience": "1 yr exp",
-        "statsHighlight": "LB #45 • Syracuse • 1 yr exp"
-      },
-      {
-        "id": "p-dal-4710067",
-        "name": "Malachi Lawrence",
-        "position": "LB",
-        "number": 57,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710067.png",
-        "status": "IR",
-        "college": "UCF",
-        "experience": "Rookie",
-        "statsHighlight": "LB #57 • UCF • Rookie"
-      },
-      {
-        "id": "p-dal-4044448",
-        "name": "Curtis Robinson",
-        "position": "LB",
-        "number": 42,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4044448.png",
-        "status": "Active",
-        "college": "Stanford",
-        "experience": "5 yrs exp",
-        "statsHighlight": "LB #42 • Stanford • 5 yrs exp"
-      },
-      {
-        "id": "p-dal-4384549",
-        "name": "Cobie Durant",
-        "position": "CB",
-        "number": 2,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4384549.png",
-        "status": "Active",
-        "college": "South Carolina State",
-        "experience": "5 yrs exp",
-        "statsHighlight": "CB #2 • South Carolina State • 5 yrs exp"
-      },
-      {
-        "id": "p-dal-4259546",
-        "name": "Ameer Speed",
-        "position": "CB",
-        "number": 23,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259546.png",
-        "status": "Active",
-        "college": "Michigan State",
+        "college": "Notre Dame",
         "experience": "3 yrs exp",
-        "statsHighlight": "CB #23 • Michigan State • 3 yrs exp"
+        "statsHighlight": "LB #35 • Notre Dame • 3 yrs exp"
       },
       {
         "id": "p-dal-5095865",
@@ -19490,40 +19447,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #28 • East Carolina • 2 yrs exp"
       },
       {
+        "id": "p-dal-4259546",
+        "name": "Ameer Speed",
+        "position": "CB",
+        "number": 23,
+        "teamId": "dal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259546.png",
+        "status": "Active",
+        "college": "Michigan State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "CB #23 • Michigan State • 3 yrs exp"
+      },
+      {
         "id": "p-dal-4702577",
         "name": "Devin Moore",
         "position": "CB",
         "number": 29,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4702577.png",
-        "status": "IR",
+        "status": "Out",
         "college": "Florida",
         "experience": "Rookie",
         "statsHighlight": "CB #29 • Florida • Rookie"
-      },
-      {
-        "id": "p-dal-4360307",
-        "name": "Derion Kendrick",
-        "position": "CB",
-        "number": 15,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360307.png",
-        "status": "Active",
-        "college": "Georgia",
-        "experience": "5 yrs exp",
-        "statsHighlight": "CB #15 • Georgia • 5 yrs exp"
-      },
-      {
-        "id": "p-dal-4241921",
-        "name": "Markquese Bell",
-        "position": "S",
-        "number": 14,
-        "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241921.png",
-        "status": "Active",
-        "college": "Florida A&M",
-        "experience": "5 yrs exp",
-        "statsHighlight": "S #14 • Florida A&M • 5 yrs exp"
       },
       {
         "id": "p-dal-4595352",
@@ -19538,28 +19483,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #11 • Syracuse • 2 yrs exp"
       },
       {
-        "id": "p-dal-4360590",
-        "name": "Juanyeh Thomas",
+        "id": "p-dal-3929850",
+        "name": "P.J. Locke",
         "position": "S",
-        "number": 43,
+        "number": 1,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360590.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3929850.png",
         "status": "Active",
-        "college": "Georgia Tech",
-        "experience": "4 yrs exp",
-        "statsHighlight": "S #43 • Georgia Tech • 4 yrs exp"
+        "college": "Texas",
+        "experience": "7 yrs exp",
+        "statsHighlight": "S #1 • Texas • 7 yrs exp"
       },
       {
-        "id": "p-dal-4043089",
-        "name": "Jalen Thompson",
+        "id": "p-dal-4241921",
+        "name": "Markquese Bell",
         "position": "S",
-        "number": 34,
+        "number": 14,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4043089.png",
-        "status": "IR",
-        "college": "Washington State",
-        "experience": "8 yrs exp",
-        "statsHighlight": "S #34 • Washington State • 8 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241921.png",
+        "status": "Active",
+        "college": "Florida A&M",
+        "experience": "5 yrs exp",
+        "statsHighlight": "S #14 • Florida A&M • 5 yrs exp"
       },
       {
         "id": "p-dal-4428990",
@@ -19586,16 +19531,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #67 • Penn State • Rookie"
       },
       {
-        "id": "p-dal-4685120",
-        "name": "T.J. Bass",
+        "id": "p-dal-4362066",
+        "name": "Elijah Klein",
         "position": "G",
-        "number": 66,
+        "number": 75,
         "teamId": "dal",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685120.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "4 yrs exp",
-        "statsHighlight": "G #66 • Oregon • 4 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362066.png",
+        "status": "Out",
+        "college": "UTEP",
+        "experience": "3 yrs exp",
+        "statsHighlight": "G #75 • UTEP • 3 yrs exp"
       },
       {
         "id": "p-dal-3920591",
@@ -19608,6 +19553,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Rice",
         "experience": "5 yrs exp",
         "statsHighlight": "G #51 • Rice • 5 yrs exp"
+      },
+      {
+        "id": "p-dal-4685120",
+        "name": "T.J. Bass",
+        "position": "G",
+        "number": 66,
+        "teamId": "dal",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685120.png",
+        "status": "IR",
+        "college": "Oregon",
+        "experience": "4 yrs exp",
+        "statsHighlight": "G #66 • Oregon • 4 yrs exp"
       },
       {
         "id": "p-dal-4044138",
@@ -19636,24 +19593,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
     "stadium": "Paycor Stadium",
     "record": {
-      "wins": 7,
-      "losses": 2,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "rankInDivision": "Active in AFC North",
     "nextGame": {
-      "week": 11,
-      "opponent": "Washington Commanders",
-      "opponentAbbr": "WSH",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-      "isHome": false,
-      "date": "Mon, Nov 23",
-      "time": "5:15 PM",
-      "network": "ESPN",
-      "broadcastNetwork": "ESPN",
+      "week": 14,
+      "opponent": "Kansas City Chiefs",
+      "opponentAbbr": "KC",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+      "isHome": true,
+      "date": "Sun, Dec 13",
+      "time": "10:00 AM",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "CIN Live Line",
-      "stadium": "Northwest Stadium",
-      "venue": "Northwest Stadium",
+      "stadium": "Paycor Stadium",
+      "venue": "Paycor Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -19781,10 +19738,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Washington Commanders",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
         "isHome": false,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "20-22",
         "tvNetwork": "ESPN",
         "broadcastNetwork": "ESPN",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -19793,10 +19751,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New Orleans Saints",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "19-9",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -19805,19 +19764,20 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Cleveland Browns",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "10-27",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
         "date": "Dec 13",
-        "time": "1:25 PM",
+        "time": "10:00 AM",
         "opponent": "Kansas City Chiefs",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "10:00 AM",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
         "status": "SCHEDULED"
@@ -19873,56 +19833,30 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "cin-inj-4646773",
-        "playerName": "Dylan Fairchild",
-        "position": "G",
+        "id": "cin-inj-4239993",
+        "playerName": "Tee Higgins",
+        "position": "WR",
         "teamId": "cin",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Dylan Fairchild (G) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dylan Fairchild (G) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Tee Higgins (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Tee Higgins (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "cin-inj-3125082",
-        "playerName": "Dalton Risner",
-        "position": "G",
-        "teamId": "cin",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Dalton Risner (G) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dalton Risner (G) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "cin-inj-3051746",
-        "playerName": "Oren Burks",
+        "id": "cin-inj-4427729",
+        "playerName": "Demetrius Knight Jr.",
         "position": "LB",
         "teamId": "cin",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Oren Burks (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Oren Burks (LB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "cin-inj-4426422",
-        "playerName": "Dax Hill",
-        "position": "CB",
-        "teamId": "cin",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Dax Hill (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dax Hill (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Demetrius Knight Jr. (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Demetrius Knight Jr. (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "cin-inj-4427834",
@@ -19938,30 +19872,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Erick All Jr. (TE) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "cin-inj-4570546",
-        "playerName": "Swayze Bozeman",
+        "id": "cin-inj-3051746",
+        "playerName": "Oren Burks",
         "position": "LB",
         "teamId": "cin",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Swayze Bozeman (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Swayze Bozeman (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "cin-inj-3125356",
-        "playerName": "Jalen Davis",
-        "position": "CB",
-        "teamId": "cin",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 12",
-        "updatedAt": "Nov 12",
-        "details": "Jalen Davis (CB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jalen Davis (CB) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Oren Burks (LB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Oren Burks (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "cin-inj-4710752",
@@ -19988,32 +19909,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Oct 19",
         "details": "Tanner Hudson (TE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Tanner Hudson (TE) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "cin-inj-4368003",
-        "playerName": "Andrei Iosivas",
-        "position": "WR",
-        "teamId": "cin",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Andrei Iosivas (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Andrei Iosivas (WR) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "cin-inj-4689117",
-        "playerName": "Brian Parker II",
-        "position": "OT",
-        "teamId": "cin",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 12",
-        "updatedAt": "Nov 12",
-        "details": "Brian Parker II (OT) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Brian Parker II (OT) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "cin-inj-4240434",
@@ -20052,7 +19947,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "LSU",
         "experience": "7 yrs exp",
-        "statsHighlight": "24 CAR, 85 YDS, 3 TD"
+        "statsHighlight": "35 CAR, 119 YDS, 4 TD"
       },
       {
         "id": "p-cin-4362238",
@@ -20064,7 +19959,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Illinois",
         "experience": "4 yrs exp",
-        "statsHighlight": "113 CAR, 441 YDS, 1 TD"
+        "statsHighlight": "135 CAR, 500 YDS, 1 TD"
       },
       {
         "id": "p-cin-4362628",
@@ -20076,7 +19971,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "LSU",
         "experience": "6 yrs exp",
-        "statsHighlight": "64 REC, 878 YDS, 7 TD"
+        "statsHighlight": "82 REC, 1096 YDS, 7 TD"
       },
       {
         "id": "p-cin-4239993",
@@ -20085,10 +19980,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 5,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4239993.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Clemson",
         "experience": "7 yrs exp",
-        "statsHighlight": "53 REC, 824 YDS, 6 TD"
+        "statsHighlight": "55 REC, 867 YDS, 7 TD"
       },
       {
         "id": "p-cin-3116164",
@@ -20100,7 +19995,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Penn State",
         "experience": "9 yrs exp",
-        "statsHighlight": "20 REC, 261 YDS, 6 TD"
+        "statsHighlight": "27 REC, 361 YDS, 6 TD"
       },
       {
         "id": "p-cin-4035483",
@@ -20115,16 +20010,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • DT #97 • Clemson • 8 yrs exp"
       },
       {
-        "id": "p-cin-4384852",
-        "name": "Dohnte Meyers",
+        "id": "p-cin-4368003",
+        "name": "Andrei Iosivas",
         "position": "WR",
-        "number": 81,
+        "number": 80,
         "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4384852.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4368003.png",
         "status": "Active",
-        "college": "Delta State",
-        "experience": "1 yr exp",
-        "statsHighlight": "Starter • WR #81 • Delta State • 1 yr exp"
+        "college": "Princeton",
+        "experience": "4 yrs exp",
+        "statsHighlight": "Starter • WR #80 • Princeton • 4 yrs exp"
       },
       {
         "id": "p-cin-4240754",
@@ -20163,16 +20058,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • DT #93 • Alabama • 10 yrs exp"
       },
       {
-        "id": "p-cin-3051746",
-        "name": "Oren Burks",
+        "id": "p-cin-4570546",
+        "name": "Swayze Bozeman",
         "position": "LB",
-        "number": 42,
+        "number": 47,
         "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051746.png",
-        "status": "Questionable",
-        "college": "Vanderbilt",
-        "experience": "9 yrs exp",
-        "statsHighlight": "Starter • LB #42 • Vanderbilt • 9 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4570546.png",
+        "status": "Active",
+        "college": "Southern Miss",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • LB #47 • Southern Miss • 2 yrs exp"
       },
       {
         "id": "p-cin-4431519",
@@ -20193,22 +20088,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 44,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427729.png",
-        "status": "Active",
+        "status": "Out",
         "college": "South Carolina",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • LB #44 • South Carolina • 2 yrs exp"
-      },
-      {
-        "id": "p-cin-4726127",
-        "name": "Tacario Davis",
-        "position": "CB",
-        "number": 20,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4726127.png",
-        "status": "Active",
-        "college": "Washington",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • CB #20 • Washington • Rookie"
       },
       {
         "id": "p-cin-4426422",
@@ -20217,10 +20100,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 23,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426422.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Michigan",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #23 • Michigan • 5 yrs exp"
+      },
+      {
+        "id": "p-cin-4365319",
+        "name": "Josh Newton",
+        "position": "CB",
+        "number": 28,
+        "teamId": "cin",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4365319.png",
+        "status": "Active",
+        "college": "TCU",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • CB #28 • TCU • 3 yrs exp"
       },
       {
         "id": "p-cin-4572036",
@@ -20289,7 +20184,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 63,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4646773.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Georgia",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • G #63 • Georgia • 2 yrs exp"
@@ -20301,7 +20196,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 66,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3125082.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Kansas State",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • G #66 • Kansas State • 8 yrs exp"
@@ -20364,7 +20259,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Delaware",
         "experience": "19 yrs exp",
-        "statsHighlight": "QB #16 • Delaware • 19 yrs exp"
+        "statsHighlight": "1/1, 23 YDS"
+      },
+      {
+        "id": "p-cin-4259592",
+        "name": "Sean Clifford",
+        "position": "QB",
+        "number": 4,
+        "teamId": "cin",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259592.png",
+        "status": "Active",
+        "college": "Penn State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "QB #4 • Penn State • 2 yrs exp"
       },
       {
         "id": "p-cin-3116389",
@@ -20376,7 +20283,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma",
         "experience": "10 yrs exp",
-        "statsHighlight": "52 CAR, 193 YDS, 2 TD"
+        "statsHighlight": "79 CAR, 300 YDS, 3 TD"
       },
       {
         "id": "p-cin-4429299",
@@ -20389,6 +20296,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas Tech",
         "experience": "2 yrs exp",
         "statsHighlight": "RB #25 • Texas Tech • 2 yrs exp"
+      },
+      {
+        "id": "p-cin-4384852",
+        "name": "Dohnte Meyers",
+        "position": "WR",
+        "number": 81,
+        "teamId": "cin",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4384852.png",
+        "status": "Active",
+        "college": "Delta State",
+        "experience": "1 yr exp",
+        "statsHighlight": "WR #81 • Delta State • 1 yr exp"
       },
       {
         "id": "p-cin-4690070",
@@ -20415,18 +20334,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #86 • Georgia • Rookie"
       },
       {
-        "id": "p-cin-4368003",
-        "name": "Andrei Iosivas",
-        "position": "WR",
-        "number": 80,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4368003.png",
-        "status": "IR",
-        "college": "Princeton",
-        "experience": "4 yrs exp",
-        "statsHighlight": "WR #80 • Princeton • 4 yrs exp"
-      },
-      {
         "id": "p-cin-3127310",
         "name": "Drew Sample",
         "position": "TE",
@@ -20439,18 +20346,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #89 • Washington • 8 yrs exp"
       },
       {
-        "id": "p-cin-4700712",
-        "name": "Cam Grandy",
-        "position": "TE",
-        "number": 0,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4700712.png",
-        "status": "Active",
-        "college": "Illinois State",
-        "experience": "4 yrs exp",
-        "statsHighlight": "TE #0 • Illinois State • 4 yrs exp"
-      },
-      {
         "id": "p-cin-5085189",
         "name": "Jack Endries",
         "position": "TE",
@@ -20461,6 +20356,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas",
         "experience": "Rookie",
         "statsHighlight": "TE #84 • Texas • Rookie"
+      },
+      {
+        "id": "p-cin-4700712",
+        "name": "Cam Grandy",
+        "position": "TE",
+        "number": 85,
+        "teamId": "cin",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4700712.png",
+        "status": "Active",
+        "college": "Illinois State",
+        "experience": "4 yrs exp",
+        "statsHighlight": "TE #85 • Illinois State • 4 yrs exp"
       },
       {
         "id": "p-cin-4427834",
@@ -20586,25 +20493,49 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-cin-4427716",
         "name": "Jack Kiser",
         "position": "LB",
-        "number": 0,
+        "number": 45,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427716.png",
         "status": "Active",
         "college": "Notre Dame",
         "experience": "2 yrs exp",
-        "statsHighlight": "LB #0 • Notre Dame • 2 yrs exp"
+        "statsHighlight": "LB #45 • Notre Dame • 2 yrs exp"
       },
       {
-        "id": "p-cin-4570546",
-        "name": "Swayze Bozeman",
+        "id": "p-cin-3051746",
+        "name": "Oren Burks",
         "position": "LB",
-        "number": 47,
+        "number": 42,
         "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4570546.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051746.png",
         "status": "IR",
-        "college": "Southern Miss",
-        "experience": "2 yrs exp",
-        "statsHighlight": "LB #47 • Southern Miss • 2 yrs exp"
+        "college": "Vanderbilt",
+        "experience": "9 yrs exp",
+        "statsHighlight": "LB #42 • Vanderbilt • 9 yrs exp"
+      },
+      {
+        "id": "p-cin-3125356",
+        "name": "Jalen Davis",
+        "position": "CB",
+        "number": 35,
+        "teamId": "cin",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3125356.png",
+        "status": "Active",
+        "college": "Utah State",
+        "experience": "6 yrs exp",
+        "statsHighlight": "CB #35 • Utah State • 6 yrs exp"
+      },
+      {
+        "id": "p-cin-4726127",
+        "name": "Tacario Davis",
+        "position": "CB",
+        "number": 20,
+        "teamId": "cin",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4726127.png",
+        "status": "Active",
+        "college": "Washington",
+        "experience": "Rookie",
+        "statsHighlight": "CB #20 • Washington • Rookie"
       },
       {
         "id": "p-cin-4362502",
@@ -20617,30 +20548,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Miami",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #38 • Miami • 4 yrs exp"
-      },
-      {
-        "id": "p-cin-4365319",
-        "name": "Josh Newton",
-        "position": "CB",
-        "number": 28,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4365319.png",
-        "status": "Active",
-        "college": "TCU",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #28 • TCU • 3 yrs exp"
-      },
-      {
-        "id": "p-cin-3125356",
-        "name": "Jalen Davis",
-        "position": "CB",
-        "number": 35,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3125356.png",
-        "status": "IR",
-        "college": "Utah State",
-        "experience": "6 yrs exp",
-        "statsHighlight": "CB #35 • Utah State • 6 yrs exp"
       },
       {
         "id": "p-cin-4240434",
@@ -20691,18 +20598,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #37 • Southern Illinois • 2 yrs exp"
       },
       {
-        "id": "p-cin-4240071",
-        "name": "Russ Yeast",
-        "position": "S",
-        "number": 22,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240071.png",
-        "status": "Active",
-        "college": "Kansas State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "S #22 • Kansas State • 3 yrs exp"
-      },
-      {
         "id": "p-cin-4362769",
         "name": "Javon Foster",
         "position": "OT",
@@ -20715,25 +20610,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #73 • Missouri • 2 yrs exp"
       },
       {
-        "id": "p-cin-4429000",
-        "name": "Myles Hinton",
-        "position": "OT",
-        "number": 77,
-        "teamId": "cin",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429000.png",
-        "status": "Active",
-        "college": "Michigan",
-        "experience": "2 yrs exp",
-        "statsHighlight": "OT #77 • Michigan • 2 yrs exp"
-      },
-      {
         "id": "p-cin-4689117",
         "name": "Brian Parker II",
         "position": "OT",
         "number": 62,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4689117.png",
-        "status": "IR",
+        "status": "Active",
         "college": "Duke",
         "experience": "Rookie",
         "statsHighlight": "OT #62 • Duke • Rookie"
@@ -20789,24 +20672,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
     "stadium": "MetLife Stadium",
     "record": {
-      "wins": 2,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
     "rankInDivision": "Active in AFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Los Angeles Chargers",
-      "opponentAbbr": "LAC",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "isHome": false,
-      "date": "Sun, Nov 22",
-      "time": "1:05 PM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "week": 14,
+      "opponent": "Denver Broncos",
+      "opponentAbbr": "DEN",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+      "isHome": true,
+      "date": "Sun, Dec 13",
+      "time": "10:00 AM",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "NYJ Live Line",
-      "stadium": "SoFi Stadium",
-      "venue": "SoFi Stadium",
+      "stadium": "MetLife Stadium",
+      "venue": "MetLife Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -20947,10 +20830,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Los Angeles Chargers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
         "isHome": false,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "27-24",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -20959,10 +20843,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Miami Dolphins",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "23-12",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -21034,36 +20919,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Omar Cooper Jr. (WR) is listed as Out (Undisclosed).",
         "practiceStatus": "Omar Cooper Jr. (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "nyj-inj-4243375",
-        "playerName": "Dylan Parham",
-        "position": "G",
+        "id": "nyj-inj-4685248",
+        "playerName": "David Bailey",
+        "position": "LB",
         "teamId": "nyj",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Dylan Parham (G) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dylan Parham (G) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "nyj-inj-4569371",
-        "playerName": "Isaiah Williams",
-        "position": "WR",
-        "teamId": "nyj",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Isaiah Williams (WR) is listed as Out (Undisclosed).",
-        "practiceStatus": "Isaiah Williams (WR) is listed as Out (Undisclosed)."
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
+        "details": "David Bailey (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "David Bailey (LB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "nyj-inj-4700136",
@@ -21077,45 +20949,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Oct 24",
         "details": "Kiko Mauigoa (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Kiko Mauigoa (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "nyj-inj-4362094",
-        "playerName": "Joseph Ossai",
-        "position": "DE",
-        "teamId": "nyj",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Joseph Ossai (DE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Joseph Ossai (DE) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "nyj-inj-3117255",
-        "playerName": "Harrison Phillips",
-        "position": "DT",
-        "teamId": "nyj",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Harrison Phillips (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Harrison Phillips (DT) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "nyj-inj-4683815",
-        "playerName": "Trevin Wallace",
-        "position": "LB",
-        "teamId": "nyj",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Trevin Wallace (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Trevin Wallace (LB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "nyj-inj-4692555",
@@ -21138,8 +20971,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Aug 30",
-        "updatedAt": "Aug 30",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Anez Cooper (G) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Anez Cooper (G) is listed as Injured Reserve (Undisclosed)."
       },
@@ -21168,19 +21001,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 28",
         "details": "Caullin Lacy (WR) is listed as Questionable (Undisclosed).",
         "practiceStatus": "Caullin Lacy (WR) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "nyj-inj-4045299",
-        "playerName": "Marcelino McCrary-Ball",
-        "position": "LB",
-        "teamId": "nyj",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Sep 22",
-        "updatedAt": "Sep 22",
-        "details": "Marcelino McCrary-Ball (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Marcelino McCrary-Ball (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "nyj-inj-4429005",
@@ -21216,10 +21036,36 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
+        "lastUpdated": "Nov 28",
+        "updatedAt": "Nov 28",
         "details": "David Onyemata (DT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "David Onyemata (DT) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "nyj-inj-4429105",
+        "playerName": "Arian Smith",
+        "position": "WR",
+        "teamId": "nyj",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 23",
+        "updatedAt": "Sep 23",
+        "details": "Arian Smith (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Arian Smith (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "nyj-inj-4430893",
+        "playerName": "Chip Trayanum",
+        "position": "RB",
+        "teamId": "nyj",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Aug 31",
+        "updatedAt": "Aug 31",
+        "details": "Chip Trayanum (RB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Chip Trayanum (RB) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -21245,7 +21091,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "West Virginia",
         "experience": "14 yrs exp",
-        "statsHighlight": "24 CAR, 54 YDS"
+        "statsHighlight": "27 CAR, 56 YDS"
       },
       {
         "id": "p-nyj-4685247",
@@ -21257,7 +21103,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Wisconsin",
         "experience": "3 yrs exp",
-        "statsHighlight": "128 CAR, 638 YDS, 3 TD"
+        "statsHighlight": "157 CAR, 767 YDS, 3 TD"
       },
       {
         "id": "p-nyj-4427366",
@@ -21269,7 +21115,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Iowa State",
         "experience": "5 yrs exp",
-        "statsHighlight": "77 CAR, 265 YDS, 1 TD"
+        "statsHighlight": "108 CAR, 374 YDS, 1 TD"
       },
       {
         "id": "p-nyj-4597500",
@@ -21281,7 +21127,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Texas",
         "experience": "3 yrs exp",
-        "statsHighlight": "19 REC, 324 YDS, 1 TD"
+        "statsHighlight": "24 REC, 419 YDS, 2 TD"
       },
       {
         "id": "p-nyj-4569618",
@@ -21293,7 +21139,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "5 yrs exp",
-        "statsHighlight": "50 REC, 633 YDS, 3 TD"
+        "statsHighlight": "57 REC, 766 YDS, 3 TD"
       },
       {
         "id": "p-nyj-4808766",
@@ -21344,16 +21190,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • DT #91 • Cincinnati • 3 yrs exp"
       },
       {
-        "id": "p-nyj-4612836",
-        "name": "Darrell Jackson Jr.",
+        "id": "p-nyj-4428617",
+        "name": "T'Vondre Sweat",
         "position": "DT",
-        "number": 95,
+        "number": 99,
         "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4612836.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428617.png",
         "status": "Active",
-        "college": "Florida State",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • DT #95 • Florida State • Rookie"
+        "college": "Texas",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • DT #99 • Texas • 3 yrs exp"
       },
       {
         "id": "p-nyj-4685248",
@@ -21362,7 +21208,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 31,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685248.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Texas Tech",
         "experience": "Rookie",
         "statsHighlight": "Starter • LB #31 • Texas Tech • Rookie"
@@ -21410,7 +21256,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 49,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683815.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Kentucky",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • LB #49 • Kentucky • 3 yrs exp"
@@ -21494,7 +21340,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 64,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243375.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Memphis",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • G #64 • Memphis • 5 yrs exp"
@@ -21632,28 +21478,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #84 • Arizona State • Rookie"
       },
       {
-        "id": "p-nyj-4569371",
-        "name": "Isaiah Williams",
-        "position": "WR",
-        "number": 18,
-        "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569371.png",
-        "status": "Out",
-        "college": "Illinois",
-        "experience": "3 yrs exp",
-        "statsHighlight": "WR #18 • Illinois • 3 yrs exp"
-      },
-      {
         "id": "p-nyj-3134353",
         "name": "Tim Patrick",
         "position": "WR",
         "number": 17,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3134353.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Utah",
         "experience": "9 yrs exp",
         "statsHighlight": "WR #17 • Utah • 9 yrs exp"
+      },
+      {
+        "id": "p-nyj-4569371",
+        "name": "Isaiah Williams",
+        "position": "WR",
+        "number": 18,
+        "teamId": "nyj",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569371.png",
+        "status": "Active",
+        "college": "Illinois",
+        "experience": "3 yrs exp",
+        "statsHighlight": "WR #18 • Illinois • 3 yrs exp"
       },
       {
         "id": "p-nyj-4429105",
@@ -21746,34 +21592,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 46,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362094.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Texas",
         "experience": "6 yrs exp",
         "statsHighlight": "DE #46 • Texas • 6 yrs exp"
-      },
-      {
-        "id": "p-nyj-4574142",
-        "name": "Nate Lynn",
-        "position": "DE",
-        "number": 92,
-        "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4574142.png",
-        "status": "Active",
-        "college": "William & Mary",
-        "experience": "2 yrs exp",
-        "statsHighlight": "DE #92 • William & Mary • 2 yrs exp"
-      },
-      {
-        "id": "p-nyj-4429005",
-        "name": "Braiden McGregor",
-        "position": "DE",
-        "number": 55,
-        "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429005.png",
-        "status": "IR",
-        "college": "Michigan",
-        "experience": "3 yrs exp",
-        "statsHighlight": "DE #55 • Michigan • 3 yrs exp"
       },
       {
         "id": "p-nyj-4692555",
@@ -21786,6 +21608,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Miami",
         "experience": "2 yrs exp",
         "statsHighlight": "DE #94 • Miami • 2 yrs exp"
+      },
+      {
+        "id": "p-nyj-4429005",
+        "name": "Braiden McGregor",
+        "position": "DE",
+        "number": 55,
+        "teamId": "nyj",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429005.png",
+        "status": "IR",
+        "college": "Michigan",
+        "experience": "3 yrs exp",
+        "statsHighlight": "DE #55 • Michigan • 3 yrs exp"
       },
       {
         "id": "p-nyj-4240405",
@@ -21818,22 +21652,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 97,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3117255.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Stanford",
         "experience": "9 yrs exp",
         "statsHighlight": "DT #97 • Stanford • 9 yrs exp"
       },
       {
-        "id": "p-nyj-4431582",
-        "name": "Payton Page",
+        "id": "p-nyj-4612836",
+        "name": "Darrell Jackson Jr.",
         "position": "DT",
-        "number": 98,
+        "number": 95,
         "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431582.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4612836.png",
         "status": "Active",
-        "college": "Clemson",
-        "experience": "1 yr exp",
-        "statsHighlight": "DT #98 • Clemson • 1 yr exp"
+        "college": "Florida State",
+        "experience": "Rookie",
+        "statsHighlight": "DT #95 • Florida State • Rookie"
       },
       {
         "id": "p-nyj-4002046",
@@ -21846,18 +21680,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Manitoba",
         "experience": "11 yrs exp",
         "statsHighlight": "DT #93 • Manitoba • 11 yrs exp"
-      },
-      {
-        "id": "p-nyj-4428617",
-        "name": "T'Vondre Sweat",
-        "position": "DT",
-        "number": 99,
-        "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428617.png",
-        "status": "IR",
-        "college": "Texas",
-        "experience": "3 yrs exp",
-        "statsHighlight": "DT #99 • Texas • 3 yrs exp"
       },
       {
         "id": "p-nyj-4700756",
@@ -21896,30 +21718,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #50 • Delaware • 7 yrs exp"
       },
       {
-        "id": "p-nyj-4045299",
-        "name": "Marcelino McCrary-Ball",
-        "position": "LB",
-        "number": 41,
-        "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4045299.png",
-        "status": "IR",
-        "college": "Indiana",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #41 • Indiana • 3 yrs exp"
-      },
-      {
-        "id": "p-nyj-4426817",
-        "name": "Jarvis Brownlee Jr.",
-        "position": "CB",
-        "number": 2,
-        "teamId": "nyj",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426817.png",
-        "status": "Active",
-        "college": "Louisville",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #2 • Louisville • 3 yrs exp"
-      },
-      {
         "id": "p-nyj-5208977",
         "name": "Qwan'tez Stiggers",
         "position": "CB",
@@ -21942,6 +21740,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Oregon State",
         "experience": "6 yrs exp",
         "statsHighlight": "CB #26 • Oregon State • 6 yrs exp"
+      },
+      {
+        "id": "p-nyj-4426817",
+        "name": "Jarvis Brownlee Jr.",
+        "position": "CB",
+        "number": 2,
+        "teamId": "nyj",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426817.png",
+        "status": "Active",
+        "college": "Louisville",
+        "experience": "3 yrs exp",
+        "statsHighlight": "CB #2 • Louisville • 3 yrs exp"
       },
       {
         "id": "p-nyj-4692024",
@@ -22067,23 +21877,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "Hard Rock Stadium",
     "record": {
       "wins": 1,
-      "losses": 8,
+      "losses": 11,
       "ties": 0
     },
     "rankInDivision": "Active in AFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Buffalo Bills",
-      "opponentAbbr": "BUF",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-      "isHome": false,
-      "date": "Sun, Nov 22",
+      "week": 14,
+      "opponent": "Chicago Bears",
+      "opponentAbbr": "CHI",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "isHome": true,
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "CBS",
       "broadcastNetwork": "CBS",
       "spread": "MIA Live Line",
-      "stadium": "Highmark Stadium",
-      "venue": "Highmark Stadium",
+      "stadium": "Hard Rock Stadium",
+      "venue": "Hard Rock Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -22211,10 +22021,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Buffalo Bills",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "9-26",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -22223,10 +22034,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New York Jets",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "12-23",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -22235,10 +22047,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Denver Broncos",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
         "isHome": false,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "10-41",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -22303,17 +22116,43 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "mia-inj-4040537",
-        "playerName": "Aaron Brewer",
-        "position": "C",
+        "id": "mia-inj-4711533",
+        "playerName": "Ollie Gordon II",
+        "position": "RB",
         "teamId": "mia",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Aaron Brewer (C) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Aaron Brewer (C) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Ollie Gordon II (RB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Ollie Gordon II (RB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "mia-inj-4271632",
+        "playerName": "Austin Jackson",
+        "position": "OT",
+        "teamId": "mia",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Austin Jackson (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Austin Jackson (OT) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "mia-inj-4714379",
+        "playerName": "Seydou Traore",
+        "position": "TE",
+        "teamId": "mia",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Seydou Traore (TE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Seydou Traore (TE) is listed as Out (Undisclosed)."
       },
       {
         "id": "mia-inj-4430681",
@@ -22323,49 +22162,49 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Jared Wayne (WR) is listed as Out (Undisclosed).",
         "practiceStatus": "Jared Wayne (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "mia-inj-4875079",
-        "playerName": "Marcellas Dial Jr.",
+        "id": "mia-inj-4360488",
+        "playerName": "JuJu Brents",
         "position": "CB",
         "teamId": "mia",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Marcellas Dial Jr. (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Marcellas Dial Jr. (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "JuJu Brents (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "JuJu Brents (CB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "mia-inj-4567225",
-        "playerName": "Jaylin Simpson",
-        "position": "S",
+        "id": "mia-inj-4259804",
+        "playerName": "Willie Gay Jr.",
+        "position": "LB",
         "teamId": "mia",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jaylin Simpson (S) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "Jaylin Simpson (S) is listed as Doubtful (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Willie Gay Jr. (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Willie Gay Jr. (LB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "mia-inj-4431664",
-        "playerName": "Dante Trader Jr.",
-        "position": "S",
+        "id": "mia-inj-4433974",
+        "playerName": "Rodney McGraw",
+        "position": "DE",
         "teamId": "mia",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Dante Trader Jr. (S) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "Dante Trader Jr. (S) is listed as Doubtful (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Rodney McGraw (DE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Rodney McGraw (DE) is listed as Out (Undisclosed)."
       },
       {
         "id": "mia-inj-2977680",
@@ -22375,8 +22214,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Bradley Pinion (P) is listed as Out (Undisclosed).",
         "practiceStatus": "Bradley Pinion (P) is listed as Out (Undisclosed)."
       },
@@ -22392,19 +22231,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Sep 28",
         "details": "De'Von Achane (RB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "De'Von Achane (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "mia-inj-4036660",
-        "playerName": "Darrell Baker Jr.",
-        "position": "CB",
-        "teamId": "mia",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Darrell Baker Jr. (CB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Darrell Baker Jr. (CB) is listed as Out (Undisclosed)."
       },
       {
         "id": "mia-inj-4683276",
@@ -22427,8 +22253,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Sep 19",
-        "updatedAt": "Sep 19",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Ronnie Harrison Jr. (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Ronnie Harrison Jr. (LB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -22453,8 +22279,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Sep 8",
-        "updatedAt": "Sep 8",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Trey Moore (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Trey Moore (LB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -22483,19 +22309,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Nov 10",
         "details": "Zach Sieler (DT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Zach Sieler (DT) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "mia-inj-4361438",
-        "playerName": "Cole Turner",
-        "position": "TE",
-        "teamId": "mia",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 27",
-        "updatedAt": "Aug 27",
-        "details": "Cole Turner (TE) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Cole Turner (TE) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -22521,7 +22334,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Syracuse",
         "experience": "1 yr exp",
-        "statsHighlight": "17/32, 209 YDS"
+        "statsHighlight": "71/130, 691 YDS, 2 TD, 3 INT"
       },
       {
         "id": "p-mia-4242512",
@@ -22578,10 +22391,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 6,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569603.png",
-        "status": "Active",
+        "status": "IR",
         "college": "Virginia",
         "experience": "3 yrs exp",
-        "statsHighlight": "36 REC, 400 YDS, 1 TD"
+        "statsHighlight": "41 REC, 443 YDS, 1 TD"
       },
       {
         "id": "p-mia-4367209",
@@ -22593,7 +22406,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "UCLA",
         "experience": "5 yrs exp",
-        "statsHighlight": "24 REC, 270 YDS"
+        "statsHighlight": "35 REC, 350 YDS, 1 TD"
       },
       {
         "id": "p-mia-4711533",
@@ -22602,10 +22415,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 0,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Oklahoma State",
         "experience": "2 yrs exp",
-        "statsHighlight": "127 CAR, 539 YDS, 4 TD"
+        "statsHighlight": "161 CAR, 705 YDS, 4 TD"
       },
       {
         "id": "p-mia-4869961",
@@ -22620,6 +22433,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • WR #18 • Louisville • Rookie"
       },
       {
+        "id": "p-mia-4685307",
+        "name": "Kevin Coleman Jr.",
+        "position": "WR",
+        "number": 21,
+        "teamId": "mia",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685307.png",
+        "status": "Active",
+        "college": "Missouri",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • WR #21 • Missouri • Rookie"
+      },
+      {
         "id": "p-mia-4869645",
         "name": "Caleb Douglas",
         "position": "WR",
@@ -22629,7 +22454,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Texas Tech",
         "experience": "Rookie",
-        "statsHighlight": "22 REC, 367 YDS, 2 TD"
+        "statsHighlight": "31 REC, 516 YDS, 2 TD"
       },
       {
         "id": "p-mia-4712462",
@@ -22674,7 +22499,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 40,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259804.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Mississippi State",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • LB #40 • Mississippi State • 7 yrs exp"
@@ -22722,7 +22547,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 8,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360488.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Kansas State",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • CB #8 • Kansas State • 4 yrs exp"
@@ -22770,7 +22595,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 11,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431664.png",
-        "status": "Doubtful",
+        "status": "Active",
         "college": "Maryland",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • S #11 • Maryland • 2 yrs exp"
@@ -22782,7 +22607,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 73,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4271632.png",
-        "status": "Active",
+        "status": "Out",
         "college": "USC",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • OT #73 • USC • 7 yrs exp"
@@ -22830,10 +22655,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 55,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4040537.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Texas State",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • C #55 • Texas State • 7 yrs exp"
+      },
+      {
+        "id": "p-mia-3051909",
+        "name": "Daniel Carlson",
+        "position": "PK",
+        "number": 38,
+        "teamId": "mia",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051909.png",
+        "status": "Active",
+        "college": "Auburn",
+        "experience": "9 yrs exp",
+        "statsHighlight": "Starter • PK #38 • Auburn • 9 yrs exp"
       },
       {
         "id": "p-mia-2977680",
@@ -22908,16 +22745,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #26 • SE Louisiana • Rookie"
       },
       {
-        "id": "p-mia-4685307",
-        "name": "Kevin Coleman Jr.",
+        "id": "p-mia-4241802",
+        "name": "Jalen Reagor",
         "position": "WR",
-        "number": 21,
+        "number": 88,
         "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685307.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241802.png",
         "status": "Active",
-        "college": "Missouri",
-        "experience": "Rookie",
-        "statsHighlight": "WR #21 • Missouri • Rookie"
+        "college": "TCU",
+        "experience": "7 yrs exp",
+        "statsHighlight": "WR #88 • TCU • 7 yrs exp"
       },
       {
         "id": "p-mia-4430681",
@@ -22930,18 +22767,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Pittsburgh",
         "experience": "1 yr exp",
         "statsHighlight": "WR #86 • Pittsburgh • 1 yr exp"
-      },
-      {
-        "id": "p-mia-4241802",
-        "name": "Jalen Reagor",
-        "position": "WR",
-        "number": 17,
-        "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241802.png",
-        "status": "Active",
-        "college": "TCU",
-        "experience": "7 yrs exp",
-        "statsHighlight": "WR #17 • TCU • 7 yrs exp"
       },
       {
         "id": "p-mia-4880236",
@@ -22962,7 +22787,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 83,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4714379.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Mississippi State",
         "experience": "Rookie",
         "statsHighlight": "TE #83 • Mississippi State • Rookie"
@@ -23010,46 +22835,58 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 59,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4433974.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Western Michigan",
         "experience": "Rookie",
         "statsHighlight": "DE #59 • Western Michigan • Rookie"
       },
       {
-        "id": "p-mia-4683101",
-        "name": "Max Llewellyn",
-        "position": "DE",
-        "number": 57,
-        "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683101.png",
-        "status": "Active",
-        "college": "Iowa",
-        "experience": "Rookie",
-        "statsHighlight": "DE #57 • Iowa • Rookie"
-      },
-      {
         "id": "p-mia-4569016",
         "name": "Eric Watts",
         "position": "DE",
-        "number": 0,
+        "number": 95,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569016.png",
         "status": "Active",
         "college": "UConn",
         "experience": "2 yrs exp",
-        "statsHighlight": "DE #0 • UConn • 2 yrs exp"
+        "statsHighlight": "DE #95 • UConn • 2 yrs exp"
+      },
+      {
+        "id": "p-mia-4242457",
+        "name": "Matthew Butler",
+        "position": "DT",
+        "number": 91,
+        "teamId": "mia",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242457.png",
+        "status": "Active",
+        "college": "Tennessee",
+        "experience": "4 yrs exp",
+        "statsHighlight": "DT #91 • Tennessee • 4 yrs exp"
       },
       {
         "id": "p-mia-4569448",
         "name": "Jordan Jefferson",
         "position": "DT",
-        "number": 0,
+        "number": 98,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569448.png",
         "status": "Active",
         "college": "LSU",
         "experience": "Active Roster",
-        "statsHighlight": "DT #0 • LSU • Active Roster"
+        "statsHighlight": "DT #98 • LSU • Active Roster"
+      },
+      {
+        "id": "p-mia-4837188",
+        "name": "Jordan Phillips",
+        "position": "DT",
+        "number": 94,
+        "teamId": "mia",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4837188.png",
+        "status": "IR",
+        "college": "Maryland",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DT #94 • Maryland • 2 yrs exp"
       },
       {
         "id": "p-mia-3057956",
@@ -23076,18 +22913,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #93 • Georgia Tech • 2 yrs exp"
       },
       {
-        "id": "p-mia-4837188",
-        "name": "Jordan Phillips",
-        "position": "DT",
-        "number": 94,
-        "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4837188.png",
-        "status": "IR",
-        "college": "Maryland",
-        "experience": "2 yrs exp",
-        "statsHighlight": "DT #94 • Maryland • 2 yrs exp"
-      },
-      {
         "id": "p-mia-4698109",
         "name": "Rene Konga",
         "position": "DT",
@@ -23100,16 +22925,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #95 • Louisville • Rookie"
       },
       {
-        "id": "p-mia-4360413",
-        "name": "Shaka Heyward",
+        "id": "p-mia-4368056",
+        "name": "Liam Anderson",
         "position": "LB",
-        "number": 45,
+        "number": 50,
         "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360413.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4368056.png",
         "status": "Active",
-        "college": "Duke",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #45 • Duke • 3 yrs exp"
+        "college": "Holy Cross",
+        "experience": "1 yr exp",
+        "statsHighlight": "LB #50 • Holy Cross • 1 yr exp"
       },
       {
         "id": "p-mia-4880273",
@@ -23136,18 +22961,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #42 • UNLV • 1 yr exp"
       },
       {
-        "id": "p-mia-3859006",
-        "name": "Ronnie Harrison Jr.",
-        "position": "LB",
-        "number": 56,
-        "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3859006.png",
-        "status": "IR",
-        "college": "Alabama",
-        "experience": "9 yrs exp",
-        "statsHighlight": "LB #56 • Alabama • 9 yrs exp"
-      },
-      {
         "id": "p-mia-4879212",
         "name": "Trey Moore",
         "position": "LB",
@@ -23160,28 +22973,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #17 • Texas • Rookie"
       },
       {
-        "id": "p-mia-4368056",
-        "name": "Liam Anderson",
+        "id": "p-mia-3859006",
+        "name": "Ronnie Harrison Jr.",
         "position": "LB",
-        "number": 50,
+        "number": 56,
         "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4368056.png",
-        "status": "Active",
-        "college": "Holy Cross",
-        "experience": "1 yr exp",
-        "statsHighlight": "LB #50 • Holy Cross • 1 yr exp"
-      },
-      {
-        "id": "p-mia-4875079",
-        "name": "Marcellas Dial Jr.",
-        "position": "CB",
-        "number": 24,
-        "teamId": "mia",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4875079.png",
-        "status": "Questionable",
-        "college": "South Carolina",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #24 • South Carolina • 3 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3859006.png",
+        "status": "IR",
+        "college": "Alabama",
+        "experience": "9 yrs exp",
+        "statsHighlight": "LB #56 • Alabama • 9 yrs exp"
       },
       {
         "id": "p-mia-4036660",
@@ -23190,10 +22991,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 22,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4036660.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Georgia Southern",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #22 • Georgia Southern • 4 yrs exp"
+      },
+      {
+        "id": "p-mia-4875079",
+        "name": "Marcellas Dial Jr.",
+        "position": "CB",
+        "number": 24,
+        "teamId": "mia",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4875079.png",
+        "status": "Active",
+        "college": "South Carolina",
+        "experience": "3 yrs exp",
+        "statsHighlight": "CB #24 • South Carolina • 3 yrs exp"
       },
       {
         "id": "p-mia-3932335",
@@ -23214,7 +23027,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 32,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567225.png",
-        "status": "Doubtful",
+        "status": "Active",
         "college": "Auburn",
         "experience": "1 yr exp",
         "statsHighlight": "S #32 • Auburn • 1 yr exp"
@@ -23290,6 +23103,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "UTEP",
         "experience": "3 yrs exp",
         "statsHighlight": "C #60 • UTEP • 3 yrs exp"
+      },
+      {
+        "id": "p-mia-4876013",
+        "name": "Jack Browning",
+        "position": "P",
+        "number": 31,
+        "teamId": "mia",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876013.png",
+        "status": "Active",
+        "college": "San Diego State",
+        "experience": "1 yr exp",
+        "statsHighlight": "P #31 • San Diego State • 1 yr exp"
       }
     ]
   },
@@ -23307,23 +23132,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "Lumen Field",
     "record": {
       "wins": 6,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "rankInDivision": "Active in NFC West",
     "nextGame": {
-      "week": 12,
-      "opponent": "San Francisco 49ers",
-      "opponentAbbr": "SF",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "isHome": false,
-      "date": "Sun, Nov 29",
-      "time": "1:25 PM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "week": 13,
+      "opponent": "Dallas Cowboys",
+      "opponentAbbr": "DAL",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "isHome": true,
+      "date": "Mon, Dec 7",
+      "time": "5:15 PM",
+      "network": "ESPN",
+      "broadcastNetwork": "ESPN",
       "spread": "SEA Live Line",
-      "stadium": "Levi's Stadium",
-      "venue": "Levi's Stadium",
+      "stadium": "Lumen Field",
+      "venue": "Lumen Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -23464,10 +23289,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "San Francisco 49ers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "17-20",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -23476,10 +23302,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Dallas Cowboys",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
         "isHome": true,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "LIVE 0-0",
         "tvNetwork": "ESPN",
         "broadcastNetwork": "ESPN",
-        "status": "SCHEDULED"
+        "status": "LIVE"
       },
       {
         "week": 14,
@@ -23544,43 +23370,17 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "sea-inj-4426376",
-        "playerName": "Charles Cross",
-        "position": "OT",
+        "id": "sea-inj-4429211",
+        "playerName": "Anthony Bradford",
+        "position": "G",
         "teamId": "sea",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Charles Cross (OT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Charles Cross (OT) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "sea-inj-3912547",
-        "playerName": "Sam Darnold",
-        "position": "QB",
-        "teamId": "sea",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Sam Darnold (QB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Sam Darnold (QB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "sea-inj-4429835",
-        "playerName": "George Holani",
-        "position": "RB",
-        "teamId": "sea",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "George Holani (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "George Holani (RB) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Anthony Bradford (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Anthony Bradford (G) is listed as Out (Undisclosed)."
       },
       {
         "id": "sea-inj-4245171",
@@ -23589,24 +23389,50 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "sea",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 15",
-        "updatedAt": "Nov 15",
-        "details": "Abraham Lucas (OT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Abraham Lucas (OT) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Abraham Lucas (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Abraham Lucas (OT) is listed as Out (Undisclosed)."
       },
       {
-        "id": "sea-inj-3129308",
-        "playerName": "Quenton Nelson",
-        "position": "G",
+        "id": "sea-inj-4427843",
+        "playerName": "Chase Lundt",
+        "position": "OT",
         "teamId": "sea",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Quenton Nelson (G) is listed as Out (Undisclosed).",
-        "practiceStatus": "Quenton Nelson (G) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Chase Lundt (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Chase Lundt (OT) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "sea-inj-3059989",
+        "playerName": "Nick Mullens",
+        "position": "QB",
+        "teamId": "sea",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Nick Mullens (QB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Nick Mullens (QB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "sea-inj-4685512",
+        "playerName": "Jadarian Price",
+        "position": "RB",
+        "teamId": "sea",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jadarian Price (RB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jadarian Price (RB) is listed as Out (Undisclosed)."
       },
       {
         "id": "sea-inj-4592837",
@@ -23628,24 +23454,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "sea",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 15",
-        "updatedAt": "Nov 15",
-        "details": "Jarran Reed (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Jarran Reed (DT) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "sea-inj-2971622",
-        "playerName": "Leonard Williams",
-        "position": "DT",
-        "teamId": "sea",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Leonard Williams (DT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Leonard Williams (DT) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Jarran Reed (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Jarran Reed (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "sea-inj-4678006",
@@ -23685,6 +23498,32 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 25",
         "details": "Bud Clark (S) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Bud Clark (S) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sea-inj-4429835",
+        "playerName": "George Holani",
+        "position": "RB",
+        "teamId": "sea",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 23",
+        "updatedAt": "Nov 23",
+        "details": "George Holani (RB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "George Holani (RB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "sea-inj-3924327",
+        "playerName": "Drew Lock",
+        "position": "QB",
+        "teamId": "sea",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 4",
+        "updatedAt": "Dec 4",
+        "details": "Drew Lock (QB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Drew Lock (QB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "sea-inj-4684543",
@@ -23746,10 +23585,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 14,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
-        "status": "Out",
+        "status": "Active",
         "college": "USC",
         "experience": "9 yrs exp",
-        "statsHighlight": "127/211, 1478 YDS, 10 TD, 9 INT"
+        "statsHighlight": "146/238, 1689 YDS, 12 TD, 11 INT"
       },
       {
         "id": "p-sea-4426385",
@@ -23761,7 +23600,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "UCLA",
         "experience": "4 yrs exp",
-        "statsHighlight": "42 CAR, 194 YDS"
+        "statsHighlight": "57 CAR, 252 YDS"
       },
       {
         "id": "p-sea-2977187",
@@ -23773,7 +23612,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Eastern Washington",
         "experience": "10 yrs exp",
-        "statsHighlight": "23 REC, 272 YDS, 3 TD"
+        "statsHighlight": "27 REC, 310 YDS, 4 TD"
       },
       {
         "id": "p-sea-4032473",
@@ -23797,7 +23636,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "4 yrs exp",
-        "statsHighlight": "79 REC, 1207 YDS, 10 TD"
+        "statsHighlight": "86 REC, 1345 YDS, 11 TD"
       },
       {
         "id": "p-sea-2971622",
@@ -23806,7 +23645,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 99,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2971622.png",
-        "status": "Out",
+        "status": "Active",
         "college": "USC",
         "experience": "12 yrs exp",
         "statsHighlight": "Starter • DT #99 • USC • 12 yrs exp"
@@ -23845,7 +23684,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Michigan",
         "experience": "3 yrs exp",
-        "statsHighlight": "26 REC, 229 YDS, 1 TD"
+        "statsHighlight": "30 REC, 245 YDS, 1 TD"
       },
       {
         "id": "p-sea-4570040",
@@ -23866,7 +23705,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 90,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3115312.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Alabama",
         "experience": "11 yrs exp",
         "statsHighlight": "Starter • DT #90 • Alabama • 11 yrs exp"
@@ -23974,7 +23813,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 67,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426376.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Mississippi State",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • OT #67 • Mississippi State • 5 yrs exp"
@@ -23986,7 +23825,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 72,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4245171.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Washington State",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • OT #72 • Washington State • 5 yrs exp"
@@ -23998,7 +23837,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 53,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3129308.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Notre Dame",
         "experience": "9 yrs exp",
         "statsHighlight": "Starter • G #53 • Notre Dame • 9 yrs exp"
@@ -24052,16 +23891,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • P #4 • Texas • 9 yrs exp"
       },
       {
-        "id": "p-sea-4259606",
-        "name": "Chris Stoll",
+        "id": "p-sea-3925443",
+        "name": "Jacob Bobenmoyer",
         "position": "LS",
-        "number": 41,
+        "number": 46,
         "teamId": "sea",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259606.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3925443.png",
         "status": "Active",
-        "college": "Penn State",
-        "experience": "4 yrs exp",
-        "statsHighlight": "Starter • LS #41 • Penn State • 4 yrs exp"
+        "college": "Northern Colorado",
+        "experience": "7 yrs exp",
+        "statsHighlight": "Starter • LS #46 • Northern Colorado • 7 yrs exp"
       },
       {
         "id": "p-sea-4243176",
@@ -24076,18 +23915,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • FB #38 • Colorado • 4 yrs exp"
       },
       {
-        "id": "p-sea-3924327",
-        "name": "Drew Lock",
-        "position": "QB",
-        "number": 2,
-        "teamId": "sea",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3924327.png",
-        "status": "Active",
-        "college": "Missouri",
-        "experience": "8 yrs exp",
-        "statsHighlight": "68/93, 837 YDS, 7 TD"
-      },
-      {
         "id": "p-sea-4432734",
         "name": "Jalen Milroe",
         "position": "QB",
@@ -24100,28 +23927,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #6 • Alabama • 2 yrs exp"
       },
       {
-        "id": "p-sea-4685512",
-        "name": "Jadarian Price",
-        "position": "RB",
-        "number": 8,
+        "id": "p-sea-3059989",
+        "name": "Nick Mullens",
+        "position": "QB",
+        "number": 17,
         "teamId": "sea",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685512.png",
-        "status": "Active",
-        "college": "Notre Dame",
-        "experience": "Rookie",
-        "statsHighlight": "56 CAR, 208 YDS, 1 TD"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3059989.png",
+        "status": "Out",
+        "college": "Southern Miss",
+        "experience": "8 yrs exp",
+        "statsHighlight": "QB #17 • Southern Miss • 8 yrs exp"
       },
       {
-        "id": "p-sea-4429835",
-        "name": "George Holani",
-        "position": "RB",
-        "number": 36,
+        "id": "p-sea-3924327",
+        "name": "Drew Lock",
+        "position": "QB",
+        "number": 2,
         "teamId": "sea",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429835.png",
-        "status": "Questionable",
-        "college": "Boise State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "RB #36 • Boise State • 3 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3924327.png",
+        "status": "IR",
+        "college": "Missouri",
+        "experience": "8 yrs exp",
+        "statsHighlight": "68/93, 837 YDS, 7 TD"
       },
       {
         "id": "p-sea-4887558",
@@ -24134,6 +23961,42 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Fort Valley State",
         "experience": "4 yrs exp",
         "statsHighlight": "111 CAR, 403 YDS, 3 TD"
+      },
+      {
+        "id": "p-sea-4035693",
+        "name": "Velus Jones Jr.",
+        "position": "RB",
+        "number": 33,
+        "teamId": "sea",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035693.png",
+        "status": "Active",
+        "college": "Tennessee",
+        "experience": "6 yrs exp",
+        "statsHighlight": "RB #33 • Tennessee • 6 yrs exp"
+      },
+      {
+        "id": "p-sea-4429835",
+        "name": "George Holani",
+        "position": "RB",
+        "number": 36,
+        "teamId": "sea",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429835.png",
+        "status": "IR",
+        "college": "Boise State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "RB #36 • Boise State • 3 yrs exp"
+      },
+      {
+        "id": "p-sea-4685512",
+        "name": "Jadarian Price",
+        "position": "RB",
+        "number": 8,
+        "teamId": "sea",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685512.png",
+        "status": "Out",
+        "college": "Notre Dame",
+        "experience": "Rookie",
+        "statsHighlight": "64 CAR, 235 YDS, 1 TD"
       },
       {
         "id": "p-sea-3929636",
@@ -24184,18 +24047,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #87 • Michigan State • 1 yr exp"
       },
       {
-        "id": "p-sea-2975863",
-        "name": "Eric Saubert",
-        "position": "TE",
-        "number": 81,
-        "teamId": "sea",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2975863.png",
-        "status": "Active",
-        "college": "Drake",
-        "experience": "9 yrs exp",
-        "statsHighlight": "TE #81 • Drake • 9 yrs exp"
-      },
-      {
         "id": "p-sea-4569547",
         "name": "Nick Kallerup",
         "position": "TE",
@@ -24206,6 +24057,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Minnesota",
         "experience": "2 yrs exp",
         "statsHighlight": "TE #89 • Minnesota • 2 yrs exp"
+      },
+      {
+        "id": "p-sea-2975863",
+        "name": "Eric Saubert",
+        "position": "TE",
+        "number": 81,
+        "teamId": "sea",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2975863.png",
+        "status": "Active",
+        "college": "Drake",
+        "experience": "9 yrs exp",
+        "statsHighlight": "TE #81 • Drake • 9 yrs exp"
       },
       {
         "id": "p-sea-4678006",
@@ -24340,18 +24203,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #28 • Auburn • 3 yrs exp"
       },
       {
-        "id": "p-sea-5082331",
-        "name": "Avery Smith",
-        "position": "CB",
-        "number": 27,
-        "teamId": "sea",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5082331.png",
-        "status": "Active",
-        "college": "Toledo",
-        "experience": "Rookie",
-        "statsHighlight": "CB #27 • Toledo • Rookie"
-      },
-      {
         "id": "p-sea-4592837",
         "name": "Terrion Arnold",
         "position": "CB",
@@ -24424,13 +24275,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #68 • Florida State • 10 yrs exp"
       },
       {
+        "id": "p-sea-4427843",
+        "name": "Chase Lundt",
+        "position": "OT",
+        "number": 77,
+        "teamId": "sea",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427843.png",
+        "status": "Out",
+        "college": "UConn",
+        "experience": "2 yrs exp",
+        "statsHighlight": "OT #77 • UConn • 2 yrs exp"
+      },
+      {
         "id": "p-sea-4429211",
         "name": "Anthony Bradford",
         "position": "G",
         "number": 75,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429211.png",
-        "status": "Active",
+        "status": "Out",
         "college": "LSU",
         "experience": "4 yrs exp",
         "statsHighlight": "G #75 • LSU • 4 yrs exp"
@@ -24484,6 +24347,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "C #55 • Michigan • 4 yrs exp"
       },
       {
+        "id": "p-sea-4259606",
+        "name": "Chris Stoll",
+        "position": "LS",
+        "number": 41,
+        "teamId": "sea",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259606.png",
+        "status": "IR",
+        "college": "Penn State",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LS #41 • Penn State • 4 yrs exp"
+      },
+      {
         "id": "p-sea-4691688",
         "name": "Robbie Ouzts",
         "position": "FB",
@@ -24511,23 +24386,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "SoFi Stadium",
     "record": {
       "wins": 1,
-      "losses": 8,
+      "losses": 11,
       "ties": 0
     },
     "rankInDivision": "Active in AFC West",
     "nextGame": {
-      "week": 11,
-      "opponent": "New York Jets",
-      "opponentAbbr": "NYJ",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
+      "week": 14,
+      "opponent": "Las Vegas Raiders",
+      "opponentAbbr": "LV",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
       "time": "1:05 PM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "LAC Live Line",
-      "stadium": "SoFi Stadium",
-      "venue": "SoFi Stadium",
+      "stadium": "Allegiant Stadium",
+      "venue": "Allegiant Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -24655,10 +24530,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New York Jets",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
         "isHome": true,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "24-27",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -24667,10 +24543,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New England Patriots",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
         "isHome": true,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "10-35",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -24679,10 +24556,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Tampa Bay Buccaneers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "12-20",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -24760,56 +24638,56 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Tyler Biadasz (C) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "lac-inj-4241263",
-        "playerName": "Charlie Kolar",
-        "position": "TE",
-        "teamId": "lac",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Charlie Kolar (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Charlie Kolar (TE) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "lac-inj-4612826",
-        "playerName": "Ladd McConkey",
+        "id": "lac-inj-4362477",
+        "playerName": "Derius Davis",
         "position": "WR",
         "teamId": "lac",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Ladd McConkey (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Ladd McConkey (WR) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Derius Davis (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Derius Davis (WR) is listed as Out (Undisclosed)."
       },
       {
-        "id": "lac-inj-4411189",
-        "playerName": "Trey Pipkins III",
-        "position": "OT",
+        "id": "lac-inj-4682789",
+        "playerName": "Logan Taylor",
+        "position": "G",
         "teamId": "lac",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Trey Pipkins III (OT) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Trey Pipkins III (OT) is listed as Injured Reserve (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Logan Taylor (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Logan Taylor (G) is listed as Out (Undisclosed)."
       },
       {
-        "id": "lac-inj-4685553",
-        "playerName": "Brenen Thompson",
-        "position": "WR",
+        "id": "lac-inj-4430968",
+        "playerName": "Kimani Vidal",
+        "position": "RB",
         "teamId": "lac",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Brenen Thompson (WR) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "Brenen Thompson (WR) is listed as Doubtful (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Kimani Vidal (RB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Kimani Vidal (RB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "lac-inj-2576702",
+        "playerName": "Bud Dupree",
+        "position": "LB",
+        "teamId": "lac",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Bud Dupree (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Bud Dupree (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "lac-inj-4241597",
@@ -24819,8 +24697,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Daiyan Henley (LB) is listed as Out (Undisclosed).",
         "practiceStatus": "Daiyan Henley (LB) is listed as Out (Undisclosed)."
       },
@@ -24831,24 +24709,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "lac",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Rodney Shelley (CB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Rodney Shelley (CB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "lac-inj-4432571",
-        "playerName": "Tarheeb Still",
-        "position": "CB",
-        "teamId": "lac",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Tarheeb Still (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Tarheeb Still (CB) is listed as Questionable (Undisclosed)."
+        "status": "IR",
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Rodney Shelley (CB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Rodney Shelley (CB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "lac-inj-4574105",
@@ -24858,23 +24723,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Isas Waxter (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Isas Waxter (CB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "lac-inj-4360745",
-        "playerName": "Kendall Williamson",
-        "position": "S",
-        "teamId": "lac",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Kendall Williamson (S) is listed as Out (Undisclosed).",
-        "practiceStatus": "Kendall Williamson (S) is listed as Out (Undisclosed)."
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
+        "details": "Isas Waxter (CB) is listed as Suspension (Undisclosed).",
+        "practiceStatus": "Isas Waxter (CB) is listed as Suspension (Undisclosed)."
       },
       {
         "id": "lac-inj-3917668",
@@ -24897,8 +24749,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 31",
-        "updatedAt": "Oct 31",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
         "details": "Derwin James Jr. (S) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Derwin James Jr. (S) is listed as Injured Reserve (Undisclosed)."
       },
@@ -24914,6 +24766,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Oct 10",
         "details": "Trey Lance (QB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Trey Lance (QB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "lac-inj-4690171",
+        "playerName": "Deane Leonard",
+        "position": "CB",
+        "teamId": "lac",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 26",
+        "updatedAt": "Nov 26",
+        "details": "Deane Leonard (CB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Deane Leonard (CB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "lac-inj-4248627",
@@ -24936,10 +24801,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 9",
-        "updatedAt": "Oct 9",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
         "details": "Rashawn Slater (OT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Rashawn Slater (OT) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "lac-inj-4433914",
+        "playerName": "Branson Taylor",
+        "position": "G",
+        "teamId": "lac",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 16",
+        "updatedAt": "Nov 16",
+        "details": "Branson Taylor (G) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Branson Taylor (G) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -24965,7 +24843,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oregon",
         "experience": "7 yrs exp",
-        "statsHighlight": "41 CAR, 241 YDS, 1 TD"
+        "statsHighlight": "52 CAR, 287 YDS, 2 TD"
       },
       {
         "id": "p-lac-4685382",
@@ -24977,7 +24855,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "North Carolina",
         "experience": "2 yrs exp",
-        "statsHighlight": "124 CAR, 474 YDS, 4 TD"
+        "statsHighlight": "176 CAR, 712 YDS, 5 TD"
       },
       {
         "id": "p-lac-4429025",
@@ -24989,7 +24867,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "TCU",
         "experience": "4 yrs exp",
-        "statsHighlight": "14 REC, 266 YDS, 1 TD"
+        "statsHighlight": "18 REC, 316 YDS, 1 TD"
       },
       {
         "id": "p-lac-4612826",
@@ -24998,10 +24876,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 15,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Georgia",
         "experience": "3 yrs exp",
-        "statsHighlight": "17 REC, 286 YDS, 1 TD"
+        "statsHighlight": "30 REC, 473 YDS, 3 TD"
       },
       {
         "id": "p-lac-3123076",
@@ -25049,19 +24927,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ole Miss",
         "experience": "2 yrs exp",
-        "statsHighlight": "26 REC, 348 YDS"
-      },
-      {
-        "id": "p-lac-4241263",
-        "name": "Charlie Kolar",
-        "position": "TE",
-        "number": 88,
-        "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
-        "status": "Questionable",
-        "college": "Iowa State",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • TE #88 • Iowa State • 5 yrs exp"
+        "statsHighlight": "36 REC, 442 YDS"
       },
       {
         "id": "p-lac-5089178",
@@ -25178,7 +25044,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 4,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432571.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Maryland",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • CB #4 • Maryland • 3 yrs exp"
@@ -25208,28 +25074,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • OT #76 • Notre Dame • 3 yrs exp"
       },
       {
-        "id": "p-lac-4876658",
-        "name": "Travis Burke",
+        "id": "p-lac-4411189",
+        "name": "Trey Pipkins III",
         "position": "OT",
-        "number": 77,
+        "number": 79,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876658.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4411189.png",
         "status": "Active",
-        "college": "Memphis",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • OT #77 • Memphis • Rookie"
+        "college": "Sioux Falls",
+        "experience": "8 yrs exp",
+        "statsHighlight": "Starter • OT #79 • Sioux Falls • 8 yrs exp"
       },
       {
-        "id": "p-lac-4051001",
-        "name": "Cole Strange",
+        "id": "p-lac-4040842",
+        "name": "Kayode Awosika",
         "position": "G",
-        "number": 69,
+        "number": 74,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4051001.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4040842.png",
         "status": "Active",
-        "college": "Chattanooga",
+        "college": "Buffalo",
         "experience": "5 yrs exp",
-        "statsHighlight": "Starter • G #69 • Chattanooga • 5 yrs exp"
+        "statsHighlight": "Starter • G #74 • Buffalo • 5 yrs exp"
       },
       {
         "id": "p-lac-4682789",
@@ -25238,7 +25104,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 65,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4682789.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Boston College",
         "experience": "Rookie",
         "statsHighlight": "Starter • G #65 • Boston College • Rookie"
@@ -25313,7 +25179,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Florida State",
         "experience": "1 yr exp",
-        "statsHighlight": "2/7, 24 YDS, 1 TD"
+        "statsHighlight": "17/41, 204 YDS, 1 TD, 1 INT"
+      },
+      {
+        "id": "p-lac-3886812",
+        "name": "Jake Browning",
+        "position": "QB",
+        "number": 6,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3886812.png",
+        "status": "Active",
+        "college": "Washington",
+        "experience": "4 yrs exp",
+        "statsHighlight": "QB #6 • Washington • 4 yrs exp"
       },
       {
         "id": "p-lac-4383351",
@@ -25337,7 +25215,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "East Carolina",
         "experience": "4 yrs exp",
-        "statsHighlight": "49 CAR, 182 YDS"
+        "statsHighlight": "RB #34 • East Carolina • 4 yrs exp"
       },
       {
         "id": "p-lac-4430968",
@@ -25346,10 +25224,34 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 28,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430968.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Troy",
         "experience": "3 yrs exp",
-        "statsHighlight": "RB #28 • Troy • 3 yrs exp"
+        "statsHighlight": "50 CAR, 217 YDS, 1 TD"
+      },
+      {
+        "id": "p-lac-4722893",
+        "name": "Jaleel McLaughlin",
+        "position": "RB",
+        "number": 0,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4722893.png",
+        "status": "Active",
+        "college": "Youngstown State",
+        "experience": "Active Roster",
+        "statsHighlight": "RB #0 • Youngstown State • Active Roster"
+      },
+      {
+        "id": "p-lac-4878878",
+        "name": "Amar Johnson",
+        "position": "RB",
+        "number": 35,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4878878.png",
+        "status": "Active",
+        "college": "South Dakota State",
+        "experience": "1 yr exp",
+        "statsHighlight": "RB #35 • South Dakota State • 1 yr exp"
       },
       {
         "id": "p-lac-4362477",
@@ -25358,7 +25260,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 12,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362477.png",
-        "status": "Active",
+        "status": "Out",
         "college": "TCU",
         "experience": "4 yrs exp",
         "statsHighlight": "WR #12 • TCU • 4 yrs exp"
@@ -25382,22 +25284,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 89,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685553.png",
-        "status": "Doubtful",
+        "status": "IR",
         "college": "Mississippi State",
         "experience": "Rookie",
         "statsHighlight": "WR #89 • Mississippi State • Rookie"
       },
       {
-        "id": "p-lac-4426535",
-        "name": "Theo Wease Jr.",
-        "position": "WR",
-        "number": 82,
+        "id": "p-lac-4241263",
+        "name": "Charlie Kolar",
+        "position": "TE",
+        "number": 88,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426535.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241263.png",
         "status": "Active",
-        "college": "Missouri",
-        "experience": "1 yr exp",
-        "statsHighlight": "WR #82 • Missouri • 1 yr exp"
+        "college": "Iowa State",
+        "experience": "5 yrs exp",
+        "statsHighlight": "TE #88 • Iowa State • 5 yrs exp"
       },
       {
         "id": "p-lac-4595342",
@@ -25410,18 +25312,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Syracuse",
         "experience": "2 yrs exp",
         "statsHighlight": "TE #86 • Syracuse • 2 yrs exp"
-      },
-      {
-        "id": "p-lac-3914151",
-        "name": "Josiah Deguara",
-        "position": "TE",
-        "number": 0,
-        "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3914151.png",
-        "status": "Active",
-        "college": "Cincinnati",
-        "experience": "6 yrs exp",
-        "statsHighlight": "TE #0 • Cincinnati • 6 yrs exp"
       },
       {
         "id": "p-lac-4429811",
@@ -25472,6 +25362,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #94 • Alabama • 10 yrs exp"
       },
       {
+        "id": "p-lac-4038946",
+        "name": "Troy Dye",
+        "position": "LB",
+        "number": 43,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4038946.png",
+        "status": "Active",
+        "college": "Oregon",
+        "experience": "7 yrs exp",
+        "statsHighlight": "LB #43 • Oregon • 7 yrs exp"
+      },
+      {
         "id": "p-lac-4429190",
         "name": "Akheem Mesidor",
         "position": "LB",
@@ -25496,6 +25398,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #6 • Miami • 12 yrs exp"
       },
       {
+        "id": "p-lac-2576702",
+        "name": "Bud Dupree",
+        "position": "LB",
+        "number": 48,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2576702.png",
+        "status": "Out",
+        "college": "Kentucky",
+        "experience": "12 yrs exp",
+        "statsHighlight": "LB #48 • Kentucky • 12 yrs exp"
+      },
+      {
         "id": "p-lac-4431467",
         "name": "Marlowe Wax",
         "position": "LB",
@@ -25508,28 +25422,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #58 • Syracuse • 2 yrs exp"
       },
       {
-        "id": "p-lac-2576702",
-        "name": "Bud Dupree",
+        "id": "p-lac-4577333",
+        "name": "Andre Carter II",
         "position": "LB",
-        "number": 48,
+        "number": 51,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2576702.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4577333.png",
         "status": "Active",
-        "college": "Kentucky",
-        "experience": "12 yrs exp",
-        "statsHighlight": "LB #48 • Kentucky • 12 yrs exp"
-      },
-      {
-        "id": "p-lac-4038946",
-        "name": "Troy Dye",
-        "position": "LB",
-        "number": 43,
-        "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4038946.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "7 yrs exp",
-        "statsHighlight": "LB #43 • Oregon • 7 yrs exp"
+        "college": "Army",
+        "experience": "3 yrs exp",
+        "statsHighlight": "LB #51 • Army • 3 yrs exp"
       },
       {
         "id": "p-lac-4911489",
@@ -25544,28 +25446,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #50 • Ferris State • 4 yrs exp"
       },
       {
-        "id": "p-lac-4690171",
-        "name": "Deane Leonard",
+        "id": "p-lac-4427695",
+        "name": "Kyu Blu Kelly",
         "position": "CB",
-        "number": 33,
+        "number": 38,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4690171.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427695.png",
         "status": "Active",
-        "college": "Ole Miss",
-        "experience": "5 yrs exp",
-        "statsHighlight": "CB #33 • Ole Miss • 5 yrs exp"
+        "college": "Stanford",
+        "experience": "2 yrs exp",
+        "statsHighlight": "CB #38 • Stanford • 2 yrs exp"
       },
       {
-        "id": "p-lac-4838693",
-        "name": "Rodney Shelley",
+        "id": "p-lac-5082331",
+        "name": "Avery Smith",
         "position": "CB",
-        "number": 24,
+        "number": 36,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4838693.png",
-        "status": "Out",
-        "college": "Georgia Tech",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5082331.png",
+        "status": "Active",
+        "college": "Toledo",
         "experience": "Rookie",
-        "statsHighlight": "CB #24 • Georgia Tech • Rookie"
+        "statsHighlight": "CB #36 • Toledo • Rookie"
       },
       {
         "id": "p-lac-4574105",
@@ -25578,6 +25480,54 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Villanova",
         "experience": "1 yr exp",
         "statsHighlight": "CB #37 • Villanova • 1 yr exp"
+      },
+      {
+        "id": "p-lac-4838693",
+        "name": "Rodney Shelley",
+        "position": "CB",
+        "number": 24,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4838693.png",
+        "status": "IR",
+        "college": "Georgia Tech",
+        "experience": "Rookie",
+        "statsHighlight": "CB #24 • Georgia Tech • Rookie"
+      },
+      {
+        "id": "p-lac-4690171",
+        "name": "Deane Leonard",
+        "position": "CB",
+        "number": 33,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4690171.png",
+        "status": "IR",
+        "college": "Ole Miss",
+        "experience": "5 yrs exp",
+        "statsHighlight": "CB #33 • Ole Miss • 5 yrs exp"
+      },
+      {
+        "id": "p-lac-4372017",
+        "name": "Jalyn Armour-Davis",
+        "position": "CB",
+        "number": 36,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372017.png",
+        "status": "Active",
+        "college": "Alabama",
+        "experience": "4 yrs exp",
+        "statsHighlight": "CB #36 • Alabama • 4 yrs exp"
+      },
+      {
+        "id": "p-lac-4429018",
+        "name": "RJ Mickens",
+        "position": "S",
+        "number": 27,
+        "teamId": "lac",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429018.png",
+        "status": "Active",
+        "college": "Clemson",
+        "experience": "2 yrs exp",
+        "statsHighlight": "S #27 • Clemson • 2 yrs exp"
       },
       {
         "id": "p-lac-4950551",
@@ -25598,22 +25548,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 32,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360745.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Stanford",
         "experience": "2 yrs exp",
         "statsHighlight": "S #32 • Stanford • 2 yrs exp"
       },
       {
-        "id": "p-lac-4429018",
-        "name": "RJ Mickens",
-        "position": "S",
-        "number": 27,
+        "id": "p-lac-4876658",
+        "name": "Travis Burke",
+        "position": "OT",
+        "number": 77,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429018.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876658.png",
         "status": "Active",
-        "college": "Clemson",
-        "experience": "2 yrs exp",
-        "statsHighlight": "S #27 • Clemson • 2 yrs exp"
+        "college": "Memphis",
+        "experience": "Rookie",
+        "statsHighlight": "OT #77 • Memphis • Rookie"
       },
       {
         "id": "p-lac-4242283",
@@ -25628,18 +25578,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #70 • Northwestern • 6 yrs exp"
       },
       {
-        "id": "p-lac-4411189",
-        "name": "Trey Pipkins III",
-        "position": "OT",
-        "number": 79,
-        "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4411189.png",
-        "status": "IR",
-        "college": "Sioux Falls",
-        "experience": "8 yrs exp",
-        "statsHighlight": "OT #79 • Sioux Falls • 8 yrs exp"
-      },
-      {
         "id": "p-lac-5084965",
         "name": "Isaiah World",
         "position": "OT",
@@ -25652,16 +25590,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #67 • Oregon • Rookie"
       },
       {
-        "id": "p-lac-4040842",
-        "name": "Kayode Awosika",
+        "id": "p-lac-4051001",
+        "name": "Cole Strange",
         "position": "G",
-        "number": 74,
+        "number": 69,
         "teamId": "lac",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4040842.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4051001.png",
         "status": "Active",
-        "college": "Buffalo",
+        "college": "Chattanooga",
         "experience": "5 yrs exp",
-        "statsHighlight": "G #74 • Buffalo • 5 yrs exp"
+        "statsHighlight": "G #69 • Chattanooga • 5 yrs exp"
       },
       {
         "id": "p-lac-5082660",
@@ -25750,24 +25688,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
     "stadium": "SoFi Stadium",
     "record": {
-      "wins": 6,
-      "losses": 4,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "rankInDivision": "Active in NFC West",
     "nextGame": {
-      "week": 12,
-      "opponent": "Green Bay Packers",
-      "opponentAbbr": "GB",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-      "isHome": true,
-      "date": "Wed, Nov 25",
-      "time": "5:00 PM",
-      "network": "Netflix",
-      "broadcastNetwork": "Netflix",
+      "week": 14,
+      "opponent": "San Francisco 49ers",
+      "opponentAbbr": "SF",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
+      "time": "1:25 PM",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "LAR Live Line",
-      "stadium": "SoFi Stadium",
-      "venue": "SoFi Stadium",
+      "stadium": "Levi's Stadium",
+      "venue": "Levi's Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -25908,10 +25846,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Green Bay Packers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
         "isHome": true,
-        "timeOrScore": "5:00 PM",
+        "timeOrScore": "26-13",
         "tvNetwork": "Netflix",
         "broadcastNetwork": "Netflix",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -25920,10 +25859,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Kansas City Chiefs",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
         "isHome": true,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "10-17",
         "tvNetwork": "Prime Video",
         "broadcastNetwork": "Prime Video",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -25988,43 +25928,82 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "lar-inj-4362474",
-        "playerName": "Steve Avila",
-        "position": "G",
-        "teamId": "lar",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Steve Avila (G) is listed as Out (Undisclosed).",
-        "practiceStatus": "Steve Avila (G) is listed as Out (Undisclosed)."
-      },
-      {
         "id": "lar-inj-3052180",
         "playerName": "Coleman Shelton",
         "position": "C",
         "teamId": "lar",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Coleman Shelton (C) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "Coleman Shelton (C) is listed as Doubtful (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Coleman Shelton (C) is listed as Out (Undisclosed).",
+        "practiceStatus": "Coleman Shelton (C) is listed as Out (Undisclosed)."
       },
       {
-        "id": "lar-inj-2575907",
-        "playerName": "Joe Cardona",
-        "position": "LS",
+        "id": "lar-inj-12483",
+        "playerName": "Matthew Stafford",
+        "position": "QB",
+        "teamId": "lar",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 4",
+        "updatedAt": "Dec 4",
+        "details": "Matthew Stafford (QB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Matthew Stafford (QB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "lar-inj-4430737",
+        "playerName": "Kyren Williams",
+        "position": "RB",
+        "teamId": "lar",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Kyren Williams (RB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Kyren Williams (RB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "lar-inj-3122132",
+        "playerName": "Myles Garrett",
+        "position": "DE",
+        "teamId": "lar",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Myles Garrett (DE) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Myles Garrett (DE) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "lar-inj-4428550",
+        "playerName": "Omar Speights",
+        "position": "LB",
+        "teamId": "lar",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Doubtful",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Omar Speights (LB) is listed as Doubtful (Undisclosed).",
+        "practiceStatus": "Omar Speights (LB) is listed as Doubtful (Undisclosed)."
+      },
+      {
+        "id": "lar-inj-5125875",
+        "playerName": "Ethan Evans",
+        "position": "P",
         "teamId": "lar",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Joe Cardona (LS) is listed as Out (Undisclosed).",
-        "practiceStatus": "Joe Cardona (LS) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Ethan Evans (P) is listed as Out (Undisclosed).",
+        "practiceStatus": "Ethan Evans (P) is listed as Out (Undisclosed)."
       },
       {
         "id": "lar-inj-16800",
@@ -26034,10 +26013,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Davante Adams (WR) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Davante Adams (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "lar-inj-4426553",
+        "playerName": "Davis Allen",
+        "position": "TE",
+        "teamId": "lar",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 28",
+        "updatedAt": "Nov 28",
+        "details": "Davis Allen (TE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Davis Allen (TE) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "lar-inj-4877717",
@@ -26066,19 +26058,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Dean Connors (RB) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "lar-inj-4360859",
-        "playerName": "Justin Dedich",
-        "position": "G",
-        "teamId": "lar",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 31",
-        "updatedAt": "Aug 31",
-        "details": "Justin Dedich (G) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Justin Dedich (G) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "lar-inj-4570037",
         "playerName": "Terrance Ferguson",
         "position": "TE",
@@ -26086,8 +26065,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Nov 23",
+        "updatedAt": "Nov 23",
         "details": "Terrance Ferguson (TE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Terrance Ferguson (TE) is listed as Injured Reserve (Undisclosed)."
       },
@@ -26142,45 +26121,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Sep 5",
         "details": "Zech McPhearson (CB) is listed as Questionable (Undisclosed).",
         "practiceStatus": "Zech McPhearson (CB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "lar-inj-4426515",
-        "playerName": "Puka Nacua",
-        "position": "WR",
-        "teamId": "lar",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Puka Nacua (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Puka Nacua (WR) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "lar-inj-4695022",
-        "playerName": "Daniel Rickert",
-        "position": "DE",
-        "teamId": "lar",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 25",
-        "updatedAt": "Aug 25",
-        "details": "Daniel Rickert (DE) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Daniel Rickert (DE) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "lar-inj-4038843",
-        "playerName": "Keir Thomas II",
-        "position": "LB",
-        "teamId": "lar",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Oct 22",
-        "updatedAt": "Oct 22",
-        "details": "Keir Thomas II (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Keir Thomas II (LB) is listed as Questionable (Undisclosed)."
       }
     ],
     "highlights": [
@@ -26203,10 +26143,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 9,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Georgia",
         "experience": "18 yrs exp",
-        "statsHighlight": "248/372, 2623 YDS, 19 TD, 10 INT"
+        "statsHighlight": "278/417, 2889 YDS, 20 TD, 11 INT"
       },
       {
         "id": "p-lar-4430737",
@@ -26215,10 +26155,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 23,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Notre Dame",
         "experience": "5 yrs exp",
-        "statsHighlight": "139 CAR, 616 YDS, 6 TD"
+        "statsHighlight": "155 CAR, 676 YDS, 7 TD"
       },
       {
         "id": "p-lar-4360797",
@@ -26266,7 +26206,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Western Kentucky",
         "experience": "11 yrs exp",
-        "statsHighlight": "31 REC, 304 YDS, 2 TD"
+        "statsHighlight": "34 REC, 351 YDS, 2 TD"
       },
       {
         "id": "p-lar-4362245",
@@ -26287,7 +26227,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 95,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3122132.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Texas A&M",
         "experience": "10 yrs exp",
         "statsHighlight": "Starter • DE #95 • Texas A&M • 10 yrs exp"
@@ -26303,6 +26243,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Washington",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #22 • Washington • 5 yrs exp"
+      },
+      {
+        "id": "p-lar-4429096",
+        "name": "Blake Corum",
+        "position": "RB",
+        "number": 24,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
+        "status": "Active",
+        "college": "Michigan",
+        "experience": "3 yrs exp",
+        "statsHighlight": "154 CAR, 838 YDS, 6 TD"
       },
       {
         "id": "p-lar-4605951",
@@ -26327,6 +26279,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Pittsburgh",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • WR #4 • Pittsburgh • 2 yrs exp"
+      },
+      {
+        "id": "p-lar-4386544",
+        "name": "Xavier Smith",
+        "position": "WR",
+        "number": 14,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4386544.png",
+        "status": "Active",
+        "college": "Florida A&M",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • WR #14 • Florida A&M • 3 yrs exp"
+      },
+      {
+        "id": "p-lar-4250621",
+        "name": "Kobie Turner",
+        "position": "DE",
+        "number": 91,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4250621.png",
+        "status": "Active",
+        "college": "Wake Forest",
+        "experience": "4 yrs exp",
+        "statsHighlight": "Starter • DE #91 • Wake Forest • 4 yrs exp"
       },
       {
         "id": "p-lar-16716",
@@ -26371,7 +26347,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 48,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428550.png",
-        "status": "Active",
+        "status": "Doubtful",
         "college": "LSU",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • LB #48 • LSU • 3 yrs exp"
@@ -26461,6 +26437,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • OT #71 • Georgia • 4 yrs exp"
       },
       {
+        "id": "p-lar-4362474",
+        "name": "Steve Avila",
+        "position": "G",
+        "number": 73,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362474.png",
+        "status": "Active",
+        "college": "TCU",
+        "experience": "4 yrs exp",
+        "statsHighlight": "Starter • G #73 • TCU • 4 yrs exp"
+      },
+      {
         "id": "p-lar-3917599",
         "name": "Kevin Dotson",
         "position": "G",
@@ -26473,28 +26461,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • G #69 • Louisiana • 7 yrs exp"
       },
       {
-        "id": "p-lar-3912189",
-        "name": "Bill Murray",
-        "position": "G",
-        "number": 66,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3912189.png",
-        "status": "Active",
-        "college": "William & Mary",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • G #66 • William & Mary • 2 yrs exp"
-      },
-      {
-        "id": "p-lar-4567175",
-        "name": "Beaux Limmer",
+        "id": "p-lar-3052180",
+        "name": "Coleman Shelton",
         "position": "C",
-        "number": 50,
+        "number": 65,
         "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567175.png",
-        "status": "Active",
-        "college": "Arkansas",
-        "experience": "3 yrs exp",
-        "statsHighlight": "Starter • C #50 • Arkansas • 3 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3052180.png",
+        "status": "Out",
+        "college": "Washington",
+        "experience": "8 yrs exp",
+        "statsHighlight": "Starter • C #65 • Washington • 8 yrs exp"
       },
       {
         "id": "p-lar-16339",
@@ -26515,7 +26491,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 42,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5125875.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Wingate",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • P #42 • Wingate • 4 yrs exp"
@@ -26527,7 +26503,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 49,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2575907.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Navy",
         "experience": "12 yrs exp",
         "statsHighlight": "Starter • LS #49 • Navy • 12 yrs exp"
@@ -26569,18 +26545,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "QB #2 • Texas • Rookie"
       },
       {
-        "id": "p-lar-4429096",
-        "name": "Blake Corum",
-        "position": "RB",
-        "number": 24,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
-        "status": "Active",
-        "college": "Michigan",
-        "experience": "3 yrs exp",
-        "statsHighlight": "103 CAR, 547 YDS, 5 TD"
-      },
-      {
         "id": "p-lar-4243003",
         "name": "Ronnie Rivers",
         "position": "RB",
@@ -26605,16 +26569,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #33 • Houston • Rookie"
       },
       {
-        "id": "p-lar-4386544",
-        "name": "Xavier Smith",
+        "id": "p-lar-4431342",
+        "name": "Brennan Presley",
         "position": "WR",
-        "number": 14,
+        "number": 81,
         "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4386544.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431342.png",
         "status": "Active",
-        "college": "Florida A&M",
-        "experience": "3 yrs exp",
-        "statsHighlight": "WR #14 • Florida A&M • 3 yrs exp"
+        "college": "Oklahoma State",
+        "experience": "1 yr exp",
+        "statsHighlight": "WR #81 • Oklahoma State • 1 yr exp"
       },
       {
         "id": "p-lar-4569382",
@@ -26641,18 +26605,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #84 • Stanford • 7 yrs exp"
       },
       {
-        "id": "p-lar-4426553",
-        "name": "Davis Allen",
-        "position": "TE",
-        "number": 87,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426553.png",
-        "status": "Active",
-        "college": "Clemson",
-        "experience": "4 yrs exp",
-        "statsHighlight": "TE #87 • Clemson • 4 yrs exp"
-      },
-      {
         "id": "p-lar-4833029",
         "name": "Max Klare",
         "position": "TE",
@@ -26663,6 +26615,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Ohio State",
         "experience": "Rookie",
         "statsHighlight": "TE #86 • Ohio State • Rookie"
+      },
+      {
+        "id": "p-lar-4034862",
+        "name": "Jack Stoll",
+        "position": "TE",
+        "number": 43,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4034862.png",
+        "status": "Active",
+        "college": "Nebraska",
+        "experience": "6 yrs exp",
+        "statsHighlight": "TE #43 • Nebraska • 6 yrs exp"
+      },
+      {
+        "id": "p-lar-4426553",
+        "name": "Davis Allen",
+        "position": "TE",
+        "number": 87,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426553.png",
+        "status": "IR",
+        "college": "Clemson",
+        "experience": "4 yrs exp",
+        "statsHighlight": "TE #87 • Clemson • 4 yrs exp"
       },
       {
         "id": "p-lar-4570037",
@@ -26713,18 +26689,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #52 • NC State • 7 yrs exp"
       },
       {
-        "id": "p-lar-4250621",
-        "name": "Kobie Turner",
-        "position": "DE",
-        "number": 91,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4250621.png",
-        "status": "IR",
-        "college": "Wake Forest",
-        "experience": "4 yrs exp",
-        "statsHighlight": "DE #91 • Wake Forest • 4 yrs exp"
-      },
-      {
         "id": "p-lar-4695022",
         "name": "Daniel Rickert",
         "position": "DE",
@@ -26747,6 +26711,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas",
         "experience": "9 yrs exp",
         "statsHighlight": "DT #97 • Texas • 9 yrs exp"
+      },
+      {
+        "id": "p-lar-4430919",
+        "name": "Wesley Bailey",
+        "position": "LB",
+        "number": 47,
+        "teamId": "lar",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430919.png",
+        "status": "Active",
+        "college": "Louisville",
+        "experience": "Rookie",
+        "statsHighlight": "LB #47 • Louisville • Rookie"
       },
       {
         "id": "p-lar-4693848",
@@ -26785,30 +26761,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #44 • Houston • 6 yrs exp"
       },
       {
-        "id": "p-lar-4430919",
-        "name": "Wesley Bailey",
-        "position": "LB",
-        "number": 47,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430919.png",
-        "status": "Active",
-        "college": "Louisville",
-        "experience": "Rookie",
-        "statsHighlight": "LB #47 • Louisville • Rookie"
-      },
-      {
-        "id": "p-lar-4877357",
-        "name": "Eddie Walls III",
-        "position": "LB",
-        "number": 51,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4877357.png",
-        "status": "IR",
-        "college": "Houston",
-        "experience": "Rookie",
-        "statsHighlight": "LB #51 • Houston • Rookie"
-      },
-      {
         "id": "p-lar-4598574",
         "name": "Darryl Peterson III",
         "position": "LB",
@@ -26821,16 +26773,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #59 • Wisconsin • Rookie"
       },
       {
-        "id": "p-lar-2510863",
-        "name": "Eric Kendricks",
+        "id": "p-lar-4877357",
+        "name": "Eddie Walls III",
         "position": "LB",
-        "number": 0,
+        "number": 51,
         "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2510863.png",
-        "status": "Active",
-        "college": "UCLA",
-        "experience": "11 yrs exp",
-        "statsHighlight": "LB #0 • UCLA • 11 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4877357.png",
+        "status": "IR",
+        "college": "Houston",
+        "experience": "Rookie",
+        "statsHighlight": "LB #51 • Houston • Rookie"
       },
       {
         "id": "p-lar-4038843",
@@ -26879,18 +26831,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Washington State",
         "experience": "5 yrs exp",
         "statsHighlight": "CB #35 • Washington State • 5 yrs exp"
-      },
-      {
-        "id": "p-lar-4567480",
-        "name": "Damarion Williams",
-        "position": "CB",
-        "number": 26,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567480.png",
-        "status": "Active",
-        "college": "Houston",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #26 • Houston • 3 yrs exp"
       },
       {
         "id": "p-lar-4045161",
@@ -26959,34 +26899,34 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 67,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360859.png",
-        "status": "IR",
+        "status": "Active",
         "college": "USC",
         "experience": "3 yrs exp",
         "statsHighlight": "G #67 • USC • 3 yrs exp"
       },
       {
-        "id": "p-lar-4362474",
-        "name": "Steve Avila",
+        "id": "p-lar-3912189",
+        "name": "Bill Murray",
         "position": "G",
-        "number": 73,
+        "number": 66,
         "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362474.png",
-        "status": "Out",
-        "college": "TCU",
-        "experience": "4 yrs exp",
-        "statsHighlight": "G #73 • TCU • 4 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3912189.png",
+        "status": "IR",
+        "college": "William & Mary",
+        "experience": "2 yrs exp",
+        "statsHighlight": "G #66 • William & Mary • 2 yrs exp"
       },
       {
-        "id": "p-lar-3052180",
-        "name": "Coleman Shelton",
+        "id": "p-lar-4567175",
+        "name": "Beaux Limmer",
         "position": "C",
-        "number": 65,
+        "number": 50,
         "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3052180.png",
-        "status": "Doubtful",
-        "college": "Washington",
-        "experience": "8 yrs exp",
-        "statsHighlight": "C #65 • Washington • 8 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567175.png",
+        "status": "Active",
+        "college": "Arkansas",
+        "experience": "3 yrs exp",
+        "statsHighlight": "C #50 • Arkansas • 3 yrs exp"
       },
       {
         "id": "p-lar-4430155",
@@ -27023,18 +26963,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Notre Dame",
         "experience": "4 yrs exp",
         "statsHighlight": "PK #19 • Notre Dame • 4 yrs exp"
-      },
-      {
-        "id": "p-lar-14676",
-        "name": "Jake McQuaide",
-        "position": "LS",
-        "number": 44,
-        "teamId": "lar",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/14676.png",
-        "status": "Active",
-        "college": "Ohio State",
-        "experience": "15 yrs exp",
-        "statsHighlight": "LS #44 • Ohio State • 15 yrs exp"
       }
     ]
   },
@@ -27052,23 +26980,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "Lucas Oil Stadium",
     "record": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "rankInDivision": "Active in AFC South",
     "nextGame": {
-      "week": 12,
-      "opponent": "New York Giants",
-      "opponentAbbr": "NYG",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "isHome": true,
-      "date": "Sun, Nov 29",
+      "week": 14,
+      "opponent": "Philadelphia Eagles",
+      "opponentAbbr": "PHI",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "Fox",
       "broadcastNetwork": "Fox",
       "spread": "IND Live Line",
-      "stadium": "Lucas Oil Stadium",
-      "venue": "Lucas Oil Stadium",
+      "stadium": "Lincoln Financial Field",
+      "venue": "Lincoln Financial Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -27222,10 +27150,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New York Giants",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "30-34",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -27290,19 +27219,6 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "ind-inj-4683423",
-        "playerName": "Riley Leonard",
-        "position": "QB",
-        "teamId": "ind",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Riley Leonard (QB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Riley Leonard (QB) is listed as Out (Undisclosed)."
-      },
-      {
         "id": "ind-inj-4362523",
         "playerName": "Will Mallory",
         "position": "TE",
@@ -27310,8 +27226,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Will Mallory (TE) is listed as Out (Undisclosed).",
         "practiceStatus": "Will Mallory (TE) is listed as Out (Undisclosed)."
       },
@@ -27322,24 +27238,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "ind",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Seth McGowan (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Seth McGowan (RB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "ind-inj-4362580",
-        "playerName": "Bernhard Raimann",
-        "position": "OT",
-        "teamId": "ind",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Bernhard Raimann (OT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Bernhard Raimann (OT) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "Seth McGowan (RB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Seth McGowan (RB) is listed as Out (Undisclosed)."
       },
       {
         "id": "ind-inj-4892240",
@@ -27349,23 +27252,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Jalen Travis (OT) is listed as Out (Undisclosed).",
         "practiceStatus": "Jalen Travis (OT) is listed as Out (Undisclosed)."
       },
       {
-        "id": "ind-inj-4427250",
-        "playerName": "Sauce Gardner",
-        "position": "CB",
+        "id": "ind-inj-3843843",
+        "playerName": "Arden Key",
+        "position": "DE",
         "teamId": "ind",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Sauce Gardner (CB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Sauce Gardner (CB) is listed as Out (Undisclosed)."
+        "status": "Questionable",
+        "lastUpdated": "Nov 29",
+        "updatedAt": "Nov 29",
+        "details": "Arden Key (DE) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Arden Key (DE) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "ind-inj-3863182",
@@ -27375,8 +27278,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Jerry Tillery (DT) is listed as Out (Undisclosed).",
         "practiceStatus": "Jerry Tillery (DT) is listed as Out (Undisclosed)."
       },
@@ -27388,8 +27291,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Charvarius Ward (CB) is listed as Out (Undisclosed).",
         "practiceStatus": "Charvarius Ward (CB) is listed as Out (Undisclosed)."
       },
@@ -27433,6 +27336,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Micheal Clemons (DE) is listed as Injured Reserve (Undisclosed)."
       },
       {
+        "id": "ind-inj-4685324",
+        "playerName": "Caden Curry",
+        "position": "LB",
+        "teamId": "ind",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 25",
+        "updatedAt": "Nov 25",
+        "details": "Caden Curry (LB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Caden Curry (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
         "id": "ind-inj-3917142",
         "playerName": "Akeem Davis-Gaither",
         "position": "LB",
@@ -27444,19 +27360,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Nov 14",
         "details": "Akeem Davis-Gaither (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Akeem Davis-Gaither (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "ind-inj-4036275",
-        "playerName": "Sean McKeon",
-        "position": "TE",
-        "teamId": "ind",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Sep 8",
-        "updatedAt": "Sep 8",
-        "details": "Sean McKeon (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Sean McKeon (TE) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "ind-inj-4569607",
@@ -27483,6 +27386,32 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 31",
         "details": "D.J. Montgomery (WR) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "D.J. Montgomery (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "ind-inj-4360078",
+        "playerName": "Alec Pierce",
+        "position": "WR",
+        "teamId": "ind",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Alec Pierce (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Alec Pierce (WR) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "ind-inj-4702120",
+        "playerName": "Carson Towt",
+        "position": "TE",
+        "teamId": "ind",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Sep 8",
+        "updatedAt": "Sep 8",
+        "details": "Carson Towt (TE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Carson Towt (TE) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -27508,7 +27437,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Florida",
         "experience": "4 yrs exp",
-        "statsHighlight": "2/4, 8 YDS"
+        "statsHighlight": "16/29, 206 YDS, 1 INT"
       },
       {
         "id": "p-ind-4242335",
@@ -27520,7 +27449,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Wisconsin",
         "experience": "7 yrs exp",
-        "statsHighlight": "188 CAR, 760 YDS, 8 TD"
+        "statsHighlight": "209 CAR, 893 YDS, 10 TD"
       },
       {
         "id": "p-ind-4360078",
@@ -27544,7 +27473,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Penn State",
         "experience": "2 yrs exp",
-        "statsHighlight": "41 REC, 298 YDS, 2 TD"
+        "statsHighlight": "47 REC, 361 YDS, 2 TD"
       },
       {
         "id": "p-ind-4427250",
@@ -27553,7 +27482,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 1,
         "teamId": "ind",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427250.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Cincinnati",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #1 • Cincinnati • 5 yrs exp"
@@ -27601,7 +27530,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 98,
         "teamId": "ind",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3843843.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "LSU",
         "experience": "9 yrs exp",
         "statsHighlight": "Starter • DE #98 • LSU • 9 yrs exp"
@@ -27643,6 +27572,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • DT #90 • Albany State • 10 yrs exp"
       },
       {
+        "id": "p-ind-4374171",
+        "name": "Austin Ajiake",
+        "position": "LB",
+        "number": 58,
+        "teamId": "ind",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4374171.png",
+        "status": "Active",
+        "college": "UNLV",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • LB #58 • UNLV • 2 yrs exp"
+      },
+      {
         "id": "p-ind-4870598",
         "name": "CJ Allen",
         "position": "LB",
@@ -27665,18 +27606,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Oregon",
         "experience": "Rookie",
         "statsHighlight": "Starter • LB #50 • Oregon • Rookie"
-      },
-      {
-        "id": "p-ind-4692638",
-        "name": "Tahj Chambers",
-        "position": "LB",
-        "number": 44,
-        "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4692638.png",
-        "status": "Active",
-        "college": "Ole Miss",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • LB #44 • Ole Miss • Rookie"
       },
       {
         "id": "p-ind-4682909",
@@ -27733,7 +27662,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 79,
         "teamId": "ind",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362580.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Central Michigan",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • OT #79 • Central Michigan • 5 yrs exp"
@@ -27829,10 +27758,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 15,
         "teamId": "ind",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683423.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Notre Dame",
         "experience": "2 yrs exp",
         "statsHighlight": "QB #15 • Notre Dame • 2 yrs exp"
+      },
+      {
+        "id": "p-ind-4039034",
+        "name": "Shane Buechele",
+        "position": "QB",
+        "number": 4,
+        "teamId": "ind",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039034.png",
+        "status": "Active",
+        "college": "SMU",
+        "experience": "4 yrs exp",
+        "statsHighlight": "QB #4 • SMU • 4 yrs exp"
       },
       {
         "id": "p-ind-4686468",
@@ -27841,7 +27782,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 20,
         "teamId": "ind",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4686468.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Kentucky",
         "experience": "Rookie",
         "statsHighlight": "58 CAR, 292 YDS, 2 TD"
@@ -27857,6 +27798,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Kansas State",
         "experience": "2 yrs exp",
         "statsHighlight": "RB #21 • Kansas State • 2 yrs exp"
+      },
+      {
+        "id": "p-ind-5153650",
+        "name": "Davon Booth",
+        "position": "RB",
+        "number": 36,
+        "teamId": "ind",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5153650.png",
+        "status": "Active",
+        "college": "Mississippi State",
+        "experience": "Rookie",
+        "statsHighlight": "RB #36 • Mississippi State • Rookie"
       },
       {
         "id": "p-ind-4061956",
@@ -27967,16 +27920,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #45 • Notre Dame • Rookie"
       },
       {
-        "id": "p-ind-4036275",
-        "name": "Sean McKeon",
-        "position": "TE",
-        "number": 49,
+        "id": "p-ind-3051911",
+        "name": "Carl Lawson",
+        "position": "DE",
+        "number": 96,
         "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4036275.png",
-        "status": "Questionable",
-        "college": "Michigan",
-        "experience": "5 yrs exp",
-        "statsHighlight": "TE #49 • Michigan • 5 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051911.png",
+        "status": "Active",
+        "college": "Auburn",
+        "experience": "9 yrs exp",
+        "statsHighlight": "DE #96 • Auburn • 9 yrs exp"
       },
       {
         "id": "p-ind-4566154",
@@ -28039,28 +27992,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #74 • Penn State • 7 yrs exp"
       },
       {
-        "id": "p-ind-4374171",
-        "name": "Austin Ajiake",
+        "id": "p-ind-4692638",
+        "name": "Tahj Chambers",
         "position": "LB",
-        "number": 58,
+        "number": 44,
         "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4374171.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4692638.png",
         "status": "Active",
-        "college": "UNLV",
-        "experience": "2 yrs exp",
-        "statsHighlight": "LB #58 • UNLV • 2 yrs exp"
-      },
-      {
-        "id": "p-ind-4685324",
-        "name": "Caden Curry",
-        "position": "LB",
-        "number": 55,
-        "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685324.png",
-        "status": "Active",
-        "college": "Ohio State",
+        "college": "Ole Miss",
         "experience": "Rookie",
-        "statsHighlight": "LB #55 • Ohio State • Rookie"
+        "statsHighlight": "LB #44 • Ole Miss • Rookie"
       },
       {
         "id": "p-ind-4587724",
@@ -28075,16 +28016,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #47 • LSU • Rookie"
       },
       {
-        "id": "p-ind-3917142",
-        "name": "Akeem Davis-Gaither",
+        "id": "p-ind-4601021",
+        "name": "Jaylon Carlies",
         "position": "LB",
-        "number": 51,
+        "number": 57,
         "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917142.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4601021.png",
         "status": "IR",
-        "college": "App State",
-        "experience": "7 yrs exp",
-        "statsHighlight": "LB #51 • App State • 7 yrs exp"
+        "college": "Missouri",
+        "experience": "3 yrs exp",
+        "statsHighlight": "LB #57 • Missouri • 3 yrs exp"
       },
       {
         "id": "p-ind-4708238",
@@ -28099,16 +28040,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #52 • Florida • Rookie"
       },
       {
-        "id": "p-ind-4601021",
-        "name": "Jaylon Carlies",
+        "id": "p-ind-3917142",
+        "name": "Akeem Davis-Gaither",
         "position": "LB",
-        "number": 57,
+        "number": 51,
         "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4601021.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917142.png",
         "status": "IR",
-        "college": "Missouri",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #57 • Missouri • 3 yrs exp"
+        "college": "App State",
+        "experience": "7 yrs exp",
+        "statsHighlight": "LB #51 • App State • 7 yrs exp"
+      },
+      {
+        "id": "p-ind-4685324",
+        "name": "Caden Curry",
+        "position": "LB",
+        "number": 55,
+        "teamId": "ind",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685324.png",
+        "status": "IR",
+        "college": "Ohio State",
+        "experience": "Rookie",
+        "statsHighlight": "LB #55 • Ohio State • Rookie"
       },
       {
         "id": "p-ind-4695991",
@@ -28135,16 +28088,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #34 • Ole Miss • Rookie"
       },
       {
-        "id": "p-ind-4685970",
-        "name": "Kenneth Harris",
+        "id": "p-ind-4361196",
+        "name": "Cam Taylor-Britt",
         "position": "CB",
-        "number": 33,
+        "number": 29,
         "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685970.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361196.png",
         "status": "Active",
-        "college": "Oklahoma State",
-        "experience": "Rookie",
-        "statsHighlight": "CB #33 • Oklahoma State • Rookie"
+        "college": "Nebraska",
+        "experience": "5 yrs exp",
+        "statsHighlight": "CB #29 • Nebraska • 5 yrs exp"
       },
       {
         "id": "p-ind-4569607",
@@ -28157,18 +28110,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Northwestern",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #43 • Northwestern • 4 yrs exp"
-      },
-      {
-        "id": "p-ind-4361196",
-        "name": "Cam Taylor-Britt",
-        "position": "CB",
-        "number": 29,
-        "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361196.png",
-        "status": "IR",
-        "college": "Nebraska",
-        "experience": "5 yrs exp",
-        "statsHighlight": "CB #29 • Nebraska • 5 yrs exp"
       },
       {
         "id": "p-ind-4331768",
@@ -28219,16 +28160,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #67 • Virginia Tech • 4 yrs exp"
       },
       {
-        "id": "p-ind-3895840",
-        "name": "Charlie Heck",
+        "id": "p-ind-4570577",
+        "name": "Wanya Morris",
         "position": "OT",
-        "number": 73,
+        "number": 69,
         "teamId": "ind",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3895840.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4570577.png",
         "status": "Active",
-        "college": "North Carolina",
-        "experience": "7 yrs exp",
-        "statsHighlight": "OT #73 • North Carolina • 7 yrs exp"
+        "college": "Oklahoma",
+        "experience": "4 yrs exp",
+        "statsHighlight": "OT #69 • Oklahoma • 4 yrs exp"
       },
       {
         "id": "p-ind-4370363",
@@ -28269,24 +28210,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
     "stadium": "State Farm Stadium",
     "record": {
-      "wins": 3,
-      "losses": 7,
+      "wins": 4,
+      "losses": 9,
       "ties": 0
     },
     "rankInDivision": "Active in NFC West",
     "nextGame": {
-      "week": 11,
-      "opponent": "Kansas City Chiefs",
-      "opponentAbbr": "KC",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-      "isHome": false,
-      "date": "Sun, Nov 22",
-      "time": "10:00 AM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "week": 15,
+      "opponent": "New York Jets",
+      "opponentAbbr": "NYJ",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+      "isHome": true,
+      "date": "Sun, Dec 20",
+      "time": "1:05 PM",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "ARI Live Line",
-      "stadium": "Arrowhead Stadium",
-      "venue": "Arrowhead Stadium",
+      "stadium": "State Farm Stadium",
+      "venue": "State Farm Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -28427,10 +28368,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Kansas City Chiefs",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "7-34",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -28439,10 +28381,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Washington Commanders",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "17-27",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -28451,10 +28394,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Philadelphia Eagles",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
         "isHome": true,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "39-38",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 15,
@@ -28513,11 +28457,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "ari",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Carson Beck (QB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Carson Beck (QB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Carson Beck (QB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Carson Beck (QB) is listed as Out (Undisclosed)."
       },
       {
         "id": "ari-inj-4692835",
@@ -28540,10 +28484,62 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
         "details": "Jon Gaines II (G) is listed as Out (Undisclosed).",
         "practiceStatus": "Jon Gaines II (G) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ari-inj-4427728",
+        "playerName": "Bam Knight",
+        "position": "RB",
+        "teamId": "ari",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Bam Knight (RB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Bam Knight (RB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ari-inj-4361272",
+        "playerName": "Eku Leota",
+        "position": "LB",
+        "teamId": "ari",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Eku Leota (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Eku Leota (LB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ari-inj-4698113",
+        "playerName": "Max Melton",
+        "position": "CB",
+        "teamId": "ari",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Max Melton (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Max Melton (CB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ari-inj-4429071",
+        "playerName": "Cody Simon",
+        "position": "LB",
+        "teamId": "ari",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Cody Simon (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Cody Simon (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "ari-inj-4429275",
@@ -28611,19 +28607,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Jordan Burch (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "ari-inj-4240619",
-        "playerName": "Zachary Carter",
-        "position": "DT",
-        "teamId": "ari",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 13",
-        "updatedAt": "Nov 13",
-        "details": "Zachary Carter (DT) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Zachary Carter (DT) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "ari-inj-3045147",
         "playerName": "James Conner",
         "position": "RB",
@@ -28661,45 +28644,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Oct 6",
         "details": "Paris Johnson Jr. (OT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Paris Johnson Jr. (OT) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "ari-inj-4870808",
-        "playerName": "Jeremiyah Love",
-        "position": "RB",
-        "teamId": "ari",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 3",
-        "updatedAt": "Nov 3",
-        "details": "Jeremiyah Love (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jeremiyah Love (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "ari-inj-4686338",
-        "playerName": "Josh Minkins",
-        "position": "S",
-        "teamId": "ari",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Sep 1",
-        "updatedAt": "Sep 1",
-        "details": "Josh Minkins (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Josh Minkins (S) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "ari-inj-4038524",
-        "playerName": "Gardner Minshew II",
-        "position": "QB",
-        "teamId": "ari",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Gardner Minshew II (QB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Gardner Minshew II (QB) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -28722,10 +28666,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 19,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430841.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Miami",
         "experience": "Rookie",
-        "statsHighlight": "11/18, 108 YDS, 2 INT"
+        "statsHighlight": "Starter • QB #19 • Miami • Rookie"
       },
       {
         "id": "p-ari-4038524",
@@ -28749,7 +28693,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "BYU",
         "experience": "5 yrs exp",
-        "statsHighlight": "94 CAR, 383 YDS, 2 TD"
+        "statsHighlight": "151 CAR, 630 YDS, 3 TD"
       },
       {
         "id": "p-ari-4429275",
@@ -28797,7 +28741,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Colorado State",
         "experience": "5 yrs exp",
-        "statsHighlight": "78 REC, 635 YDS, 5 TD"
+        "statsHighlight": "96 REC, 820 YDS, 7 TD"
       },
       {
         "id": "p-ari-3127287",
@@ -28810,18 +28754,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Washington",
         "experience": "10 yrs exp",
         "statsHighlight": "Starter • S #3 • Washington • 10 yrs exp"
-      },
-      {
-        "id": "p-ari-4039050",
-        "name": "Devin Duvernay",
-        "position": "WR",
-        "number": 81,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039050.png",
-        "status": "Active",
-        "college": "Texas",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • WR #81 • Texas • 6 yrs exp"
       },
       {
         "id": "p-ari-4360739",
@@ -28846,6 +28778,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas Tech",
         "experience": "Rookie",
         "statsHighlight": "Starter • WR #82 • Texas Tech • Rookie"
+      },
+      {
+        "id": "p-ari-4699354",
+        "name": "Harrison Wallace III",
+        "position": "WR",
+        "number": 83,
+        "teamId": "ari",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4699354.png",
+        "status": "Active",
+        "college": "Ole Miss",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • WR #83 • Ole Miss • Rookie"
       },
       {
         "id": "p-ari-4040805",
@@ -28944,6 +28888,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #29 • Ohio State • 2 yrs exp"
       },
       {
+        "id": "p-ari-4426923",
+        "name": "Kei'Trel Clark",
+        "position": "CB",
+        "number": 13,
+        "teamId": "ari",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426923.png",
+        "status": "Active",
+        "college": "Louisville",
+        "experience": "4 yrs exp",
+        "statsHighlight": "Starter • CB #13 • Louisville • 4 yrs exp"
+      },
+      {
         "id": "p-ari-4431433",
         "name": "Kalen King",
         "position": "CB",
@@ -28954,18 +28910,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Penn State",
         "experience": "1 yr exp",
         "statsHighlight": "Starter • CB #35 • Penn State • 1 yr exp"
-      },
-      {
-        "id": "p-ari-4698113",
-        "name": "Max Melton",
-        "position": "CB",
-        "number": 16,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4698113.png",
-        "status": "Active",
-        "college": "Rutgers",
-        "experience": "3 yrs exp",
-        "statsHighlight": "Starter • CB #16 • Rutgers • 3 yrs exp"
       },
       {
         "id": "p-ari-4430821",
@@ -28980,16 +28924,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • S #36 • Nevada • 2 yrs exp"
       },
       {
-        "id": "p-ari-3059839",
-        "name": "Elijah Wilkinson",
+        "id": "p-ari-4429782",
+        "name": "Josh Fryar",
         "position": "OT",
-        "number": 65,
+        "number": 78,
         "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3059839.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429782.png",
         "status": "Active",
-        "college": "Massachusetts",
-        "experience": "10 yrs exp",
-        "statsHighlight": "Starter • OT #65 • Massachusetts • 10 yrs exp"
+        "college": "Ohio State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • OT #78 • Ohio State • 2 yrs exp"
       },
       {
         "id": "p-ari-4709718",
@@ -29076,16 +29020,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LS #59 • Iowa • 11 yrs exp"
       },
       {
+        "id": "p-ari-4428512",
+        "name": "Kedon Slovis",
+        "position": "QB",
+        "number": 0,
+        "teamId": "ari",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428512.png",
+        "status": "Active",
+        "college": "BYU",
+        "experience": "2 yrs exp",
+        "statsHighlight": "25/34, 407 YDS, 4 TD, 2 INT"
+      },
+      {
         "id": "p-ari-11394",
         "name": "Josh Johnson",
         "position": "QB",
-        "number": 14,
+        "number": 9,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/11394.png",
         "status": "Active",
         "college": "San Diego",
         "experience": "13 yrs exp",
-        "statsHighlight": "QB #14 • San Diego • 13 yrs exp"
+        "statsHighlight": "QB #9 • San Diego • 13 yrs exp"
       },
       {
         "id": "p-ari-5151948",
@@ -29106,10 +29062,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 20,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427728.png",
-        "status": "Active",
+        "status": "Out",
         "college": "NC State",
         "experience": "4 yrs exp",
-        "statsHighlight": "33 CAR, 187 YDS"
+        "statsHighlight": "48 CAR, 276 YDS"
       },
       {
         "id": "p-ari-4569609",
@@ -29148,16 +29104,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #34 • Cincinnati • 5 yrs exp"
       },
       {
-        "id": "p-ari-4699354",
-        "name": "Harrison Wallace III",
+        "id": "p-ari-4570738",
+        "name": "Ke'Shawn Williams",
         "position": "WR",
-        "number": 83,
+        "number": 81,
         "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4699354.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4570738.png",
         "status": "Active",
-        "college": "Ole Miss",
-        "experience": "Rookie",
-        "statsHighlight": "WR #83 • Ole Miss • Rookie"
+        "college": "Indiana",
+        "experience": "2 yrs exp",
+        "statsHighlight": "WR #81 • Indiana • 2 yrs exp"
       },
       {
         "id": "p-ari-3045523",
@@ -29184,16 +29140,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #86 • South Carolina • 4 yrs exp"
       },
       {
-        "id": "p-ari-3059722",
-        "name": "Zay Jones",
+        "id": "p-ari-2579604",
+        "name": "Phillip Dorsett II",
         "position": "WR",
-        "number": 7,
+        "number": 23,
         "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3059722.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2579604.png",
         "status": "Active",
-        "college": "East Carolina",
+        "college": "Miami",
         "experience": "9 yrs exp",
-        "statsHighlight": "WR #7 • East Carolina • 9 yrs exp"
+        "statsHighlight": "WR #23 • Miami • 9 yrs exp"
       },
       {
         "id": "p-ari-4428811",
@@ -29256,18 +29212,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #87 • Illinois • 3 yrs exp"
       },
       {
-        "id": "p-ari-4366910",
-        "name": "Shawn Bowman",
-        "position": "TE",
-        "number": 44,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4366910.png",
-        "status": "Active",
-        "college": "Rutgers",
-        "experience": "1 yr exp",
-        "statsHighlight": "TE #44 • Rutgers • 1 yr exp"
-      },
-      {
         "id": "p-ari-3116449",
         "name": "L.J. Collier",
         "position": "DE",
@@ -29278,18 +29222,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "TCU",
         "experience": "8 yrs exp",
         "statsHighlight": "DE #91 • TCU • 8 yrs exp"
-      },
-      {
-        "id": "p-ari-4569480",
-        "name": "Darius Robinson",
-        "position": "DE",
-        "number": 56,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569480.png",
-        "status": "Active",
-        "college": "Missouri",
-        "experience": "3 yrs exp",
-        "statsHighlight": "DE #56 • Missouri • 3 yrs exp"
       },
       {
         "id": "p-ari-4427401",
@@ -29304,16 +29236,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #98 • SMU • 2 yrs exp"
       },
       {
-        "id": "p-ari-3051775",
-        "name": "Andrew Billings",
-        "position": "DT",
-        "number": 95,
+        "id": "p-ari-4569480",
+        "name": "Darius Robinson",
+        "position": "DE",
+        "number": 56,
         "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051775.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569480.png",
         "status": "Active",
-        "college": "Baylor",
-        "experience": "10 yrs exp",
-        "statsHighlight": "DT #95 • Baylor • 10 yrs exp"
+        "college": "Missouri",
+        "experience": "3 yrs exp",
+        "statsHighlight": "DE #56 • Missouri • 3 yrs exp"
       },
       {
         "id": "p-ari-4240619",
@@ -29322,7 +29254,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 90,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240619.png",
-        "status": "IR",
+        "status": "Active",
         "college": "Florida",
         "experience": "4 yrs exp",
         "statsHighlight": "DT #90 • Florida • 4 yrs exp"
@@ -29358,7 +29290,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 54,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361272.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Auburn",
         "experience": "2 yrs exp",
         "statsHighlight": "LB #54 • Auburn • 2 yrs exp"
@@ -29382,10 +29314,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 0,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429071.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Ohio State",
         "experience": "2 yrs exp",
         "statsHighlight": "LB #0 • Ohio State • 2 yrs exp"
+      },
+      {
+        "id": "p-ari-4613029",
+        "name": "Riley Wilson",
+        "position": "LB",
+        "number": 53,
+        "teamId": "ari",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4613029.png",
+        "status": "Active",
+        "college": "Arizona",
+        "experience": "Rookie",
+        "statsHighlight": "LB #53 • Arizona • Rookie"
       },
       {
         "id": "p-ari-4428996",
@@ -29400,28 +29344,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #52 • Oregon • 2 yrs exp"
       },
       {
-        "id": "p-ari-4900789",
-        "name": "Cameron Robertson",
-        "position": "LB",
-        "number": 49,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4900789.png",
-        "status": "Active",
-        "college": "SMU",
-        "experience": "Rookie",
-        "statsHighlight": "LB #49 • SMU • Rookie"
-      },
-      {
-        "id": "p-ari-4426923",
-        "name": "Kei'Trel Clark",
+        "id": "p-ari-4698113",
+        "name": "Max Melton",
         "position": "CB",
-        "number": 13,
+        "number": 16,
         "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426923.png",
-        "status": "Active",
-        "college": "Louisville",
-        "experience": "4 yrs exp",
-        "statsHighlight": "CB #13 • Louisville • 4 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4698113.png",
+        "status": "Out",
+        "college": "Rutgers",
+        "experience": "3 yrs exp",
+        "statsHighlight": "CB #16 • Rutgers • 3 yrs exp"
       },
       {
         "id": "p-ari-4363408",
@@ -29458,18 +29390,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Michigan",
         "experience": "2 yrs exp",
         "statsHighlight": "CB #2 • Michigan • 2 yrs exp"
-      },
-      {
-        "id": "p-ari-4689674",
-        "name": "Art Green",
-        "position": "CB",
-        "number": 23,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4689674.png",
-        "status": "Active",
-        "college": "Houston",
-        "experience": "3 yrs exp",
-        "statsHighlight": "CB #23 • Houston • 3 yrs exp"
       },
       {
         "id": "p-ari-4428633",
@@ -29532,16 +29452,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #38 • Cincinnati • 1 yr exp"
       },
       {
-        "id": "p-ari-4429782",
-        "name": "Josh Fryar",
+        "id": "p-ari-3059839",
+        "name": "Elijah Wilkinson",
         "position": "OT",
-        "number": 78,
+        "number": 65,
         "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429782.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3059839.png",
         "status": "Active",
-        "college": "Ohio State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "OT #78 • Ohio State • 2 yrs exp"
+        "college": "Massachusetts",
+        "experience": "10 yrs exp",
+        "statsHighlight": "OT #65 • Massachusetts • 10 yrs exp"
       },
       {
         "id": "p-ari-4241482",
@@ -29568,18 +29488,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #70 • Ohio State • 4 yrs exp"
       },
       {
-        "id": "p-ari-4367199",
-        "name": "Jon Gaines II",
-        "position": "G",
-        "number": 71,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367199.png",
-        "status": "Out",
-        "college": "UCLA",
-        "experience": "4 yrs exp",
-        "statsHighlight": "G #71 • UCLA • 4 yrs exp"
-      },
-      {
         "id": "p-ari-4431214",
         "name": "Hayden Conner",
         "position": "G",
@@ -29592,6 +29500,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #58 • Texas • 2 yrs exp"
       },
       {
+        "id": "p-ari-4367199",
+        "name": "Jon Gaines II",
+        "position": "G",
+        "number": 71,
+        "teamId": "ari",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367199.png",
+        "status": "Out",
+        "college": "UCLA",
+        "experience": "4 yrs exp",
+        "statsHighlight": "G #71 • UCLA • 4 yrs exp"
+      },
+      {
         "id": "p-ari-4870596",
         "name": "Chase Bisontis",
         "position": "G",
@@ -29602,18 +29522,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas A&M",
         "experience": "Rookie",
         "statsHighlight": "G #57 • Texas A&M • Rookie"
-      },
-      {
-        "id": "p-ari-4567410",
-        "name": "Kingsley Eguakun",
-        "position": "C",
-        "number": 64,
-        "teamId": "ari",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567410.png",
-        "status": "Active",
-        "college": "Florida",
-        "experience": "2 yrs exp",
-        "statsHighlight": "C #64 • Florida • 2 yrs exp"
       }
     ]
   },
@@ -29631,23 +29539,23 @@ export const NFL_TEAMS: NFLTeam[] = [
     "stadium": "Caesars Superdome",
     "record": {
       "wins": 3,
-      "losses": 6,
+      "losses": 9,
       "ties": 0
     },
     "rankInDivision": "Active in NFC South",
     "nextGame": {
-      "week": 11,
-      "opponent": "Chicago Bears",
-      "opponentAbbr": "CHI",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+      "week": 14,
+      "opponent": "Carolina Panthers",
+      "opponentAbbr": "CAR",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
       "isHome": false,
-      "date": "Sun, Nov 22",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "NO Live Line",
-      "stadium": "Soldier Field",
-      "venue": "Soldier Field",
+      "stadium": "Bank of America Stadium",
+      "venue": "Bank of America Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -29775,10 +29683,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Chicago Bears",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "13-21",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -29787,10 +29696,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Cincinnati Bengals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "9-19",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -29799,10 +29709,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Green Bay Packers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "20-33",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -29867,43 +29778,43 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "no-inj-4606711",
-        "playerName": "Taliese Fuaga",
-        "position": "OT",
+        "id": "no-inj-4698597",
+        "playerName": "Barion Brown",
+        "position": "WR",
         "teamId": "no",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Taliese Fuaga (OT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Taliese Fuaga (OT) is listed as Out (Undisclosed)."
+        "status": "Doubtful",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Barion Brown (WR) is listed as Doubtful (Undisclosed).",
+        "practiceStatus": "Barion Brown (WR) is listed as Doubtful (Undisclosed)."
       },
       {
-        "id": "no-inj-3917331",
-        "playerName": "Erik McCoy",
-        "position": "C",
+        "id": "no-inj-5081999",
+        "playerName": "CJ Donaldson",
+        "position": "RB",
         "teamId": "no",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 19",
-        "updatedAt": "Nov 19",
-        "details": "Erik McCoy (C) is listed as Out (Undisclosed).",
-        "practiceStatus": "Erik McCoy (C) is listed as Out (Undisclosed)."
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "CJ Donaldson (RB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "CJ Donaldson (RB) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "no-inj-4430379",
-        "playerName": "Asim Richards",
-        "position": "OT",
+        "id": "no-inj-4360689",
+        "playerName": "Tyler Shough",
+        "position": "QB",
         "teamId": "no",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 16",
-        "updatedAt": "Nov 16",
-        "details": "Asim Richards (OT) is listed as Out (Undisclosed).",
-        "practiceStatus": "Asim Richards (OT) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Tyler Shough (QB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Tyler Shough (QB) is listed as Out (Undisclosed)."
       },
       {
         "id": "no-inj-4429568",
@@ -29913,36 +29824,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
         "details": "Martin Emerson Jr. (CB) is listed as Out (Undisclosed).",
         "practiceStatus": "Martin Emerson Jr. (CB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "no-inj-4605498",
-        "playerName": "Decamerion Richardson",
+        "id": "no-inj-4428350",
+        "playerName": "Quincy Riley",
         "position": "CB",
         "teamId": "no",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Decamerion Richardson (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Decamerion Richardson (CB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "no-inj-4241993",
-        "playerName": "Pete Werner",
-        "position": "LB",
-        "teamId": "no",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Pete Werner (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Pete Werner (LB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Quincy Riley (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Quincy Riley (CB) is listed as Out (Undisclosed)."
       },
       {
         "id": "no-inj-4428988",
@@ -30072,7 +29970,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "South Carolina",
         "experience": "3 yrs exp",
-        "statsHighlight": "Starter • QB #2 • South Carolina • 3 yrs exp"
+        "statsHighlight": "12/25, 114 YDS, 2 TD, 1 INT"
       },
       {
         "id": "p-no-4360689",
@@ -30081,10 +29979,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 6,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360689.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Louisville",
         "experience": "2 yrs exp",
-        "statsHighlight": "40 CAR, 187 YDS, 2 TD"
+        "statsHighlight": "47 CAR, 238 YDS, 2 TD"
       },
       {
         "id": "p-no-4239996",
@@ -30096,7 +29994,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Clemson",
         "experience": "6 yrs exp",
-        "statsHighlight": "Starter • RB #3 • Clemson • 6 yrs exp"
+        "statsHighlight": "84 CAR, 383 YDS"
       },
       {
         "id": "p-no-3054850",
@@ -30108,7 +30006,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Tennessee",
         "experience": "10 yrs exp",
-        "statsHighlight": "49 CAR, 161 YDS, 3 TD"
+        "statsHighlight": "Starter • RB #41 • Tennessee • 10 yrs exp"
       },
       {
         "id": "p-no-4361370",
@@ -30120,7 +30018,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "5 yrs exp",
-        "statsHighlight": "59 REC, 764 YDS, 2 TD"
+        "statsHighlight": "76 REC, 1004 YDS, 2 TD"
       },
       {
         "id": "p-no-4036131",
@@ -30144,7 +30042,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oregon",
         "experience": "7 yrs exp",
-        "statsHighlight": "30 REC, 317 YDS, 4 TD"
+        "statsHighlight": "31 REC, 320 YDS, 4 TD"
       },
       {
         "id": "p-no-13971",
@@ -30168,7 +30066,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Arizona State",
         "experience": "Rookie",
-        "statsHighlight": "Starter • WR #0 • Arizona State • Rookie"
+        "statsHighlight": "0/1, 0 YDS"
       },
       {
         "id": "p-no-4569559",
@@ -30180,7 +30078,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Utah",
         "experience": "3 yrs exp",
-        "statsHighlight": "37 REC, 379 YDS, 3 TD"
+        "statsHighlight": "50 REC, 512 YDS, 5 TD"
       },
       {
         "id": "p-no-3918310",
@@ -30261,7 +30159,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 20,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241993.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Ohio State",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • LB #20 • Ohio State • 6 yrs exp"
@@ -30339,16 +30237,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • OT #71 • Texas • 2 yrs exp"
       },
       {
-        "id": "p-no-4682479",
-        "name": "Mason Murphy",
+        "id": "p-no-4606711",
+        "name": "Taliese Fuaga",
         "position": "OT",
-        "number": 74,
+        "number": 75,
         "teamId": "no",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4682479.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4606711.png",
         "status": "Active",
-        "college": "Auburn",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • OT #74 • Auburn • Rookie"
+        "college": "Oregon State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • OT #75 • Oregon State • 3 yrs exp"
       },
       {
         "id": "p-no-3917660",
@@ -30375,16 +30273,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • G #51 • Michigan • 7 yrs exp"
       },
       {
-        "id": "p-no-4433938",
-        "name": "Jeremiah Wright",
-        "position": "G",
-        "number": 65,
+        "id": "p-no-3917331",
+        "name": "Erik McCoy",
+        "position": "C",
+        "number": 78,
         "teamId": "no",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4433938.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917331.png",
         "status": "Active",
-        "college": "Auburn",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • G #65 • Auburn • Rookie"
+        "college": "Texas A&M",
+        "experience": "8 yrs exp",
+        "statsHighlight": "Starter • C #78 • Texas A&M • 8 yrs exp"
       },
       {
         "id": "p-no-5208518",
@@ -30444,7 +30342,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Notre Dame",
         "experience": "3 yrs exp",
-        "statsHighlight": "RB #30 • Notre Dame • 3 yrs exp"
+        "statsHighlight": "47 CAR, 205 YDS, 1 TD"
       },
       {
         "id": "p-no-5081999",
@@ -30453,7 +30351,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 43,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5081999.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Ohio State",
         "experience": "Rookie",
         "statsHighlight": "RB #43 • Ohio State • Rookie"
@@ -30489,7 +30387,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 19,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4698597.png",
-        "status": "Active",
+        "status": "Doubtful",
         "college": "LSU",
         "experience": "Rookie",
         "statsHighlight": "WR #19 • LSU • Rookie"
@@ -30565,6 +30463,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "UCLA",
         "experience": "2 yrs exp",
         "statsHighlight": "TE #80 • UCLA • 2 yrs exp"
+      },
+      {
+        "id": "p-no-4430684",
+        "name": "Treyton Welch",
+        "position": "TE",
+        "number": 82,
+        "teamId": "no",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430684.png",
+        "status": "Active",
+        "college": "Wyoming",
+        "experience": "1 yr exp",
+        "statsHighlight": "TE #82 • Wyoming • 1 yr exp"
       },
       {
         "id": "p-no-4372533",
@@ -30687,13 +30597,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #58 • Duke • 6 yrs exp"
       },
       {
+        "id": "p-no-4873075",
+        "name": "TJ Hall Jr.",
+        "position": "CB",
+        "number": 34,
+        "teamId": "no",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4873075.png",
+        "status": "Active",
+        "college": "Iowa",
+        "experience": "Rookie",
+        "statsHighlight": "CB #34 • Iowa • Rookie"
+      },
+      {
         "id": "p-no-4605498",
         "name": "Decamerion Richardson",
         "position": "CB",
         "number": 25,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4605498.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Mississippi State",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #25 • Mississippi State • 4 yrs exp"
@@ -30705,10 +30627,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 29,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428350.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Louisville",
         "experience": "2 yrs exp",
         "statsHighlight": "CB #29 • Louisville • 2 yrs exp"
+      },
+      {
+        "id": "p-no-4383391",
+        "name": "Jayden Price",
+        "position": "CB",
+        "number": 38,
+        "teamId": "no",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4383391.png",
+        "status": "Active",
+        "college": "North Dakota State",
+        "experience": "1 yr exp",
+        "statsHighlight": "CB #38 • North Dakota State • 1 yr exp"
       },
       {
         "id": "p-no-4775268",
@@ -30721,6 +30655,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "South Dakota",
         "experience": "1 yr exp",
         "statsHighlight": "CB #42 • South Dakota • 1 yr exp"
+      },
+      {
+        "id": "p-no-4257580",
+        "name": "Christian Braswell",
+        "position": "CB",
+        "number": 0,
+        "teamId": "no",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4257580.png",
+        "status": "Active",
+        "college": "Rutgers",
+        "experience": "3 yrs exp",
+        "statsHighlight": "CB #0 • Rutgers • 3 yrs exp"
       },
       {
         "id": "p-no-4696043",
@@ -30747,16 +30693,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #36 • Ohio State • Rookie"
       },
       {
-        "id": "p-no-4696488",
-        "name": "Easton Kilty",
+        "id": "p-no-4682479",
+        "name": "Mason Murphy",
         "position": "OT",
-        "number": 73,
+        "number": 74,
         "teamId": "no",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4696488.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4682479.png",
         "status": "Active",
-        "college": "Kansas State",
-        "experience": "1 yr exp",
-        "statsHighlight": "OT #73 • Kansas State • 1 yr exp"
+        "college": "Auburn",
+        "experience": "Rookie",
+        "statsHighlight": "OT #74 • Auburn • Rookie"
       },
       {
         "id": "p-no-4430379",
@@ -30765,22 +30711,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 72,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430379.png",
-        "status": "Out",
+        "status": "Active",
         "college": "North Carolina",
         "experience": "4 yrs exp",
         "statsHighlight": "OT #72 • North Carolina • 4 yrs exp"
-      },
-      {
-        "id": "p-no-4606711",
-        "name": "Taliese Fuaga",
-        "position": "OT",
-        "number": 75,
-        "teamId": "no",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4606711.png",
-        "status": "Out",
-        "college": "Oregon State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "OT #75 • Oregon State • 3 yrs exp"
       },
       {
         "id": "p-no-4361600",
@@ -30795,6 +30729,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #64 • Old Dominion • 4 yrs exp"
       },
       {
+        "id": "p-no-4367775",
+        "name": "Colby Sorsdal",
+        "position": "OT",
+        "number": 67,
+        "teamId": "no",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367775.png",
+        "status": "Active",
+        "college": "William & Mary",
+        "experience": "4 yrs exp",
+        "statsHighlight": "OT #67 • William & Mary • 4 yrs exp"
+      },
+      {
         "id": "p-no-4243186",
         "name": "William Sherman",
         "position": "G",
@@ -30807,6 +30753,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #66 • Colorado • 2 yrs exp"
       },
       {
+        "id": "p-no-4433938",
+        "name": "Jeremiah Wright",
+        "position": "G",
+        "number": 65,
+        "teamId": "no",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4433938.png",
+        "status": "Active",
+        "college": "Auburn",
+        "experience": "Rookie",
+        "statsHighlight": "G #65 • Auburn • Rookie"
+      },
+      {
         "id": "p-no-4040945",
         "name": "Dillon Radunz",
         "position": "G",
@@ -30817,18 +30775,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "North Dakota State",
         "experience": "6 yrs exp",
         "statsHighlight": "G #77 • North Dakota State • 6 yrs exp"
-      },
-      {
-        "id": "p-no-3917331",
-        "name": "Erik McCoy",
-        "position": "C",
-        "number": 78,
-        "teamId": "no",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917331.png",
-        "status": "Out",
-        "college": "Texas A&M",
-        "experience": "8 yrs exp",
-        "statsHighlight": "C #78 • Texas A&M • 8 yrs exp"
       }
     ]
   },
@@ -30845,24 +30791,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
     "stadium": "Allegiant Stadium",
     "record": {
-      "wins": 4,
-      "losses": 6,
+      "wins": 5,
+      "losses": 7,
       "ties": 0
     },
     "rankInDivision": "Active in AFC West",
     "nextGame": {
-      "week": 11,
-      "opponent": "Denver Broncos",
-      "opponentAbbr": "DEN",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-      "isHome": false,
-      "date": "Sun, Nov 22",
-      "time": "1:25 PM",
+      "week": 14,
+      "opponent": "Los Angeles Chargers",
+      "opponentAbbr": "LAC",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "isHome": true,
+      "date": "Sun, Dec 13",
+      "time": "1:05 PM",
       "network": "CBS",
       "broadcastNetwork": "CBS",
       "spread": "LV Live Line",
-      "stadium": "Empower Field at Mile High",
-      "venue": "Empower Field at Mile High",
+      "stadium": "Allegiant Stadium",
+      "venue": "Allegiant Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -31003,10 +30949,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Denver Broncos",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "24-38",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -31015,10 +30962,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Cleveland Browns",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
         "isHome": false,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "16-13",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -31089,24 +31037,37 @@ export const NFL_TEAMS: NFLTeam[] = [
         "teamId": "lv",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Brock Bowers (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Brock Bowers (TE) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "Brock Bowers (TE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Brock Bowers (TE) is listed as Out (Undisclosed)."
       },
       {
-        "id": "lv-inj-3045172",
-        "playerName": "Folorunso Fatukasi",
-        "position": "DT",
+        "id": "lv-inj-4045305",
+        "playerName": "Ian Thomas",
+        "position": "TE",
         "teamId": "lv",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Folorunso Fatukasi (DT) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Folorunso Fatukasi (DT) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Nov 29",
+        "updatedAt": "Nov 29",
+        "details": "Ian Thomas (TE) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Ian Thomas (TE) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "lv-inj-2972342",
+        "playerName": "Adam Butler",
+        "position": "DT",
+        "teamId": "lv",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "Adam Butler (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Adam Butler (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "lv-inj-4429109",
@@ -31116,23 +31077,49 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Tonka Hemingway (DT) is listed as Out (Undisclosed).",
         "practiceStatus": "Tonka Hemingway (DT) is listed as Out (Undisclosed)."
       },
       {
-        "id": "lv-inj-4249087",
-        "playerName": "Matt Gay",
-        "position": "PK",
+        "id": "lv-inj-4685978",
+        "playerName": "Darrell Luter Jr.",
+        "position": "CB",
+        "teamId": "lv",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "Darrell Luter Jr. (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Darrell Luter Jr. (CB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "lv-inj-5157289",
+        "playerName": "Jermod McCoy",
+        "position": "CB",
         "teamId": "lv",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Matt Gay (PK) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Matt Gay (PK) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
+        "details": "Jermod McCoy (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Jermod McCoy (CB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "lv-inj-4430896",
+        "playerName": "JJ Pegues",
+        "position": "DT",
+        "teamId": "lv",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
+        "details": "JJ Pegues (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "JJ Pegues (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "lv-inj-4360475",
@@ -31174,17 +31161,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Brennan Jackson (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "lv-inj-4243916",
-        "playerName": "Patrick Johnson",
-        "position": "DE",
+        "id": "lv-inj-4431414",
+        "playerName": "Tim Keenan III",
+        "position": "DT",
         "teamId": "lv",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 31",
-        "updatedAt": "Oct 31",
-        "details": "Patrick Johnson (DE) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Patrick Johnson (DE) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 28",
+        "updatedAt": "Nov 28",
+        "details": "Tim Keenan III (DT) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Tim Keenan III (DT) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "lv-inj-4688538",
@@ -31198,6 +31185,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 19",
         "details": "Justin Pickett (G) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Justin Pickett (G) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "lv-inj-4875295",
+        "playerName": "Jackson Powers-Johnson",
+        "position": "G",
+        "teamId": "lv",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 30",
+        "updatedAt": "Nov 30",
+        "details": "Jackson Powers-Johnson (G) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Jackson Powers-Johnson (G) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -31223,7 +31223,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Indiana",
         "experience": "Rookie",
-        "statsHighlight": "7 CAR, 25 YDS, 1 TD"
+        "statsHighlight": "19 CAR, 57 YDS, 1 TD"
       },
       {
         "id": "p-lv-4260394",
@@ -31247,7 +31247,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Boise State",
         "experience": "2 yrs exp",
-        "statsHighlight": "46 REC, 417 YDS, 3 TD"
+        "statsHighlight": "54 REC, 573 YDS, 4 TD"
       },
       {
         "id": "p-lv-4603186",
@@ -31271,7 +31271,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Cincinnati",
         "experience": "4 yrs exp",
-        "statsHighlight": "34 REC, 538 YDS, 4 TD"
+        "statsHighlight": "37 REC, 612 YDS, 4 TD"
       },
       {
         "id": "p-lv-4432665",
@@ -31280,7 +31280,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 89,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Georgia",
         "experience": "3 yrs exp",
         "statsHighlight": "50 REC, 676 YDS, 6 TD"
@@ -31328,7 +31328,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 69,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2972342.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Vanderbilt",
         "experience": "9 yrs exp",
         "statsHighlight": "Starter • DT #69 • Vanderbilt • 9 yrs exp"
@@ -31340,7 +31340,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 94,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3045172.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "UConn",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • DT #94 • UConn • 8 yrs exp"
@@ -31394,16 +31394,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #3 • Weber State • 9 yrs exp"
       },
       {
-        "id": "p-lv-4917354",
-        "name": "Hezekiah Masses",
+        "id": "p-lv-5157289",
+        "name": "Jermod McCoy",
         "position": "CB",
-        "number": 35,
+        "number": 28,
         "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4917354.png",
-        "status": "Active",
-        "college": "California",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5157289.png",
+        "status": "Questionable",
+        "college": "Tennessee",
         "experience": "Rookie",
-        "statsHighlight": "Starter • CB #35 • California • Rookie"
+        "statsHighlight": "Starter • CB #28 • Tennessee • Rookie"
       },
       {
         "id": "p-lv-4259561",
@@ -31508,7 +31508,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 14,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4249087.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Utah",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • PK #14 • Utah • 7 yrs exp"
@@ -31559,7 +31559,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Arkansas",
         "experience": "Rookie",
-        "statsHighlight": "79 CAR, 298 YDS, 1 TD"
+        "statsHighlight": "97 CAR, 359 YDS, 1 TD"
       },
       {
         "id": "p-lv-4366963",
@@ -31586,6 +31586,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #37 • Indiana • Rookie"
       },
       {
+        "id": "p-lv-5150247",
+        "name": "Malik Benson",
+        "position": "WR",
+        "number": 19,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5150247.png",
+        "status": "Active",
+        "college": "Oregon",
+        "experience": "Rookie",
+        "statsHighlight": "WR #19 • Oregon • Rookie"
+      },
+      {
         "id": "p-lv-4432775",
         "name": "Dont'e Thornton Jr.",
         "position": "WR",
@@ -31598,18 +31610,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #10 • Tennessee • 2 yrs exp"
       },
       {
-        "id": "p-lv-4241983",
-        "name": "Cody White",
-        "position": "WR",
-        "number": 82,
-        "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241983.png",
-        "status": "Active",
-        "college": "Michigan State",
-        "experience": "6 yrs exp",
-        "statsHighlight": "WR #82 • Michigan State • 6 yrs exp"
-      },
-      {
         "id": "p-lv-4401805",
         "name": "Dareke Young",
         "position": "WR",
@@ -31620,18 +31620,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Lenoir Rhyne",
         "experience": "5 yrs exp",
         "statsHighlight": "WR #81 • Lenoir Rhyne • 5 yrs exp"
-      },
-      {
-        "id": "p-lv-5150247",
-        "name": "Malik Benson",
-        "position": "WR",
-        "number": 19,
-        "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5150247.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "Rookie",
-        "statsHighlight": "WR #19 • Oregon • Rookie"
       },
       {
         "id": "p-lv-4374187",
@@ -31664,22 +31652,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 80,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4045305.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Indiana",
         "experience": "9 yrs exp",
         "statsHighlight": "TE #80 • Indiana • 9 yrs exp"
-      },
-      {
-        "id": "p-lv-3138744",
-        "name": "Chris Myarick",
-        "position": "TE",
-        "number": 41,
-        "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3138744.png",
-        "status": "Active",
-        "college": "Temple",
-        "experience": "5 yrs exp",
-        "statsHighlight": "TE #41 • Temple • 5 yrs exp"
       },
       {
         "id": "p-lv-5155825",
@@ -31694,6 +31670,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #84 • Towson • 2 yrs exp"
       },
       {
+        "id": "p-lv-3138744",
+        "name": "Chris Myarick",
+        "position": "TE",
+        "number": 41,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3138744.png",
+        "status": "Active",
+        "college": "Temple",
+        "experience": "5 yrs exp",
+        "statsHighlight": "TE #41 • Temple • 5 yrs exp"
+      },
+      {
+        "id": "p-lv-4243916",
+        "name": "Patrick Johnson",
+        "position": "DE",
+        "number": 93,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243916.png",
+        "status": "Active",
+        "college": "Tulane",
+        "experience": "6 yrs exp",
+        "statsHighlight": "DE #93 • Tulane • 6 yrs exp"
+      },
+      {
         "id": "p-lv-4239719",
         "name": "Malcolm Koonce",
         "position": "DE",
@@ -31704,18 +31704,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Buffalo",
         "experience": "6 yrs exp",
         "statsHighlight": "DE #51 • Buffalo • 6 yrs exp"
-      },
-      {
-        "id": "p-lv-4243916",
-        "name": "Patrick Johnson",
-        "position": "DE",
-        "number": 93,
-        "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243916.png",
-        "status": "IR",
-        "college": "Tulane",
-        "experience": "6 yrs exp",
-        "statsHighlight": "DE #93 • Tulane • 6 yrs exp"
       },
       {
         "id": "p-lv-4911904",
@@ -31730,6 +31718,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #42 • Auburn • Rookie"
       },
       {
+        "id": "p-lv-4372378",
+        "name": "Anthony Goodlow",
+        "position": "DE",
+        "number": 96,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372378.png",
+        "status": "Active",
+        "college": "Oklahoma State",
+        "experience": "1 yr exp",
+        "statsHighlight": "DE #96 • Oklahoma State • 1 yr exp"
+      },
+      {
         "id": "p-lv-4360749",
         "name": "Thomas Booker IV",
         "position": "DT",
@@ -31742,16 +31742,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #99 • Stanford • 4 yrs exp"
       },
       {
-        "id": "p-lv-4431414",
-        "name": "Tim Keenan III",
+        "id": "p-lv-4034530",
+        "name": "Chris Williams",
         "position": "DT",
-        "number": 91,
+        "number": 72,
         "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431414.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4034530.png",
         "status": "Active",
-        "college": "Alabama",
-        "experience": "Rookie",
-        "statsHighlight": "DT #91 • Alabama • Rookie"
+        "college": "Wagner",
+        "experience": "5 yrs exp",
+        "statsHighlight": "DT #72 • Wagner • 5 yrs exp"
       },
       {
         "id": "p-lv-4430896",
@@ -31760,10 +31760,34 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 92,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430896.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Ole Miss",
         "experience": "2 yrs exp",
         "statsHighlight": "DT #92 • Ole Miss • 2 yrs exp"
+      },
+      {
+        "id": "p-lv-4431414",
+        "name": "Tim Keenan III",
+        "position": "DT",
+        "number": 91,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431414.png",
+        "status": "IR",
+        "college": "Alabama",
+        "experience": "Rookie",
+        "statsHighlight": "DT #91 • Alabama • Rookie"
+      },
+      {
+        "id": "p-lv-4685305",
+        "name": "Brandon Cleveland",
+        "position": "DT",
+        "number": 90,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685305.png",
+        "status": "Active",
+        "college": "NC State",
+        "experience": "Rookie",
+        "statsHighlight": "DT #90 • NC State • Rookie"
       },
       {
         "id": "p-lv-4429560",
@@ -31814,16 +31838,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #54 • Washington State • 3 yrs exp"
       },
       {
-        "id": "p-lv-5157289",
-        "name": "Jermod McCoy",
+        "id": "p-lv-4917354",
+        "name": "Hezekiah Masses",
         "position": "CB",
-        "number": 28,
+        "number": 35,
         "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5157289.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4917354.png",
         "status": "Active",
-        "college": "Tennessee",
+        "college": "California",
         "experience": "Rookie",
-        "statsHighlight": "CB #28 • Tennessee • Rookie"
+        "statsHighlight": "CB #35 • California • Rookie"
       },
       {
         "id": "p-lv-4430330",
@@ -31844,7 +31868,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 25,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685978.png",
-        "status": "Active",
+        "status": "Out",
         "college": "South Alabama",
         "experience": "4 yrs exp",
         "statsHighlight": "CB #25 • South Alabama • 4 yrs exp"
@@ -31922,18 +31946,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #77 • Kansas • 2 yrs exp"
       },
       {
-        "id": "p-lv-4875295",
-        "name": "Jackson Powers-Johnson",
-        "position": "G",
-        "number": 58,
-        "teamId": "lv",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4875295.png",
-        "status": "Active",
-        "college": "Oregon",
-        "experience": "3 yrs exp",
-        "statsHighlight": "G #58 • Oregon • 3 yrs exp"
-      },
-      {
         "id": "p-lv-4433889",
         "name": "Caleb Rogers",
         "position": "G",
@@ -31944,6 +31956,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Texas Tech",
         "experience": "2 yrs exp",
         "statsHighlight": "G #76 • Texas Tech • 2 yrs exp"
+      },
+      {
+        "id": "p-lv-4875295",
+        "name": "Jackson Powers-Johnson",
+        "position": "G",
+        "number": 58,
+        "teamId": "lv",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4875295.png",
+        "status": "IR",
+        "college": "Oregon",
+        "experience": "3 yrs exp",
+        "statsHighlight": "G #58 • Oregon • 3 yrs exp"
       },
       {
         "id": "p-lv-4688538",
@@ -31972,24 +31996,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
     "stadium": "EverBank Stadium",
     "record": {
-      "wins": 7,
-      "losses": 2,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "rankInDivision": "Active in AFC South",
     "nextGame": {
-      "week": 11,
-      "opponent": "New York Giants",
-      "opponentAbbr": "NYG",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "isHome": false,
-      "date": "Sun, Nov 22",
-      "time": "1:25 PM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "week": 14,
+      "opponent": "Pittsburgh Steelers",
+      "opponentAbbr": "PIT",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+      "isHome": true,
+      "date": "Mon, Dec 14",
+      "time": "5:15 PM",
+      "network": "ESPN",
+      "broadcastNetwork": "ESPN",
       "spread": "JAX Live Line",
-      "stadium": "MetLife Stadium",
-      "venue": "MetLife Stadium",
+      "stadium": "EverBank Stadium",
+      "venue": "EverBank Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -32117,10 +32141,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "New York Giants",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "18-23",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -32129,10 +32154,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Tennessee Titans",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "37-20",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -32141,10 +32167,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Chicago Bears",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "9-27",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -32209,43 +32236,108 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "jax-inj-4242391",
-        "playerName": "Robert Hainsey",
-        "position": "C",
+        "id": "jax-inj-4431463",
+        "playerName": "Wyatt Milum",
+        "position": "G",
         "teamId": "jax",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Robert Hainsey (C) is listed as Out (Undisclosed).",
-        "practiceStatus": "Robert Hainsey (C) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Wyatt Milum (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Wyatt Milum (G) is listed as Out (Undisclosed)."
       },
       {
-        "id": "jax-inj-3134316",
-        "playerName": "Matt Dickerson",
-        "position": "DE",
+        "id": "jax-inj-4430539",
+        "playerName": "Brenton Strange",
+        "position": "TE",
+        "teamId": "jax",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Brenton Strange (TE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Brenton Strange (TE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "jax-inj-4882093",
+        "playerName": "Bhayshul Tuten",
+        "position": "RB",
+        "teamId": "jax",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Bhayshul Tuten (RB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Bhayshul Tuten (RB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "jax-inj-4035791",
+        "playerName": "Cole Van Lanen",
+        "position": "OT",
         "teamId": "jax",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Matt Dickerson (DE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Matt Dickerson (DE) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Cole Van Lanen (OT) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Cole Van Lanen (OT) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "jax-inj-4573319",
-        "playerName": "Danny Striggow",
-        "position": "DE",
+        "id": "jax-inj-4432620",
+        "playerName": "Parker Washington",
+        "position": "WR",
+        "teamId": "jax",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Parker Washington (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Parker Washington (WR) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "jax-inj-4576129",
+        "playerName": "Jalen McLeod",
+        "position": "LB",
         "teamId": "jax",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Danny Striggow (DE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Danny Striggow (DE) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Jalen McLeod (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Jalen McLeod (LB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "jax-inj-4360502",
+        "playerName": "Kaevon Merriweather",
+        "position": "S",
+        "teamId": "jax",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Kaevon Merriweather (S) is listed as Out (Undisclosed).",
+        "practiceStatus": "Kaevon Merriweather (S) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "jax-inj-4683347",
+        "playerName": "Caleb Ransaw",
+        "position": "S",
+        "teamId": "jax",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Caleb Ransaw (S) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Caleb Ransaw (S) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "jax-inj-4426646",
@@ -32259,6 +32351,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 19",
         "details": "Jared Bartlett (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jared Bartlett (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "jax-inj-3134316",
+        "playerName": "Matt Dickerson",
+        "position": "DE",
+        "teamId": "jax",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Matt Dickerson (DE) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Matt Dickerson (DE) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "jax-inj-4684542",
@@ -32294,8 +32399,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 13",
-        "updatedAt": "Nov 13",
+        "lastUpdated": "Dec 2",
+        "updatedAt": "Dec 2",
         "details": "B.J. Green II (DE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "B.J. Green II (DE) is listed as Injured Reserve (Undisclosed)."
       },
@@ -32324,84 +32429,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Oct 23",
         "details": "Anton Harrison (OT) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Anton Harrison (OT) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "jax-inj-4880861",
-        "playerName": "Parker Hughes",
-        "position": "LB",
-        "teamId": "jax",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 19",
-        "updatedAt": "Aug 19",
-        "details": "Parker Hughes (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Parker Hughes (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "jax-inj-5083287",
-        "playerName": "Devon Marshall",
-        "position": "CB",
-        "teamId": "jax",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Aug 27",
-        "updatedAt": "Aug 27",
-        "details": "Devon Marshall (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Devon Marshall (CB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "jax-inj-3863820",
-        "playerName": "Patrick Mekari",
-        "position": "G",
-        "teamId": "jax",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 31",
-        "updatedAt": "Aug 31",
-        "details": "Patrick Mekari (G) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Patrick Mekari (G) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "jax-inj-2970716",
-        "playerName": "Eric Murray",
-        "position": "S",
-        "teamId": "jax",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 3",
-        "updatedAt": "Nov 3",
-        "details": "Eric Murray (S) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Eric Murray (S) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "jax-inj-3129307",
-        "playerName": "Sam Mustipher",
-        "position": "C",
-        "teamId": "jax",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 31",
-        "updatedAt": "Aug 31",
-        "details": "Sam Mustipher (C) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Sam Mustipher (C) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "jax-inj-4683347",
-        "playerName": "Caleb Ransaw",
-        "position": "S",
-        "teamId": "jax",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 6",
-        "updatedAt": "Oct 6",
-        "details": "Caleb Ransaw (S) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Caleb Ransaw (S) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -32427,7 +32454,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Clemson",
         "experience": "6 yrs exp",
-        "statsHighlight": "25 CAR, 106 YDS"
+        "statsHighlight": "239/375, 2992 YDS, 22 TD, 10 INT"
+      },
+      {
+        "id": "p-jax-4241985",
+        "name": "J.K. Dobbins",
+        "position": "RB",
+        "number": 27,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
+        "status": "Active",
+        "college": "Ohio State",
+        "experience": "7 yrs exp",
+        "statsHighlight": "Starter • RB #27 • Ohio State • 7 yrs exp"
       },
       {
         "id": "p-jax-4882093",
@@ -32436,10 +32475,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 33,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Virginia Tech",
         "experience": "2 yrs exp",
-        "statsHighlight": "148 CAR, 609 YDS, 5 TD"
+        "statsHighlight": "158 CAR, 642 YDS, 5 TD"
       },
       {
         "id": "p-jax-4685415",
@@ -32463,7 +32502,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "NC State",
         "experience": "8 yrs exp",
-        "statsHighlight": "29 REC, 408 YDS, 2 TD"
+        "statsHighlight": "48 REC, 636 YDS, 2 TD"
       },
       {
         "id": "p-jax-4432773",
@@ -32484,10 +32523,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 85,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430539.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Penn State",
         "experience": "4 yrs exp",
-        "statsHighlight": "32 REC, 365 YDS, 2 TD"
+        "statsHighlight": "40 REC, 439 YDS, 2 TD"
       },
       {
         "id": "p-jax-3915239",
@@ -32517,13 +32556,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-jax-3919512",
         "name": "Jessie Bates III",
         "position": "S",
-        "number": 30,
+        "number": 0,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3919512.png",
         "status": "Active",
         "college": "Wake Forest",
         "experience": "9 yrs exp",
-        "statsHighlight": "Starter • S #30 • Wake Forest • 9 yrs exp"
+        "statsHighlight": "Starter • S #0 • Wake Forest • 9 yrs exp"
+      },
+      {
+        "id": "p-jax-4879194",
+        "name": "Josh Cameron",
+        "position": "WR",
+        "number": 19,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4879194.png",
+        "status": "Active",
+        "college": "Baylor",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • WR #19 • Baylor • Rookie"
       },
       {
         "id": "p-jax-4432620",
@@ -32532,10 +32583,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 11,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4432620.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Penn State",
         "experience": "4 yrs exp",
-        "statsHighlight": "36 REC, 645 YDS, 6 TD"
+        "statsHighlight": "44 REC, 748 YDS, 6 TD"
       },
       {
         "id": "p-jax-2971275",
@@ -32610,16 +32661,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #1 • Arkansas • 5 yrs exp"
       },
       {
-        "id": "p-jax-4426448",
-        "name": "Jarrian Jones",
+        "id": "p-jax-3045207",
+        "name": "Jourdan Lewis",
         "position": "CB",
-        "number": 4,
+        "number": 2,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426448.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3045207.png",
         "status": "Active",
-        "college": "Florida State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "Starter • CB #4 • Florida State • 3 yrs exp"
+        "college": "Michigan",
+        "experience": "10 yrs exp",
+        "statsHighlight": "Starter • CB #2 • Michigan • 10 yrs exp"
       },
       {
         "id": "p-jax-4429168",
@@ -32634,25 +32685,13 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • S #6 • Texas A&M • 4 yrs exp"
       },
       {
-        "id": "p-jax-4242554",
-        "name": "Walker Little",
-        "position": "OT",
-        "number": 72,
-        "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242554.png",
-        "status": "Active",
-        "college": "Stanford",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • OT #72 • Stanford • 6 yrs exp"
-      },
-      {
         "id": "p-jax-4035791",
         "name": "Cole Van Lanen",
         "position": "OT",
         "number": 70,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035791.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Wisconsin",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • OT #70 • Wisconsin • 6 yrs exp"
@@ -32670,6 +32709,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • G #76 • Boise State • 7 yrs exp"
       },
       {
+        "id": "p-jax-4431463",
+        "name": "Wyatt Milum",
+        "position": "G",
+        "number": 64,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png",
+        "status": "Out",
+        "college": "West Virginia",
+        "experience": "2 yrs exp",
+        "statsHighlight": "Starter • G #64 • West Virginia • 2 yrs exp"
+      },
+      {
         "id": "p-jax-4608929",
         "name": "Emmanuel Pregnon",
         "position": "G",
@@ -32682,16 +32733,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • G #75 • Oregon • Rookie"
       },
       {
-        "id": "p-jax-4430481",
-        "name": "Jonah Monheim",
+        "id": "p-jax-4242391",
+        "name": "Robert Hainsey",
         "position": "C",
-        "number": 60,
+        "number": 73,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430481.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242391.png",
         "status": "Active",
-        "college": "USC",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • C #60 • USC • 2 yrs exp"
+        "college": "Notre Dame",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • C #73 • Notre Dame • 6 yrs exp"
       },
       {
         "id": "p-jax-4686361",
@@ -32742,16 +32793,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "1/3, 8 YDS"
       },
       {
-        "id": "p-jax-3059989",
-        "name": "Nick Mullens",
-        "position": "QB",
-        "number": 14,
+        "id": "p-jax-2576336",
+        "name": "Ameer Abdullah",
+        "position": "RB",
+        "number": 20,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3059989.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2576336.png",
         "status": "Active",
-        "college": "Southern Miss",
-        "experience": "8 yrs exp",
-        "statsHighlight": "QB #14 • Southern Miss • 8 yrs exp"
+        "college": "Nebraska",
+        "experience": "12 yrs exp",
+        "statsHighlight": "43 CAR, 182 YDS"
       },
       {
         "id": "p-jax-4362619",
@@ -32763,19 +32814,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Kentucky",
         "experience": "4 yrs exp",
-        "statsHighlight": "59 CAR, 233 YDS, 4 TD"
-      },
-      {
-        "id": "p-jax-2576336",
-        "name": "Ameer Abdullah",
-        "position": "RB",
-        "number": 20,
-        "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2576336.png",
-        "status": "Active",
-        "college": "Nebraska",
-        "experience": "12 yrs exp",
-        "statsHighlight": "RB #20 • Nebraska • 12 yrs exp"
+        "statsHighlight": "82 CAR, 316 YDS, 7 TD"
       },
       {
         "id": "p-jax-4911851",
@@ -32790,18 +32829,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #5 • Syracuse • 2 yrs exp"
       },
       {
-        "id": "p-jax-4879194",
-        "name": "Josh Cameron",
-        "position": "WR",
-        "number": 19,
-        "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4879194.png",
-        "status": "Active",
-        "college": "Baylor",
-        "experience": "Rookie",
-        "statsHighlight": "WR #19 • Baylor • Rookie"
-      },
-      {
         "id": "p-jax-5085024",
         "name": "CJ Williams",
         "position": "WR",
@@ -32812,6 +32839,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Stanford",
         "experience": "Rookie",
         "statsHighlight": "WR #18 • Stanford • Rookie"
+      },
+      {
+        "id": "p-jax-4244856",
+        "name": "Austin Trammell",
+        "position": "WR",
+        "number": 81,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4244856.png",
+        "status": "Active",
+        "college": "Rice",
+        "experience": "4 yrs exp",
+        "statsHighlight": "WR #81 • Rice • 4 yrs exp"
       },
       {
         "id": "p-jax-4686248",
@@ -32856,7 +32895,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 92,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4573319.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Minnesota",
         "experience": "2 yrs exp",
         "statsHighlight": "DE #92 • Minnesota • 2 yrs exp"
@@ -32874,40 +32913,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #57 • South Carolina • Rookie"
       },
       {
+        "id": "p-jax-4832922",
+        "name": "Wesley Williams",
+        "position": "DE",
+        "number": 97,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4832922.png",
+        "status": "Active",
+        "college": "Duke",
+        "experience": "Rookie",
+        "statsHighlight": "DE #97 • Duke • Rookie"
+      },
+      {
         "id": "p-jax-3134316",
         "name": "Matt Dickerson",
         "position": "DE",
         "number": 93,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3134316.png",
-        "status": "Questionable",
+        "status": "IR",
         "college": "UCLA",
         "experience": "6 yrs exp",
         "statsHighlight": "DE #93 • UCLA • 6 yrs exp"
-      },
-      {
-        "id": "p-jax-4832922",
-        "name": "Wesley Williams",
-        "position": "DE",
-        "number": 90,
-        "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4832922.png",
-        "status": "Active",
-        "college": "Duke",
-        "experience": "Rookie",
-        "statsHighlight": "DE #90 • Duke • Rookie"
-      },
-      {
-        "id": "p-jax-4875266",
-        "name": "B.J. Green II",
-        "position": "DE",
-        "number": 95,
-        "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4875266.png",
-        "status": "IR",
-        "college": "Colorado",
-        "experience": "2 yrs exp",
-        "statsHighlight": "DE #95 • Colorado • 2 yrs exp"
       },
       {
         "id": "p-jax-5121433",
@@ -32922,16 +32949,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #58 • Washington • Rookie"
       },
       {
+        "id": "p-jax-4875266",
+        "name": "B.J. Green II",
+        "position": "DE",
+        "number": 95,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4875266.png",
+        "status": "IR",
+        "college": "Colorado",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DE #95 • Colorado • 2 yrs exp"
+      },
+      {
         "id": "p-jax-3115383",
         "name": "Davon Godchaux",
         "position": "DT",
-        "number": 92,
+        "number": 94,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3115383.png",
         "status": "Active",
         "college": "LSU",
         "experience": "10 yrs exp",
-        "statsHighlight": "DT #92 • LSU • 10 yrs exp"
+        "statsHighlight": "DT #94 • LSU • 10 yrs exp"
       },
       {
         "id": "p-jax-4430271",
@@ -32988,7 +33027,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 35,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4576129.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Auburn",
         "experience": "2 yrs exp",
         "statsHighlight": "LB #35 • Auburn • 2 yrs exp"
@@ -33030,16 +33069,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #53 • Middle Tennessee • Rookie"
       },
       {
-        "id": "p-jax-3045207",
-        "name": "Jourdan Lewis",
+        "id": "p-jax-4577494",
+        "name": "Alijah Huzzie",
         "position": "CB",
-        "number": 2,
+        "number": 21,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3045207.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4577494.png",
         "status": "Active",
-        "college": "Michigan",
-        "experience": "10 yrs exp",
-        "statsHighlight": "CB #2 • Michigan • 10 yrs exp"
+        "college": "North Carolina",
+        "experience": "1 yr exp",
+        "statsHighlight": "CB #21 • North Carolina • 1 yr exp"
+      },
+      {
+        "id": "p-jax-4426448",
+        "name": "Jarrian Jones",
+        "position": "CB",
+        "number": 4,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426448.png",
+        "status": "IR",
+        "college": "Florida State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "CB #4 • Florida State • 3 yrs exp"
       },
       {
         "id": "p-jax-4047655",
@@ -33096,7 +33147,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 26,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360502.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Iowa",
         "experience": "4 yrs exp",
         "statsHighlight": "S #26 • Iowa • 4 yrs exp"
@@ -33112,6 +33163,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Maryland",
         "experience": "Rookie",
         "statsHighlight": "S #22 • Maryland • Rookie"
+      },
+      {
+        "id": "p-jax-4683347",
+        "name": "Caleb Ransaw",
+        "position": "S",
+        "number": 27,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683347.png",
+        "status": "Questionable",
+        "college": "Tulane",
+        "experience": "2 yrs exp",
+        "statsHighlight": "S #27 • Tulane • 2 yrs exp"
       },
       {
         "id": "p-jax-2970716",
@@ -33138,16 +33201,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #42 • Colorado • 1 yr exp"
       },
       {
-        "id": "p-jax-4683347",
-        "name": "Caleb Ransaw",
-        "position": "S",
-        "number": 27,
+        "id": "p-jax-4684542",
+        "name": "Garrett DiGiorgio",
+        "position": "OT",
+        "number": 74,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4683347.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4684542.png",
         "status": "IR",
-        "college": "Tulane",
-        "experience": "2 yrs exp",
-        "statsHighlight": "S #27 • Tulane • 2 yrs exp"
+        "college": "UCLA",
+        "experience": "Rookie",
+        "statsHighlight": "OT #74 • UCLA • Rookie"
+      },
+      {
+        "id": "p-jax-3916414",
+        "name": "Geron Christian",
+        "position": "OT",
+        "number": 61,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3916414.png",
+        "status": "Active",
+        "college": "Louisville",
+        "experience": "9 yrs exp",
+        "statsHighlight": "OT #61 • Louisville • 9 yrs exp"
       },
       {
         "id": "p-jax-4692525",
@@ -33162,16 +33237,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #77 • Oklahoma • 4 yrs exp"
       },
       {
-        "id": "p-jax-4684542",
-        "name": "Garrett DiGiorgio",
+        "id": "p-jax-4242554",
+        "name": "Walker Little",
         "position": "OT",
-        "number": 74,
+        "number": 72,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4684542.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242554.png",
         "status": "IR",
-        "college": "UCLA",
-        "experience": "Rookie",
-        "statsHighlight": "OT #74 • UCLA • Rookie"
+        "college": "Stanford",
+        "experience": "6 yrs exp",
+        "statsHighlight": "OT #72 • Stanford • 6 yrs exp"
       },
       {
         "id": "p-jax-4360964",
@@ -33186,40 +33261,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #68 • Minnesota • 5 yrs exp"
       },
       {
-        "id": "p-jax-4431463",
-        "name": "Wyatt Milum",
-        "position": "G",
-        "number": 64,
-        "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png",
-        "status": "Active",
-        "college": "West Virginia",
-        "experience": "2 yrs exp",
-        "statsHighlight": "G #64 • West Virginia • 2 yrs exp"
-      },
-      {
         "id": "p-jax-3863820",
         "name": "Patrick Mekari",
         "position": "G",
         "number": 65,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3863820.png",
-        "status": "IR",
+        "status": "Questionable",
         "college": "California",
         "experience": "8 yrs exp",
         "statsHighlight": "G #65 • California • 8 yrs exp"
       },
       {
-        "id": "p-jax-4242391",
-        "name": "Robert Hainsey",
+        "id": "p-jax-4430481",
+        "name": "Jonah Monheim",
         "position": "C",
-        "number": 73,
+        "number": 60,
         "teamId": "jax",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242391.png",
-        "status": "Out",
-        "college": "Notre Dame",
-        "experience": "6 yrs exp",
-        "statsHighlight": "C #73 • Notre Dame • 6 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430481.png",
+        "status": "Active",
+        "college": "USC",
+        "experience": "2 yrs exp",
+        "statsHighlight": "C #60 • USC • 2 yrs exp"
       },
       {
         "id": "p-jax-3129307",
@@ -33232,6 +33295,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Notre Dame",
         "experience": "6 yrs exp",
         "statsHighlight": "C #69 • Notre Dame • 6 yrs exp"
+      },
+      {
+        "id": "p-jax-4426981",
+        "name": "Eli Cox",
+        "position": "C",
+        "number": 66,
+        "teamId": "jax",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426981.png",
+        "status": "Active",
+        "college": "Kentucky",
+        "experience": "1 yr exp",
+        "statsHighlight": "C #66 • Kentucky • 1 yr exp"
       }
     ]
   },
@@ -33248,21 +33323,21 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
     "stadium": "Huntington Bank Field",
     "record": {
-      "wins": 6,
-      "losses": 4,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "rankInDivision": "Active in AFC North",
     "nextGame": {
-      "week": 12,
-      "opponent": "Las Vegas Raiders",
-      "opponentAbbr": "LV",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+      "week": 14,
+      "opponent": "Atlanta Falcons",
+      "opponentAbbr": "ATL",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
       "isHome": true,
-      "date": "Sun, Nov 29",
-      "time": "5:20 PM",
-      "network": "NBC",
-      "broadcastNetwork": "NBC",
+      "date": "Sun, Dec 13",
+      "time": "10:00 AM",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "CLE Live Line",
       "stadium": "Huntington Bank Field",
       "venue": "Huntington Bank Field",
@@ -33406,10 +33481,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Las Vegas Raiders",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
         "isHome": true,
-        "timeOrScore": "5:20 PM",
+        "timeOrScore": "13-16",
         "tvNetwork": "NBC",
         "broadcastNetwork": "NBC",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -33418,10 +33494,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Cincinnati Bengals",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "27-10",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -33486,17 +33563,56 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "cle-inj-4569620",
-        "playerName": "Ronnie Hickman",
-        "position": "S",
+        "id": "cle-inj-4613104",
+        "playerName": "Malachi Corley",
+        "position": "WR",
         "teamId": "cle",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Ronnie Hickman (S) is listed as Out (Undisclosed).",
-        "practiceStatus": "Ronnie Hickman (S) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Malachi Corley (WR) is listed as Out (Undisclosed).",
+        "practiceStatus": "Malachi Corley (WR) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "cle-inj-3115336",
+        "playerName": "Derek Barnett",
+        "position": "DE",
+        "teamId": "cle",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Derek Barnett (DE) is listed as Out (Undisclosed).",
+        "practiceStatus": "Derek Barnett (DE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "cle-inj-4698598",
+        "playerName": "Toriano Pride Jr.",
+        "position": "CB",
+        "teamId": "cle",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Toriano Pride Jr. (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Toriano Pride Jr. (CB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "cle-inj-4876017",
+        "playerName": "Carson Schwesinger",
+        "position": "LB",
+        "teamId": "cle",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Carson Schwesinger (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Carson Schwesinger (LB) is listed as Out (Undisclosed)."
       },
       {
         "id": "cle-inj-2515270",
@@ -33577,19 +33693,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Joe Royer (TE) is listed as Out (Undisclosed)."
       },
       {
-        "id": "cle-inj-4601080",
-        "playerName": "Raheim Sanders",
-        "position": "RB",
-        "teamId": "cle",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 13",
-        "updatedAt": "Oct 13",
-        "details": "Raheim Sanders (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Raheim Sanders (RB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "cle-inj-4374280",
         "playerName": "Edefuan Ulofoshio",
         "position": "LB",
@@ -33601,6 +33704,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 31",
         "details": "Edefuan Ulofoshio (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Edefuan Ulofoshio (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "cle-inj-3122840",
+        "playerName": "Deshaun Watson",
+        "position": "QB",
+        "teamId": "cle",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Deshaun Watson (QB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Deshaun Watson (QB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "cle-inj-4570119",
@@ -33639,7 +33755,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Colorado",
         "experience": "2 yrs exp",
-        "statsHighlight": "22/34, 299 YDS, 2 TD"
+        "statsHighlight": "36/56, 508 YDS, 4 TD"
       },
       {
         "id": "p-cle-3122840",
@@ -33648,10 +33764,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 4,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3122840.png",
-        "status": "Active",
+        "status": "IR",
         "college": "Clemson",
         "experience": "10 yrs exp",
-        "statsHighlight": "59 CAR, 266 YDS, 2 TD"
+        "statsHighlight": "63 CAR, 292 YDS, 2 TD"
       },
       {
         "id": "p-cle-4685702",
@@ -33663,7 +33779,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Ohio State",
         "experience": "2 yrs exp",
-        "statsHighlight": "126 CAR, 423 YDS, 4 TD"
+        "statsHighlight": "150 CAR, 522 YDS, 4 TD"
       },
       {
         "id": "p-cle-4241463",
@@ -33687,7 +33803,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Bowling Green",
         "experience": "2 yrs exp",
-        "statsHighlight": "44 REC, 544 YDS, 4 TD"
+        "statsHighlight": "55 REC, 657 YDS, 4 TD"
       },
       {
         "id": "p-cle-4578085",
@@ -33723,7 +33839,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Washington",
         "experience": "Rookie",
-        "statsHighlight": "33 REC, 523 YDS, 3 TD"
+        "statsHighlight": "34 REC, 542 YDS, 3 TD"
       },
       {
         "id": "p-cle-4870653",
@@ -33735,7 +33851,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Texas A&M",
         "experience": "Rookie",
-        "statsHighlight": "40 REC, 458 YDS, 1 TD"
+        "statsHighlight": "48 REC, 604 YDS, 2 TD"
       },
       {
         "id": "p-cle-4427963",
@@ -33774,6 +33890,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • DT #94 • Michigan • 2 yrs exp"
       },
       {
+        "id": "p-cle-5150249",
+        "name": "Justin Jefferson",
+        "position": "LB",
+        "number": 17,
+        "teamId": "cle",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5150249.png",
+        "status": "Active",
+        "college": "Alabama",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • LB #17 • Alabama • Rookie"
+      },
+      {
         "id": "p-cle-5085888",
         "name": "Easton Mascarenas-Arnold",
         "position": "LB",
@@ -33784,18 +33912,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "USC",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • LB #42 • USC • 2 yrs exp"
-      },
-      {
-        "id": "p-cle-4876017",
-        "name": "Carson Schwesinger",
-        "position": "LB",
-        "number": 49,
-        "teamId": "cle",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876017.png",
-        "status": "Active",
-        "college": "UCLA",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • LB #49 • UCLA • 2 yrs exp"
       },
       {
         "id": "p-cle-3110565",
@@ -33852,7 +33968,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 33,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569620.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Ohio State",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • S #33 • Ohio State • 4 yrs exp"
@@ -33999,19 +34115,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Tennessee",
         "experience": "2 yrs exp",
-        "statsHighlight": "19 CAR, 79 YDS"
-      },
-      {
-        "id": "p-cle-4722893",
-        "name": "Jaleel McLaughlin",
-        "position": "RB",
-        "number": 38,
-        "teamId": "cle",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4722893.png",
-        "status": "Active",
-        "college": "Youngstown State",
-        "experience": "4 yrs exp",
-        "statsHighlight": "RB #38 • Youngstown State • 4 yrs exp"
+        "statsHighlight": "26 CAR, 115 YDS, 1 TD"
       },
       {
         "id": "p-cle-4601080",
@@ -34020,7 +34124,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 23,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4601080.png",
-        "status": "IR",
+        "status": "Active",
         "college": "South Carolina",
         "experience": "2 yrs exp",
         "statsHighlight": "RB #23 • South Carolina • 2 yrs exp"
@@ -34044,7 +34148,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 11,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4613104.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Western Kentucky",
         "experience": "3 yrs exp",
         "statsHighlight": "WR #11 • Western Kentucky • 3 yrs exp"
@@ -34062,6 +34166,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #16 • Oklahoma State • 6 yrs exp"
       },
       {
+        "id": "p-cle-4712579",
+        "name": "Dillon Bell",
+        "position": "WR",
+        "number": 89,
+        "teamId": "cle",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4712579.png",
+        "status": "Active",
+        "college": "Georgia",
+        "experience": "Rookie",
+        "statsHighlight": "WR #89 • Georgia • Rookie"
+      },
+      {
+        "id": "p-cle-4708486",
+        "name": "Jimmy Horn Jr.",
+        "position": "WR",
+        "number": 0,
+        "teamId": "cle",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4708486.png",
+        "status": "Active",
+        "college": "Colorado",
+        "experience": "2 yrs exp",
+        "statsHighlight": "WR #0 • Colorado • 2 yrs exp"
+      },
+      {
         "id": "p-cle-4362018",
         "name": "Blake Whiteheart",
         "position": "TE",
@@ -34072,6 +34200,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Wake Forest",
         "experience": "4 yrs exp",
         "statsHighlight": "TE #86 • Wake Forest • 4 yrs exp"
+      },
+      {
+        "id": "p-cle-4685540",
+        "name": "Carsen Ryan",
+        "position": "TE",
+        "number": 48,
+        "teamId": "cle",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4685540.png",
+        "status": "Active",
+        "college": "BYU",
+        "experience": "Rookie",
+        "statsHighlight": "TE #48 • BYU • Rookie"
       },
       {
         "id": "p-cle-4565859",
@@ -34104,7 +34244,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 97,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3115336.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Tennessee",
         "experience": "10 yrs exp",
         "statsHighlight": "DE #97 • Tennessee • 10 yrs exp"
@@ -34120,18 +34260,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Tulane",
         "experience": "2 yrs exp",
         "statsHighlight": "DE #98 • Tulane • 2 yrs exp"
-      },
-      {
-        "id": "p-cle-4372463",
-        "name": "Jamree Kromah",
-        "position": "DE",
-        "number": 0,
-        "teamId": "cle",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372463.png",
-        "status": "Active",
-        "college": "James Madison",
-        "experience": "1 yr exp",
-        "statsHighlight": "DE #0 • James Madison • 1 yr exp"
       },
       {
         "id": "p-cle-4570119",
@@ -34182,18 +34310,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #93 • UCF • 5 yrs exp"
       },
       {
-        "id": "p-cle-5150249",
-        "name": "Justin Jefferson",
-        "position": "LB",
-        "number": 17,
-        "teamId": "cle",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5150249.png",
-        "status": "Active",
-        "college": "Alabama",
-        "experience": "Rookie",
-        "statsHighlight": "LB #17 • Alabama • Rookie"
-      },
-      {
         "id": "p-cle-4251125",
         "name": "Winston Reid",
         "position": "LB",
@@ -34204,6 +34320,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Weber State",
         "experience": "3 yrs exp",
         "statsHighlight": "LB #59 • Weber State • 3 yrs exp"
+      },
+      {
+        "id": "p-cle-4876017",
+        "name": "Carson Schwesinger",
+        "position": "LB",
+        "number": 49,
+        "teamId": "cle",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4876017.png",
+        "status": "Out",
+        "college": "UCLA",
+        "experience": "2 yrs exp",
+        "statsHighlight": "LB #49 • UCLA • 2 yrs exp"
       },
       {
         "id": "p-cle-4567242",
@@ -34218,18 +34346,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #54 • Ole Miss • 4 yrs exp"
       },
       {
-        "id": "p-cle-4374280",
-        "name": "Edefuan Ulofoshio",
-        "position": "LB",
-        "number": 54,
-        "teamId": "cle",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4374280.png",
-        "status": "IR",
-        "college": "Washington",
-        "experience": "2 yrs exp",
-        "statsHighlight": "LB #54 • Washington • 2 yrs exp"
-      },
-      {
         "id": "p-cle-4258599",
         "name": "Jeremiah Owusu-Koramoah",
         "position": "LB",
@@ -34240,6 +34356,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Notre Dame",
         "experience": "6 yrs exp",
         "statsHighlight": "LB #6 • Notre Dame • 6 yrs exp"
+      },
+      {
+        "id": "p-cle-4374280",
+        "name": "Edefuan Ulofoshio",
+        "position": "LB",
+        "number": 54,
+        "teamId": "cle",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4374280.png",
+        "status": "IR",
+        "college": "Washington",
+        "experience": "2 yrs exp",
+        "statsHighlight": "LB #54 • Washington • 2 yrs exp"
       },
       {
         "id": "p-cle-4360677",
@@ -34272,7 +34400,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 35,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4698598.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Missouri",
         "experience": "Rookie",
         "statsHighlight": "CB #35 • Missouri • Rookie"
@@ -34412,24 +34540,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
     "stadium": "Nissan Stadium",
     "record": {
-      "wins": 1,
-      "losses": 8,
+      "wins": 2,
+      "losses": 10,
       "ties": 0
     },
     "rankInDivision": "Active in AFC South",
     "nextGame": {
-      "week": 11,
-      "opponent": "Dallas Cowboys",
-      "opponentAbbr": "DAL",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+      "week": 14,
+      "opponent": "Detroit Lions",
+      "opponentAbbr": "DET",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
       "isHome": false,
-      "date": "Sun, Nov 22",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
       "network": "Fox",
       "broadcastNetwork": "Fox",
       "spread": "TEN Live Line",
-      "stadium": "AT&T Stadium",
-      "venue": "AT&T Stadium",
+      "stadium": "Ford Field",
+      "venue": "Ford Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -34557,10 +34685,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Dallas Cowboys",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "30-51",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 12,
@@ -34569,10 +34698,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Jacksonville Jaguars",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "20-37",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 13,
@@ -34581,10 +34711,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Washington Commanders",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "27-20",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -34649,69 +34780,95 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "ten-inj-4428557",
-        "playerName": "Tyjae Spears",
-        "position": "RB",
-        "teamId": "ten",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Tyjae Spears (RB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Tyjae Spears (RB) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "ten-inj-4871023",
-        "playerName": "Carnell Tate",
+        "id": "ten-inj-4431268",
+        "playerName": "Chimere Dike",
         "position": "WR",
         "teamId": "ten",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Carnell Tate (WR) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Carnell Tate (WR) is listed as Questionable (Undisclosed)."
+        "status": "IR",
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
+        "details": "Chimere Dike (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Chimere Dike (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "ten-inj-4240532",
-        "playerName": "Tony Adams",
+        "id": "ten-inj-4240920",
+        "playerName": "Dan Moore Jr.",
+        "position": "OT",
+        "teamId": "ten",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Dan Moore Jr. (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Dan Moore Jr. (OT) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ten-inj-4710661",
+        "playerName": "Chandler Zavala",
+        "position": "G",
+        "teamId": "ten",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Chandler Zavala (G) is listed as Out (Undisclosed).",
+        "practiceStatus": "Chandler Zavala (G) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ten-inj-4035663",
+        "playerName": "Terrell Burgess",
         "position": "S",
         "teamId": "ten",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Tony Adams (S) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Tony Adams (S) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Terrell Burgess (S) is listed as Out (Undisclosed).",
+        "practiceStatus": "Terrell Burgess (S) is listed as Out (Undisclosed)."
       },
       {
-        "id": "ten-inj-4870805",
-        "playerName": "Anthony Hill Jr.",
-        "position": "LB",
+        "id": "ten-inj-3120464",
+        "playerName": "John Franklin-Myers",
+        "position": "DE",
+        "teamId": "ten",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "John Franklin-Myers (DE) is listed as Out (Undisclosed).",
+        "practiceStatus": "John Franklin-Myers (DE) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "ten-inj-4367828",
+        "playerName": "Truman Jones",
+        "position": "DE",
         "teamId": "ten",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Anthony Hill Jr. (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Anthony Hill Jr. (LB) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Truman Jones (DE) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Truman Jones (DE) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "ten-inj-4695280",
-        "playerName": "Micah Robinson",
+        "id": "ten-inj-4369835",
+        "playerName": "Alontae Taylor",
         "position": "CB",
         "teamId": "ten",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Micah Robinson (CB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Micah Robinson (CB) is listed as Questionable (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Alontae Taylor (CB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Alontae Taylor (CB) is listed as Out (Undisclosed)."
       },
       {
         "id": "ten-inj-4585317",
@@ -34727,32 +34884,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Kendell Brooks (S) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "ten-inj-4710000",
-        "playerName": "Fernando Carmona",
-        "position": "G",
-        "teamId": "ten",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Fernando Carmona (G) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Fernando Carmona (G) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "ten-inj-4371940",
-        "playerName": "Milo Eifler",
-        "position": "LB",
-        "teamId": "ten",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Sep 8",
-        "updatedAt": "Sep 8",
-        "details": "Milo Eifler (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Milo Eifler (LB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
         "id": "ten-inj-4429058",
         "playerName": "Jaylen Harrell",
         "position": "LB",
@@ -34760,8 +34891,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Aug 19",
-        "updatedAt": "Aug 19",
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
         "details": "Jaylen Harrell (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jaylen Harrell (LB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -34777,19 +34908,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 19",
         "details": "Jaren Kanak (TE) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jaren Kanak (TE) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "ten-inj-2982313",
-        "playerName": "Tanoh Kpassagnon",
-        "position": "DE",
-        "teamId": "ten",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 31",
-        "updatedAt": "Aug 31",
-        "details": "Tanoh Kpassagnon (DE) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Tanoh Kpassagnon (DE) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "ten-inj-4569587",
@@ -34825,10 +34943,23 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Sep 29",
-        "updatedAt": "Sep 29",
+        "lastUpdated": "Dec 4",
+        "updatedAt": "Dec 4",
         "details": "Jackson Slater (G) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jackson Slater (G) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "ten-inj-4428557",
+        "playerName": "Tyjae Spears",
+        "position": "RB",
+        "teamId": "ten",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Tyjae Spears (RB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Tyjae Spears (RB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "ten-inj-3915398",
@@ -34867,7 +34998,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Miami",
         "experience": "2 yrs exp",
-        "statsHighlight": "29 CAR, 151 YDS, 2 TD"
+        "statsHighlight": "44 CAR, 204 YDS, 5 TD"
       },
       {
         "id": "p-ten-3916148",
@@ -34879,7 +35010,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Memphis",
         "experience": "8 yrs exp",
-        "statsHighlight": "142 CAR, 628 YDS, 6 TD"
+        "statsHighlight": "220 CAR, 918 YDS, 6 TD"
       },
       {
         "id": "p-ten-4428557",
@@ -34888,7 +35019,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 2,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428557.png",
-        "status": "Questionable",
+        "status": "IR",
         "college": "Tulane",
         "experience": "4 yrs exp",
         "statsHighlight": "22 CAR, 94 YDS"
@@ -34912,10 +35043,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 14,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4871023.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Ohio State",
         "experience": "Rookie",
-        "statsHighlight": "34 REC, 413 YDS, 1 TD"
+        "statsHighlight": "50 REC, 799 YDS, 3 TD"
       },
       {
         "id": "p-ten-4569587",
@@ -34939,19 +35070,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Stanford",
         "experience": "2 yrs exp",
-        "statsHighlight": "18 REC, 290 YDS, 1 TD"
+        "statsHighlight": "25 REC, 369 YDS, 3 TD"
       },
       {
-        "id": "p-ten-4431268",
-        "name": "Chimere Dike",
+        "id": "p-ten-4431353",
+        "name": "Xavier Restrepo",
         "position": "WR",
-        "number": 17,
+        "number": 87,
         "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431268.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431353.png",
         "status": "Active",
-        "college": "Florida",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • WR #17 • Florida • 2 yrs exp"
+        "college": "Miami",
+        "experience": "1 yr exp",
+        "statsHighlight": "Starter • WR #87 • Miami • 1 yr exp"
       },
       {
         "id": "p-ten-4686728",
@@ -34972,7 +35103,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 91,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3120464.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Stephen F. Austin",
         "experience": "9 yrs exp",
         "statsHighlight": "Starter • DE #91 • Stephen F. Austin • 9 yrs exp"
@@ -35044,7 +35175,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 53,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870805.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Texas",
         "experience": "Rookie",
         "statsHighlight": "Starter • LB #53 • Texas • Rookie"
@@ -35068,7 +35199,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 24,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4369835.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Tennessee",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #24 • Tennessee • 5 yrs exp"
@@ -35092,7 +35223,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 29,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240532.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Illinois",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • S #29 • Illinois • 5 yrs exp"
@@ -35128,22 +35259,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 75,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240920.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Texas A&M",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • OT #75 • Texas A&M • 6 yrs exp"
       },
       {
-        "id": "p-ten-4367202",
-        "name": "Atonio Mafi",
+        "id": "p-ten-4710000",
+        "name": "Fernando Carmona",
         "position": "G",
-        "number": 70,
+        "number": 66,
         "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367202.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710000.png",
         "status": "Active",
-        "college": "UCLA",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • G #70 • UCLA • 2 yrs exp"
+        "college": "Arkansas",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • G #66 • Arkansas • Rookie"
       },
       {
         "id": "p-ten-4710661",
@@ -35152,7 +35283,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 76,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710661.png",
-        "status": "Active",
+        "status": "Out",
         "college": "NC State",
         "experience": "4 yrs exp",
         "statsHighlight": "Starter • G #76 • NC State • 4 yrs exp"
@@ -35242,6 +35373,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #36 • Sacred Heart • 5 yrs exp"
       },
       {
+        "id": "p-ten-4240657",
+        "name": "Michael Carter",
+        "position": "RB",
+        "number": 35,
+        "teamId": "ten",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240657.png",
+        "status": "Active",
+        "college": "North Carolina",
+        "experience": "5 yrs exp",
+        "statsHighlight": "RB #35 • North Carolina • 5 yrs exp"
+      },
+      {
         "id": "p-ten-4429121",
         "name": "Kalel Mullings",
         "position": "RB",
@@ -35254,16 +35397,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #31 • Michigan • 2 yrs exp"
       },
       {
-        "id": "p-ten-4431353",
-        "name": "Xavier Restrepo",
+        "id": "p-ten-4431268",
+        "name": "Chimere Dike",
         "position": "WR",
-        "number": 87,
+        "number": 17,
         "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431353.png",
-        "status": "Active",
-        "college": "Miami",
-        "experience": "1 yr exp",
-        "statsHighlight": "WR #87 • Miami • 1 yr exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431268.png",
+        "status": "IR",
+        "college": "Florida",
+        "experience": "2 yrs exp",
+        "statsHighlight": "WR #17 • Florida • 2 yrs exp"
       },
       {
         "id": "p-ten-3916566",
@@ -35356,34 +35499,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 56,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367828.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Harvard",
         "experience": "2 yrs exp",
         "statsHighlight": "DE #56 • Harvard • 2 yrs exp"
       },
       {
-        "id": "p-ten-2982313",
-        "name": "Tanoh Kpassagnon",
-        "position": "DE",
-        "number": 58,
-        "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2982313.png",
-        "status": "IR",
-        "college": "Villanova",
-        "experience": "8 yrs exp",
-        "statsHighlight": "DE #58 • Villanova • 8 yrs exp"
-      },
-      {
-        "id": "p-ten-4045701",
-        "name": "Timmy Horne",
+        "id": "p-ten-5081785",
+        "name": "Jackie Marshall",
         "position": "DT",
-        "number": 94,
+        "number": 96,
         "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4045701.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5081785.png",
         "status": "Active",
-        "college": "Kansas State",
-        "experience": "4 yrs exp",
-        "statsHighlight": "DT #94 • Kansas State • 4 yrs exp"
+        "college": "Baylor",
+        "experience": "Rookie",
+        "statsHighlight": "DT #96 • Baylor • Rookie"
       },
       {
         "id": "p-ten-4429142",
@@ -35401,37 +35532,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-ten-4373956",
         "name": "Jonah Laulu",
         "position": "DT",
-        "number": 0,
+        "number": 96,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4373956.png",
         "status": "Active",
         "college": "Oklahoma",
         "experience": "3 yrs exp",
-        "statsHighlight": "DT #0 • Oklahoma • 3 yrs exp"
+        "statsHighlight": "DT #96 • Oklahoma • 3 yrs exp"
       },
       {
-        "id": "p-ten-5081785",
-        "name": "Jackie Marshall",
-        "position": "DT",
-        "number": 96,
-        "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5081785.png",
-        "status": "Active",
-        "college": "Baylor",
-        "experience": "Rookie",
-        "statsHighlight": "DT #96 • Baylor • Rookie"
-      },
-      {
-        "id": "p-ten-4567403",
-        "name": "Mohamoud Diabate",
+        "id": "p-ten-4426698",
+        "name": "Tatum Bethune",
         "position": "LB",
-        "number": 44,
+        "number": 48,
         "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567403.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426698.png",
         "status": "Active",
-        "college": "Utah",
-        "experience": "4 yrs exp",
-        "statsHighlight": "LB #44 • Utah • 4 yrs exp"
+        "college": "Florida State",
+        "experience": "Active Roster",
+        "statsHighlight": "LB #48 • Florida State • Active Roster"
       },
       {
         "id": "p-ten-4573318",
@@ -35458,18 +35577,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #52 • Miami • 3 yrs exp"
       },
       {
-        "id": "p-ten-4371940",
-        "name": "Milo Eifler",
-        "position": "LB",
-        "number": 45,
-        "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4371940.png",
-        "status": "IR",
-        "college": "Illinois",
-        "experience": "3 yrs exp",
-        "statsHighlight": "LB #45 • Illinois • 3 yrs exp"
-      },
-      {
         "id": "p-ten-4429058",
         "name": "Jaylen Harrell",
         "position": "LB",
@@ -35480,18 +35587,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Michigan",
         "experience": "3 yrs exp",
         "statsHighlight": "LB #92 • Michigan • 3 yrs exp"
-      },
-      {
-        "id": "p-ten-4361094",
-        "name": "Dominique Hampton",
-        "position": "LB",
-        "number": 40,
-        "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361094.png",
-        "status": "Active",
-        "college": "Washington",
-        "experience": "2 yrs exp",
-        "statsHighlight": "LB #40 • Washington • 2 yrs exp"
       },
       {
         "id": "p-ten-4570469",
@@ -35524,10 +35619,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 21,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4695280.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Tulane",
         "experience": "2 yrs exp",
         "statsHighlight": "CB #21 • Tulane • 2 yrs exp"
+      },
+      {
+        "id": "p-ten-4431426",
+        "name": "Corey Thornton",
+        "position": "CB",
+        "number": 47,
+        "teamId": "ten",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431426.png",
+        "status": "Active",
+        "college": "Louisville",
+        "experience": "2 yrs exp",
+        "statsHighlight": "CB #47 • Louisville • 2 yrs exp"
       },
       {
         "id": "p-ten-4035663",
@@ -35536,7 +35643,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 38,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035663.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Utah",
         "experience": "6 yrs exp",
         "statsHighlight": "S #38 • Utah • 6 yrs exp"
@@ -35554,6 +35661,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #28 • Colorado • 8 yrs exp"
       },
       {
+        "id": "p-ten-4373320",
+        "name": "Erick Hallett II",
+        "position": "S",
+        "number": 41,
+        "teamId": "ten",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4373320.png",
+        "status": "Active",
+        "college": "Pittsburgh",
+        "experience": "2 yrs exp",
+        "statsHighlight": "S #41 • Pittsburgh • 2 yrs exp"
+      },
+      {
         "id": "p-ten-4585317",
         "name": "Kendell Brooks",
         "position": "S",
@@ -35564,18 +35683,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Michigan State",
         "experience": "2 yrs exp",
         "statsHighlight": "S #30 • Michigan State • 2 yrs exp"
-      },
-      {
-        "id": "p-ten-4426987",
-        "name": "Brandon Crenshaw-Dickson",
-        "position": "OT",
-        "number": 78,
-        "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426987.png",
-        "status": "Active",
-        "college": "Florida",
-        "experience": "2 yrs exp",
-        "statsHighlight": "OT #78 • Florida • 2 yrs exp"
       },
       {
         "id": "p-ten-4258181",
@@ -35590,6 +35697,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "OT #59 • Cincinnati • 6 yrs exp"
       },
       {
+        "id": "p-ten-4426987",
+        "name": "Brandon Crenshaw-Dickson",
+        "position": "OT",
+        "number": 78,
+        "teamId": "ten",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426987.png",
+        "status": "Active",
+        "college": "Florida",
+        "experience": "2 yrs exp",
+        "statsHighlight": "OT #78 • Florida • 2 yrs exp"
+      },
+      {
+        "id": "p-ten-4367202",
+        "name": "Atonio Mafi",
+        "position": "G",
+        "number": 70,
+        "teamId": "ten",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4367202.png",
+        "status": "Active",
+        "college": "UCLA",
+        "experience": "2 yrs exp",
+        "statsHighlight": "G #70 • UCLA • 2 yrs exp"
+      },
+      {
         "id": "p-ten-4431252",
         "name": "Garrett Dellinger",
         "position": "G",
@@ -35600,18 +35731,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "LSU",
         "experience": "1 yr exp",
         "statsHighlight": "G #71 • LSU • 1 yr exp"
-      },
-      {
-        "id": "p-ten-4710000",
-        "name": "Fernando Carmona",
-        "position": "G",
-        "number": 66,
-        "teamId": "ten",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4710000.png",
-        "status": "IR",
-        "college": "Arkansas",
-        "experience": "Rookie",
-        "statsHighlight": "G #66 • Arkansas • Rookie"
       },
       {
         "id": "p-ten-4876319",
@@ -35676,24 +35795,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
     "stadium": "Gillette Stadium",
     "record": {
-      "wins": 5,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     "rankInDivision": "Active in AFC East",
     "nextGame": {
-      "week": 12,
-      "opponent": "Los Angeles Chargers",
-      "opponentAbbr": "LAC",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "isHome": false,
-      "date": "Sun, Nov 29",
-      "time": "1:05 PM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "week": 14,
+      "opponent": "Minnesota Vikings",
+      "opponentAbbr": "MIN",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+      "isHome": true,
+      "date": "Thu, Dec 10",
+      "time": "5:15 PM",
+      "network": "Prime Video",
+      "broadcastNetwork": "Prime Video",
       "spread": "NE Live Line",
-      "stadium": "SoFi Stadium",
-      "venue": "SoFi Stadium",
+      "stadium": "Gillette Stadium",
+      "venue": "Gillette Stadium",
       "countdownHours": 48
     },
     "schedule": [
@@ -35834,10 +35953,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Los Angeles Chargers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
         "isHome": false,
-        "timeOrScore": "1:05 PM",
+        "timeOrScore": "35-10",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -35846,10 +35966,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Buffalo Bills",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "26-24",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 14,
@@ -35914,30 +36035,30 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "ne-inj-4047646",
-        "playerName": "A.J. Brown",
+        "id": "ne-inj-4427095",
+        "playerName": "DeMario Douglas",
         "position": "WR",
         "teamId": "ne",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Doubtful",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "A.J. Brown (WR) is listed as Doubtful (Undisclosed).",
-        "practiceStatus": "A.J. Brown (WR) is listed as Doubtful (Undisclosed)."
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "DeMario Douglas (WR) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "DeMario Douglas (WR) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "ne-inj-4362890",
-        "playerName": "Ben Brown",
-        "position": "C",
+        "id": "ne-inj-4039505",
+        "playerName": "Reggie Gilliam",
+        "position": "FB",
         "teamId": "ne",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Ben Brown (C) is listed as Out (Undisclosed).",
-        "practiceStatus": "Ben Brown (C) is listed as Out (Undisclosed)."
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Reggie Gilliam (FB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Reggie Gilliam (FB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "ne-inj-4431452",
@@ -35947,23 +36068,36 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Drake Maye (QB) is listed as Out (Undisclosed).",
         "practiceStatus": "Drake Maye (QB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "ne-inj-4428394",
-        "playerName": "Walter Rouse",
-        "position": "OL",
+        "id": "ne-inj-16771",
+        "playerName": "Morgan Moses",
+        "position": "OT",
+        "teamId": "ne",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Morgan Moses (OT) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Morgan Moses (OT) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "ne-inj-4372030",
+        "playerName": "Christian Barmore",
+        "position": "DT",
         "teamId": "ne",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Walter Rouse (OL) is listed as Out (Undisclosed).",
-        "practiceStatus": "Walter Rouse (OL) is listed as Out (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Christian Barmore (DT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Christian Barmore (DT) is listed as Out (Undisclosed)."
       },
       {
         "id": "ne-inj-3916923",
@@ -35973,62 +36107,62 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
         "details": "Carlton Davis III (CB) is listed as Out (Undisclosed).",
         "practiceStatus": "Carlton Davis III (CB) is listed as Out (Undisclosed)."
       },
       {
-        "id": "ne-inj-3915525",
-        "playerName": "Dre'Mont Jones",
-        "position": "DE",
-        "teamId": "ne",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 15",
-        "updatedAt": "Nov 15",
-        "details": "Dre'Mont Jones (DE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Dre'Mont Jones (DE) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "ne-inj-4047941",
-        "playerName": "Brenden Schooler",
-        "position": "S",
-        "teamId": "ne",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 17",
-        "updatedAt": "Nov 17",
-        "details": "Brenden Schooler (S) is listed as Out (Undisclosed).",
-        "practiceStatus": "Brenden Schooler (S) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "ne-inj-3129446",
-        "playerName": "Robert Spillane",
+        "id": "ne-inj-4245273",
+        "playerName": "Christian Elliss",
         "position": "LB",
         "teamId": "ne",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "Questionable",
-        "lastUpdated": "Nov 15",
-        "updatedAt": "Nov 15",
-        "details": "Robert Spillane (LB) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Robert Spillane (LB) is listed as Questionable (Undisclosed)."
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Christian Elliss (LB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Christian Elliss (LB) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "ne-inj-4361432",
-        "playerName": "Romeo Doubs",
+        "id": "ne-inj-4241720",
+        "playerName": "Marcus Jones",
+        "position": "CB",
+        "teamId": "ne",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Marcus Jones (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Marcus Jones (CB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "ne-inj-4368113",
+        "playerName": "Charles Woods",
+        "position": "CB",
+        "teamId": "ne",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Charles Woods (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Charles Woods (CB) is listed as Questionable (Undisclosed)."
+      },
+      {
+        "id": "ne-inj-4047646",
+        "playerName": "A.J. Brown",
         "position": "WR",
         "teamId": "ne",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Oct 19",
-        "updatedAt": "Oct 19",
-        "details": "Romeo Doubs (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Romeo Doubs (WR) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Dec 3",
+        "updatedAt": "Dec 3",
+        "details": "A.J. Brown (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "A.J. Brown (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "ne-inj-4432710",
@@ -36038,8 +36172,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 14",
-        "updatedAt": "Nov 14",
+        "lastUpdated": "Dec 2",
+        "updatedAt": "Dec 2",
         "details": "TreVeyon Henderson (RB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "TreVeyon Henderson (RB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -36094,19 +36228,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Aug 31",
         "details": "Harold Landry III (LB) is listed as Out (Undisclosed).",
         "practiceStatus": "Harold Landry III (LB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "ne-inj-4676889",
-        "playerName": "Myles Montgomery",
-        "position": "RB",
-        "teamId": "ne",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Aug 19",
-        "updatedAt": "Aug 19",
-        "details": "Myles Montgomery (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Myles Montgomery (RB) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -36144,7 +36265,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma",
         "experience": "6 yrs exp",
-        "statsHighlight": "108 CAR, 403 YDS, 2 TD"
+        "statsHighlight": "143 CAR, 604 YDS, 5 TD"
       },
       {
         "id": "p-ne-4432710",
@@ -36159,16 +36280,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • RB #32 • Ohio State • 2 yrs exp"
       },
       {
-        "id": "p-ne-4047646",
-        "name": "A.J. Brown",
+        "id": "p-ne-4361432",
+        "name": "Romeo Doubs",
         "position": "WR",
-        "number": 1,
+        "number": 87,
         "teamId": "ne",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4047646.png",
-        "status": "Doubtful",
-        "college": "Ole Miss",
-        "experience": "8 yrs exp",
-        "statsHighlight": "Starter • WR #1 • Ole Miss • 8 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361432.png",
+        "status": "Active",
+        "college": "Nevada",
+        "experience": "5 yrs exp",
+        "statsHighlight": "Starter • WR #87 • Nevada • 5 yrs exp"
       },
       {
         "id": "p-ne-4427095",
@@ -36177,22 +36298,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 3,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427095.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Liberty",
         "experience": "4 yrs exp",
-        "statsHighlight": "32 REC, 438 YDS, 4 TD"
+        "statsHighlight": "39 REC, 532 YDS, 4 TD"
       },
       {
-        "id": "p-ne-4361432",
-        "name": "Romeo Doubs",
+        "id": "p-ne-4047646",
+        "name": "A.J. Brown",
         "position": "WR",
-        "number": 87,
+        "number": 1,
         "teamId": "ne",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361432.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4047646.png",
         "status": "IR",
-        "college": "Nevada",
-        "experience": "5 yrs exp",
-        "statsHighlight": "Starter • WR #87 • Nevada • 5 yrs exp"
+        "college": "Ole Miss",
+        "experience": "8 yrs exp",
+        "statsHighlight": "Starter • WR #1 • Ole Miss • 8 yrs exp"
       },
       {
         "id": "p-ne-3046439",
@@ -36204,7 +36325,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Arkansas",
         "experience": "11 yrs exp",
-        "statsHighlight": "34 REC, 383 YDS, 2 TD"
+        "statsHighlight": "41 REC, 454 YDS, 3 TD"
       },
       {
         "id": "p-ne-4686772",
@@ -36219,6 +36340,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #0 • Oregon • 4 yrs exp"
       },
       {
+        "id": "p-ne-4240391",
+        "name": "Tommy DeVito",
+        "position": "QB",
+        "number": 16,
+        "teamId": "ne",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
+        "status": "Active",
+        "college": "Illinois",
+        "experience": "4 yrs exp",
+        "statsHighlight": "52/79, 585 YDS, 5 TD, 2 INT"
+      },
+      {
         "id": "p-ne-2991662",
         "name": "Mack Hollins",
         "position": "WR",
@@ -36228,7 +36361,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "North Carolina",
         "experience": "10 yrs exp",
-        "statsHighlight": "23 REC, 293 YDS, 1 TD"
+        "statsHighlight": "31 REC, 367 YDS, 2 TD"
       },
       {
         "id": "p-ne-3915525",
@@ -36237,7 +36370,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 5,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3915525.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Ohio State",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • DE #5 • Ohio State • 8 yrs exp"
@@ -36249,7 +36382,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 90,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372030.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Alabama",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • DT #90 • Alabama • 6 yrs exp"
@@ -36285,7 +36418,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 53,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4245273.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Idaho",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • LB #53 • Idaho • 5 yrs exp"
@@ -36309,7 +36442,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 14,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3129446.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Western Michigan",
         "experience": "8 yrs exp",
         "statsHighlight": "Starter • LB #14 • Western Michigan • 8 yrs exp"
@@ -36333,7 +36466,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 25,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4241720.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Houston",
         "experience": "5 yrs exp",
         "statsHighlight": "Starter • CB #25 • Houston • 5 yrs exp"
@@ -36381,7 +36514,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 76,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/16771.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Virginia",
         "experience": "13 yrs exp",
         "statsHighlight": "Starter • OT #76 • Virginia • 13 yrs exp"
@@ -36399,16 +36532,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • OT #65 • TCU • 9 yrs exp"
       },
       {
-        "id": "p-ne-15718",
-        "name": "Greg Van Roten",
+        "id": "p-ne-4259646",
+        "name": "Alijah Vera-Tucker",
         "position": "G",
-        "number": 70,
+        "number": 75,
         "teamId": "ne",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/15718.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259646.png",
         "status": "Active",
-        "college": "Pennsylvania",
-        "experience": "12 yrs exp",
-        "statsHighlight": "Starter • G #70 • Pennsylvania • 12 yrs exp"
+        "college": "USC",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • G #75 • USC • 6 yrs exp"
       },
       {
         "id": "p-ne-4599198",
@@ -36465,22 +36598,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 44,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4039505.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Toledo",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • FB #44 • Toledo • 7 yrs exp"
-      },
-      {
-        "id": "p-ne-4240391",
-        "name": "Tommy DeVito",
-        "position": "QB",
-        "number": 16,
-        "teamId": "ne",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
-        "status": "Active",
-        "college": "Illinois",
-        "experience": "4 yrs exp",
-        "statsHighlight": "16/32, 132 YDS, 1 TD, 1 INT"
       },
       {
         "id": "p-ne-4431465",
@@ -36504,7 +36625,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Cincinnati",
         "experience": "2 yrs exp",
-        "statsHighlight": "60 CAR, 269 YDS, 1 TD"
+        "statsHighlight": "73 CAR, 313 YDS, 1 TD"
       },
       {
         "id": "p-ne-4698253",
@@ -36627,6 +36748,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DT #93 • Miami • 3 yrs exp"
       },
       {
+        "id": "p-ne-4567171",
+        "name": "Eric Gregory",
+        "position": "DT",
+        "number": 95,
+        "teamId": "ne",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567171.png",
+        "status": "Active",
+        "college": "Arkansas",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DT #95 • Arkansas • 2 yrs exp"
+      },
+      {
         "id": "p-ne-4890074",
         "name": "Erick Hunter",
         "position": "LB",
@@ -36663,16 +36796,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #54 • UCLA • 3 yrs exp"
       },
       {
-        "id": "p-ne-3122793",
-        "name": "Harold Landry III",
+        "id": "p-ne-4247722",
+        "name": "Benton Whitley",
         "position": "LB",
-        "number": 2,
+        "number": 42,
         "teamId": "ne",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3122793.png",
-        "status": "Out",
-        "college": "Boston College",
-        "experience": "9 yrs exp",
-        "statsHighlight": "LB #2 • Boston College • 9 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4247722.png",
+        "status": "Active",
+        "college": "Holy Cross",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #42 • Holy Cross • 4 yrs exp"
       },
       {
         "id": "p-ne-5085407",
@@ -36711,6 +36844,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #59 • Missouri • Rookie"
       },
       {
+        "id": "p-ne-3122793",
+        "name": "Harold Landry III",
+        "position": "LB",
+        "number": 2,
+        "teamId": "ne",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3122793.png",
+        "status": "Out",
+        "college": "Boston College",
+        "experience": "9 yrs exp",
+        "statsHighlight": "LB #2 • Boston College • 9 yrs exp"
+      },
+      {
         "id": "p-ne-4688779",
         "name": "Channing Canada",
         "position": "CB",
@@ -36729,7 +36874,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 22,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4368113.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "SMU",
         "experience": "3 yrs exp",
         "statsHighlight": "CB #22 • SMU • 3 yrs exp"
@@ -36777,7 +36922,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 41,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4047941.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Texas",
         "experience": "5 yrs exp",
         "statsHighlight": "S #41 • Texas • 5 yrs exp"
@@ -36843,18 +36988,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #71 • Michigan • 7 yrs exp"
       },
       {
-        "id": "p-ne-4259646",
-        "name": "Alijah Vera-Tucker",
-        "position": "G",
-        "number": 75,
-        "teamId": "ne",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259646.png",
-        "status": "IR",
-        "college": "USC",
-        "experience": "6 yrs exp",
-        "statsHighlight": "G #75 • USC • 6 yrs exp"
-      },
-      {
         "id": "p-ne-4916597",
         "name": "Andrew Rupcich",
         "position": "G",
@@ -36873,7 +37006,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 77,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362890.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Ole Miss",
         "experience": "4 yrs exp",
         "statsHighlight": "C #77 • Ole Miss • 4 yrs exp"
@@ -36885,7 +37018,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 72,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4428394.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Oklahoma",
         "experience": "3 yrs exp",
         "statsHighlight": "OL #72 • Oklahoma • 3 yrs exp"
@@ -36905,24 +37038,24 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
     "stadium": "MetLife Stadium",
     "record": {
-      "wins": 5,
-      "losses": 3,
+      "wins": 7,
+      "losses": 4,
       "ties": 1
     },
     "rankInDivision": "Active in NFC East",
     "nextGame": {
-      "week": 11,
-      "opponent": "Jacksonville Jaguars",
-      "opponentAbbr": "JAX",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-      "isHome": true,
-      "date": "Sun, Nov 22",
+      "week": 14,
+      "opponent": "Seattle Seahawks",
+      "opponentAbbr": "SEA",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "isHome": false,
+      "date": "Sun, Dec 13",
       "time": "1:25 PM",
-      "network": "CBS",
-      "broadcastNetwork": "CBS",
+      "network": "Fox",
+      "broadcastNetwork": "Fox",
       "spread": "NYG Live Line",
-      "stadium": "MetLife Stadium",
-      "venue": "MetLife Stadium",
+      "stadium": "Lumen Field",
+      "venue": "Lumen Field",
       "countdownHours": 48
     },
     "schedule": [
@@ -37050,10 +37183,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Jacksonville Jaguars",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
         "isHome": true,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "23-18",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -37062,10 +37196,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Indianapolis Colts",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
         "isHome": false,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "34-30",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -37074,10 +37209,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "San Francisco 49ers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "23-33",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -37142,17 +37278,43 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "nyg-inj-4360516",
-        "playerName": "Tyrone Tracy Jr.",
+        "id": "nyg-inj-4696981",
+        "playerName": "Cam Skattebo",
         "position": "RB",
         "teamId": "nyg",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 18",
-        "updatedAt": "Nov 18",
-        "details": "Tyrone Tracy Jr. (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Tyrone Tracy Jr. (RB) is listed as Injured Reserve (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Cam Skattebo (RB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Cam Skattebo (RB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "nyg-inj-4725996",
+        "playerName": "Abdul Carter",
+        "position": "LB",
+        "teamId": "nyg",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Abdul Carter (LB) is listed as Out (Undisclosed).",
+        "practiceStatus": "Abdul Carter (LB) is listed as Out (Undisclosed)."
+      },
+      {
+        "id": "nyg-inj-4921249",
+        "playerName": "Colton Hood",
+        "position": "CB",
+        "teamId": "nyg",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "Questionable",
+        "lastUpdated": "Dec 6",
+        "updatedAt": "Dec 6",
+        "details": "Colton Hood (CB) is listed as Questionable (Undisclosed).",
+        "practiceStatus": "Colton Hood (CB) is listed as Questionable (Undisclosed)."
       },
       {
         "id": "nyg-inj-4243389",
@@ -37201,8 +37363,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Aug 31",
-        "updatedAt": "Aug 31",
+        "lastUpdated": "Dec 5",
+        "updatedAt": "Dec 5",
         "details": "Korie Black (CB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Korie Black (CB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -37227,8 +37389,8 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Sep 30",
-        "updatedAt": "Sep 30",
+        "lastUpdated": "Dec 4",
+        "updatedAt": "Dec 4",
         "details": "Jaxson Dart (QB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jaxson Dart (QB) is listed as Injured Reserve (Undisclosed)."
       },
@@ -37285,43 +37447,30 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "DJ James (CB) is listed as Questionable (Undisclosed)."
       },
       {
-        "id": "nyg-inj-4424106",
-        "playerName": "Gunner Olszewski",
-        "position": "WR",
+        "id": "nyg-inj-4870914",
+        "playerName": "Francis Mauigoa",
+        "position": "OT",
         "teamId": "nyg",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Jun 1",
-        "updatedAt": "Jun 1",
-        "details": "Gunner Olszewski (WR) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Gunner Olszewski (WR) is listed as Injured Reserve (Undisclosed)."
+        "status": "Out",
+        "lastUpdated": "Dec 7",
+        "updatedAt": "Dec 7",
+        "details": "Francis Mauigoa (OT) is listed as Out (Undisclosed).",
+        "practiceStatus": "Francis Mauigoa (OT) is listed as Out (Undisclosed)."
       },
       {
-        "id": "nyg-inj-4368350",
-        "playerName": "Rico Payton",
+        "id": "nyg-inj-4361266",
+        "playerName": "Greg Newsome II",
         "position": "CB",
         "teamId": "nyg",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Jul 8",
-        "updatedAt": "Jul 8",
-        "details": "Rico Payton (CB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Rico Payton (CB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "nyg-inj-2574891",
-        "playerName": "Roy Robertson-Harris",
-        "position": "DT",
-        "teamId": "nyg",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Sep 8",
-        "updatedAt": "Sep 8",
-        "details": "Roy Robertson-Harris (DT) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Roy Robertson-Harris (DT) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 24",
+        "updatedAt": "Nov 24",
+        "details": "Greg Newsome II (CB) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Greg Newsome II (CB) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -37347,7 +37496,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Michigan",
         "experience": "3 yrs exp",
-        "statsHighlight": "66/104, 915 YDS, 2 TD, 2 INT"
+        "statsHighlight": "27 CAR, 122 YDS"
       },
       {
         "id": "p-nyg-4689114",
@@ -37362,28 +37511,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "26/34, 250 YDS, 3 TD"
       },
       {
-        "id": "p-nyg-4040761",
-        "name": "Devin Singletary",
-        "position": "RB",
-        "number": 26,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4040761.png",
-        "status": "Active",
-        "college": "Florida Atlantic",
-        "experience": "8 yrs exp",
-        "statsHighlight": "40 CAR, 114 YDS, 1 TD"
-      },
-      {
         "id": "p-nyg-4696981",
         "name": "Cam Skattebo",
         "position": "RB",
         "number": 44,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4696981.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Arizona State",
         "experience": "2 yrs exp",
-        "statsHighlight": "116 CAR, 496 YDS, 4 TD"
+        "statsHighlight": "143 CAR, 583 YDS, 4 TD"
       },
       {
         "id": "p-nyg-4360516",
@@ -37419,7 +37556,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "LSU",
         "experience": "3 yrs exp",
-        "statsHighlight": "58 REC, 692 YDS, 2 TD"
+        "statsHighlight": "71 REC, 851 YDS, 3 TD"
       },
       {
         "id": "p-nyg-4361050",
@@ -37431,7 +37568,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Coastal Carolina",
         "experience": "5 yrs exp",
-        "statsHighlight": "55 REC, 575 YDS, 7 TD"
+        "statsHighlight": "64 REC, 697 YDS, 8 TD"
       },
       {
         "id": "p-nyg-4035631",
@@ -37455,19 +37592,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Notre Dame",
         "experience": "Rookie",
-        "statsHighlight": "22 REC, 350 YDS, 1 TD"
-      },
-      {
-        "id": "p-nyg-4426542",
-        "name": "Darius Alexander",
-        "position": "DT",
-        "number": 91,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426542.png",
-        "status": "Active",
-        "college": "Toledo",
-        "experience": "2 yrs exp",
-        "statsHighlight": "Starter • DT #91 • Toledo • 2 yrs exp"
+        "statsHighlight": "30 REC, 539 YDS, 2 TD"
       },
       {
         "id": "p-nyg-16837",
@@ -37480,6 +37605,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Illinois State",
         "experience": "12 yrs exp",
         "statsHighlight": "Starter • DT #93 • Illinois State • 12 yrs exp"
+      },
+      {
+        "id": "p-nyg-5159928",
+        "name": "Bobby Jamison-Travis",
+        "position": "DT",
+        "number": 97,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5159928.png",
+        "status": "Active",
+        "college": "Auburn",
+        "experience": "Rookie",
+        "statsHighlight": "Starter • DT #97 • Auburn • Rookie"
       },
       {
         "id": "p-nyg-2977670",
@@ -37500,7 +37637,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 3,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4725996.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Penn State",
         "experience": "2 yrs exp",
         "statsHighlight": "Starter • LB #3 • Penn State • 2 yrs exp"
@@ -37554,18 +37691,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • CB #2 • Maryland • 4 yrs exp"
       },
       {
-        "id": "p-nyg-4361266",
-        "name": "Greg Newsome II",
-        "position": "CB",
-        "number": 20,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361266.png",
-        "status": "Active",
-        "college": "Northwestern",
-        "experience": "6 yrs exp",
-        "statsHighlight": "Starter • CB #20 • Northwestern • 6 yrs exp"
-      },
-      {
         "id": "p-nyg-4431321",
         "name": "Dru Phillips",
         "position": "CB",
@@ -37576,6 +37701,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Kentucky",
         "experience": "3 yrs exp",
         "statsHighlight": "Starter • CB #22 • Kentucky • 3 yrs exp"
+      },
+      {
+        "id": "p-nyg-4242547",
+        "name": "Paulson Adebo",
+        "position": "CB",
+        "number": 21,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242547.png",
+        "status": "Questionable",
+        "college": "Stanford",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • CB #21 • Stanford • 6 yrs exp"
       },
       {
         "id": "p-nyg-4373809",
@@ -37632,7 +37769,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 65,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4870914.png",
-        "status": "Questionable",
+        "status": "Out",
         "college": "Miami",
         "experience": "Rookie",
         "statsHighlight": "Starter • OT #65 • Miami • Rookie"
@@ -37719,19 +37856,31 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Florida State",
         "experience": "12 yrs exp",
-        "statsHighlight": "96/166, 1028 YDS, 8 TD, 5 INT"
+        "statsHighlight": "96/167, 1028 YDS, 8 TD, 5 INT"
+      },
+      {
+        "id": "p-nyg-4243322",
+        "name": "Jake Haener",
+        "position": "QB",
+        "number": 13,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243322.png",
+        "status": "Active",
+        "college": "Fresno State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "QB #13 • Fresno State • 3 yrs exp"
       },
       {
         "id": "p-nyg-4691889",
         "name": "Greg Desrosiers Jr.",
         "position": "RB",
-        "number": 0,
+        "number": 30,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4691889.png",
         "status": "Active",
         "college": "Memphis",
         "experience": "Rookie",
-        "statsHighlight": "RB #0 • Memphis • Rookie"
+        "statsHighlight": "RB #30 • Memphis • Rookie"
       },
       {
         "id": "p-nyg-4431562",
@@ -37749,25 +37898,25 @@ export const NFL_TEAMS: NFLTeam[] = [
         "id": "p-nyg-4427278",
         "name": "Xavier Gipson",
         "position": "WR",
-        "number": 0,
+        "number": 80,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427278.png",
         "status": "Active",
         "college": "Stephen F. Austin",
         "experience": "4 yrs exp",
-        "statsHighlight": "WR #0 • Stephen F. Austin • 4 yrs exp"
+        "statsHighlight": "WR #80 • Stephen F. Austin • 4 yrs exp"
       },
       {
         "id": "p-nyg-4692590",
         "name": "Jalin Hyatt",
         "position": "WR",
-        "number": 13,
+        "number": 81,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4692590.png",
         "status": "Active",
         "college": "Tennessee",
         "experience": "4 yrs exp",
-        "statsHighlight": "WR #13 • Tennessee • 4 yrs exp"
+        "statsHighlight": "WR #81 • Tennessee • 4 yrs exp"
       },
       {
         "id": "p-nyg-4243389",
@@ -37818,18 +37967,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "WR #83 • Louisiana • 2 yrs exp"
       },
       {
-        "id": "p-nyg-4429148",
-        "name": "Theo Johnson",
-        "position": "TE",
-        "number": 84,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429148.png",
-        "status": "Active",
-        "college": "Penn State",
-        "experience": "3 yrs exp",
-        "statsHighlight": "TE #84 • Penn State • 3 yrs exp"
-      },
-      {
         "id": "p-nyg-2531358",
         "name": "Chris Manhertz",
         "position": "TE",
@@ -37854,6 +37991,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "TE #86 • Nebraska • 2 yrs exp"
       },
       {
+        "id": "p-nyg-4429148",
+        "name": "Theo Johnson",
+        "position": "TE",
+        "number": 84,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429148.png",
+        "status": "Active",
+        "college": "Penn State",
+        "experience": "3 yrs exp",
+        "statsHighlight": "TE #84 • Penn State • 3 yrs exp"
+      },
+      {
         "id": "p-nyg-4036132",
         "name": "Chauncey Golston",
         "position": "DE",
@@ -37866,16 +38015,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "DE #57 • Iowa • 6 yrs exp"
       },
       {
-        "id": "p-nyg-5159928",
-        "name": "Bobby Jamison-Travis",
-        "position": "DT",
-        "number": 97,
+        "id": "p-nyg-2974348",
+        "name": "Dean Lowry",
+        "position": "DE",
+        "number": 75,
         "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5159928.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2974348.png",
         "status": "Active",
-        "college": "Auburn",
-        "experience": "Rookie",
-        "statsHighlight": "DT #97 • Auburn • Rookie"
+        "college": "Northwestern",
+        "experience": "11 yrs exp",
+        "statsHighlight": "DE #75 • Northwestern • 11 yrs exp"
+      },
+      {
+        "id": "p-nyg-4426542",
+        "name": "Darius Alexander",
+        "position": "DT",
+        "number": 91,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4426542.png",
+        "status": "Active",
+        "college": "Toledo",
+        "experience": "2 yrs exp",
+        "statsHighlight": "DT #91 • Toledo • 2 yrs exp"
       },
       {
         "id": "p-nyg-5144942",
@@ -37914,18 +38075,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #46 • Western Michigan • 4 yrs exp"
       },
       {
-        "id": "p-nyg-4427207",
-        "name": "Trace Ford",
-        "position": "LB",
-        "number": 48,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427207.png",
-        "status": "Active",
-        "college": "Oklahoma",
-        "experience": "1 yr exp",
-        "statsHighlight": "LB #48 • Oklahoma • 1 yr exp"
-      },
-      {
         "id": "p-nyg-4876380",
         "name": "Jack Kelly",
         "position": "LB",
@@ -37936,6 +38085,42 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "BYU",
         "experience": "Rookie",
         "statsHighlight": "LB #51 • BYU • Rookie"
+      },
+      {
+        "id": "p-nyg-13976",
+        "name": "Von Miller",
+        "position": "LB",
+        "number": 38,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/13976.png",
+        "status": "Active",
+        "college": "Texas A&M",
+        "experience": "16 yrs exp",
+        "statsHighlight": "LB #38 • Texas A&M • 16 yrs exp"
+      },
+      {
+        "id": "p-nyg-3042476",
+        "name": "Dawuane Smoot",
+        "position": "LB",
+        "number": 96,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3042476.png",
+        "status": "Active",
+        "college": "Illinois",
+        "experience": "10 yrs exp",
+        "statsHighlight": "LB #96 • Illinois • 10 yrs exp"
+      },
+      {
+        "id": "p-nyg-4427207",
+        "name": "Trace Ford",
+        "position": "LB",
+        "number": 48,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4427207.png",
+        "status": "Active",
+        "college": "Oklahoma",
+        "experience": "1 yr exp",
+        "statsHighlight": "LB #48 • Oklahoma • 1 yr exp"
       },
       {
         "id": "p-nyg-4040615",
@@ -37968,10 +38153,22 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 12,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4921249.png",
-        "status": "Active",
+        "status": "Questionable",
         "college": "Tennessee",
         "experience": "Rookie",
         "statsHighlight": "CB #12 • Tennessee • Rookie"
+      },
+      {
+        "id": "p-nyg-4429281",
+        "name": "Korie Black",
+        "position": "CB",
+        "number": 23,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429281.png",
+        "status": "IR",
+        "college": "Oklahoma State",
+        "experience": "2 yrs exp",
+        "statsHighlight": "CB #23 • Oklahoma State • 2 yrs exp"
       },
       {
         "id": "p-nyg-4427636",
@@ -37986,30 +38183,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #31 • Ball State • 3 yrs exp"
       },
       {
-        "id": "p-nyg-4242547",
-        "name": "Paulson Adebo",
-        "position": "CB",
-        "number": 21,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4242547.png",
-        "status": "Questionable",
-        "college": "Stanford",
-        "experience": "6 yrs exp",
-        "statsHighlight": "CB #21 • Stanford • 6 yrs exp"
-      },
-      {
-        "id": "p-nyg-4429281",
-        "name": "Korie Black",
-        "position": "CB",
-        "number": 38,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4429281.png",
-        "status": "IR",
-        "college": "Oklahoma State",
-        "experience": "2 yrs exp",
-        "statsHighlight": "CB #38 • Oklahoma State • 2 yrs exp"
-      },
-      {
         "id": "p-nyg-5151880",
         "name": "Thaddeus Dixon",
         "position": "CB",
@@ -38020,6 +38193,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "North Carolina",
         "experience": "Rookie",
         "statsHighlight": "CB #39 • North Carolina • Rookie"
+      },
+      {
+        "id": "p-nyg-4361266",
+        "name": "Greg Newsome II",
+        "position": "CB",
+        "number": 20,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4361266.png",
+        "status": "IR",
+        "college": "Northwestern",
+        "experience": "6 yrs exp",
+        "statsHighlight": "CB #20 • Northwestern • 6 yrs exp"
       },
       {
         "id": "p-nyg-4361834",
@@ -38058,30 +38243,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "CB #36 • Auburn • 1 yr exp"
       },
       {
-        "id": "p-nyg-4430261",
-        "name": "Tyler Nubin",
-        "position": "S",
-        "number": 27,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430261.png",
-        "status": "Active",
-        "college": "Minnesota",
-        "experience": "3 yrs exp",
-        "statsHighlight": "S #27 • Minnesota • 3 yrs exp"
-      },
-      {
-        "id": "p-nyg-4240706",
-        "name": "Jason Pinnock",
-        "position": "S",
-        "number": 25,
-        "teamId": "nyg",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4240706.png",
-        "status": "Active",
-        "college": "Pittsburgh",
-        "experience": "6 yrs exp",
-        "statsHighlight": "S #25 • Pittsburgh • 6 yrs exp"
-      },
-      {
         "id": "p-nyg-3932901",
         "name": "Elijah Campbell",
         "position": "S",
@@ -38094,16 +38255,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "S #28 • Northern Iowa • 6 yrs exp"
       },
       {
+        "id": "p-nyg-4430261",
+        "name": "Tyler Nubin",
+        "position": "S",
+        "number": 27,
+        "teamId": "nyg",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430261.png",
+        "status": "Active",
+        "college": "Minnesota",
+        "experience": "3 yrs exp",
+        "statsHighlight": "S #27 • Minnesota • 3 yrs exp"
+      },
+      {
         "id": "p-nyg-4334405",
         "name": "Tavierre Thomas",
         "position": "S",
-        "number": 0,
+        "number": 37,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4334405.png",
-        "status": "Active",
+        "status": "Out",
         "college": "Ferris State",
         "experience": "Active Roster",
-        "statsHighlight": "S #0 • Ferris State • Active Roster"
+        "statsHighlight": "S #37 • Ferris State • Active Roster"
       },
       {
         "id": "p-nyg-4258237",
@@ -38192,21 +38365,21 @@ export const NFL_TEAMS: NFLTeam[] = [
     "logoUrl": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
     "stadium": "Bank of America Stadium",
     "record": {
-      "wins": 4,
-      "losses": 5,
+      "wins": 6,
+      "losses": 6,
       "ties": 0
     },
     "rankInDivision": "Active in NFC South",
     "nextGame": {
-      "week": 11,
-      "opponent": "Baltimore Ravens",
-      "opponentAbbr": "BAL",
-      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+      "week": 14,
+      "opponent": "New Orleans Saints",
+      "opponentAbbr": "NO",
+      "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
       "isHome": true,
-      "date": "Sun, Nov 22",
+      "date": "Sun, Dec 13",
       "time": "10:00 AM",
-      "network": "Fox",
-      "broadcastNetwork": "Fox",
+      "network": "CBS",
+      "broadcastNetwork": "CBS",
       "spread": "CAR Live Line",
       "stadium": "Bank of America Stadium",
       "venue": "Bank of America Stadium",
@@ -38337,10 +38510,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Baltimore Ravens",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
         "isHome": true,
-        "timeOrScore": "10:00 AM",
+        "timeOrScore": "35-33",
         "tvNetwork": "Fox",
         "broadcastNetwork": "Fox",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 12,
@@ -38349,10 +38523,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Tampa Bay Buccaneers",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
         "isHome": false,
-        "timeOrScore": "5:15 PM",
+        "timeOrScore": "38-20",
         "tvNetwork": "ESPN",
         "broadcastNetwork": "ESPN",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "W"
       },
       {
         "week": 13,
@@ -38361,10 +38536,11 @@ export const NFL_TEAMS: NFLTeam[] = [
         "opponent": "Minnesota Vikings",
         "opponentLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
         "isHome": false,
-        "timeOrScore": "1:25 PM",
+        "timeOrScore": "17-30",
         "tvNetwork": "CBS",
         "broadcastNetwork": "CBS",
-        "status": "SCHEDULED"
+        "status": "FINAL",
+        "result": "L"
       },
       {
         "week": 14,
@@ -38429,71 +38605,6 @@ export const NFL_TEAMS: NFLTeam[] = [
     ],
     "injuries": [
       {
-        "id": "car-inj-4256062",
-        "playerName": "Brady Christensen",
-        "position": "G",
-        "teamId": "car",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Nov 14",
-        "updatedAt": "Nov 14",
-        "details": "Brady Christensen (G) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Brady Christensen (G) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "car-inj-4372780",
-        "playerName": "Tommy Tremble",
-        "position": "TE",
-        "teamId": "car",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Tommy Tremble (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Tommy Tremble (TE) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "car-inj-2576925",
-        "playerName": "Darren Waller",
-        "position": "TE",
-        "teamId": "car",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Questionable",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Darren Waller (TE) is listed as Questionable (Undisclosed).",
-        "practiceStatus": "Darren Waller (TE) is listed as Questionable (Undisclosed)."
-      },
-      {
-        "id": "car-inj-3117253",
-        "playerName": "Bobby Okereke",
-        "position": "LB",
-        "teamId": "car",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Bobby Okereke (LB) is listed as Out (Undisclosed).",
-        "practiceStatus": "Bobby Okereke (LB) is listed as Out (Undisclosed)."
-      },
-      {
-        "id": "car-inj-4035462",
-        "playerName": "Isaiah Simmons",
-        "position": "S",
-        "teamId": "car",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "Out",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Isaiah Simmons (S) is listed as Out (Undisclosed).",
-        "practiceStatus": "Isaiah Simmons (S) is listed as Out (Undisclosed)."
-      },
-      {
         "id": "car-inj-5091739",
         "playerName": "Chris Brazzell II",
         "position": "WR",
@@ -38507,17 +38618,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Chris Brazzell II (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "car-inj-4678008",
-        "playerName": "Jonathon Brooks",
-        "position": "RB",
+        "id": "car-inj-4256062",
+        "playerName": "Brady Christensen",
+        "position": "G",
         "teamId": "car",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Jonathon Brooks (RB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Jonathon Brooks (RB) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Nov 24",
+        "updatedAt": "Nov 24",
+        "details": "Brady Christensen (G) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Brady Christensen (G) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "car-inj-4427132",
@@ -38553,23 +38664,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 9",
-        "updatedAt": "Nov 9",
+        "lastUpdated": "Dec 1",
+        "updatedAt": "Dec 1",
         "details": "Jaycee Horn (CB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Jaycee Horn (CB) is listed as Injured Reserve (Undisclosed)."
-      },
-      {
-        "id": "car-inj-4714157",
-        "playerName": "Thomas Incoom",
-        "position": "LB",
-        "teamId": "car",
-        "injury": "Undisclosed",
-        "injuryType": "Undisclosed",
-        "status": "IR",
-        "lastUpdated": "Oct 24",
-        "updatedAt": "Oct 24",
-        "details": "Thomas Incoom (LB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Thomas Incoom (LB) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "car-inj-4687513",
@@ -38585,17 +38683,17 @@ export const NFL_TEAMS: NFLTeam[] = [
         "practiceStatus": "Cam Jackson (DT) is listed as Injured Reserve (Undisclosed)."
       },
       {
-        "id": "car-inj-3917853",
-        "playerName": "Mike Jackson",
-        "position": "CB",
+        "id": "car-inj-4430034",
+        "playerName": "Xavier Legette",
+        "position": "WR",
         "teamId": "car",
         "injury": "Undisclosed",
         "injuryType": "Undisclosed",
         "status": "IR",
-        "lastUpdated": "Nov 20",
-        "updatedAt": "Nov 20",
-        "details": "Mike Jackson (CB) is listed as Injured Reserve (Undisclosed).",
-        "practiceStatus": "Mike Jackson (CB) is listed as Injured Reserve (Undisclosed)."
+        "lastUpdated": "Dec 2",
+        "updatedAt": "Dec 2",
+        "details": "Xavier Legette (WR) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Xavier Legette (WR) is listed as Injured Reserve (Undisclosed)."
       },
       {
         "id": "car-inj-2973051",
@@ -38622,6 +38720,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "updatedAt": "Jul 24",
         "details": "Nic Scourton (LB) is listed as Injured Reserve (Undisclosed).",
         "practiceStatus": "Nic Scourton (LB) is listed as Injured Reserve (Undisclosed)."
+      },
+      {
+        "id": "car-inj-4035462",
+        "playerName": "Isaiah Simmons",
+        "position": "S",
+        "teamId": "car",
+        "injury": "Undisclosed",
+        "injuryType": "Undisclosed",
+        "status": "IR",
+        "lastUpdated": "Nov 21",
+        "updatedAt": "Nov 21",
+        "details": "Isaiah Simmons (S) is listed as Injured Reserve (Undisclosed).",
+        "practiceStatus": "Isaiah Simmons (S) is listed as Injured Reserve (Undisclosed)."
       }
     ],
     "highlights": [
@@ -38647,7 +38758,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Alabama",
         "experience": "4 yrs exp",
-        "statsHighlight": "12 CAR, 48 YDS, 1 TD"
+        "statsHighlight": "14 CAR, 46 YDS, 1 TD"
+      },
+      {
+        "id": "p-car-4678008",
+        "name": "Jonathon Brooks",
+        "position": "RB",
+        "number": 25,
+        "teamId": "car",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4678008.png",
+        "status": "Active",
+        "college": "Texas",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • RB #25 • Texas • 3 yrs exp"
       },
       {
         "id": "p-car-4241416",
@@ -38659,19 +38782,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Oklahoma State",
         "experience": "6 yrs exp",
-        "statsHighlight": "161 CAR, 711 YDS, 7 TD"
-      },
-      {
-        "id": "p-car-4678008",
-        "name": "Jonathon Brooks",
-        "position": "RB",
-        "number": 25,
-        "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4678008.png",
-        "status": "IR",
-        "college": "Texas",
-        "experience": "3 yrs exp",
-        "statsHighlight": "Starter • RB #25 • Texas • 3 yrs exp"
+        "statsHighlight": "224 CAR, 1080 YDS, 12 TD"
       },
       {
         "id": "p-car-4695883",
@@ -38683,19 +38794,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Holy Cross",
         "experience": "3 yrs exp",
-        "statsHighlight": "31 REC, 393 YDS, 3 TD"
-      },
-      {
-        "id": "p-car-4430034",
-        "name": "Xavier Legette",
-        "position": "WR",
-        "number": 17,
-        "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430034.png",
-        "status": "Active",
-        "college": "South Carolina",
-        "experience": "3 yrs exp",
-        "statsHighlight": "Starter • WR #17 • South Carolina • 3 yrs exp"
+        "statsHighlight": "42 REC, 612 YDS, 4 TD"
       },
       {
         "id": "p-car-4685472",
@@ -38707,7 +38806,19 @@ export const NFL_TEAMS: NFLTeam[] = [
         "status": "Active",
         "college": "Arizona",
         "experience": "2 yrs exp",
-        "statsHighlight": "49 REC, 660 YDS, 3 TD"
+        "statsHighlight": "66 REC, 902 YDS, 5 TD"
+      },
+      {
+        "id": "p-car-4430034",
+        "name": "Xavier Legette",
+        "position": "WR",
+        "number": 17,
+        "teamId": "car",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4430034.png",
+        "status": "IR",
+        "college": "South Carolina",
+        "experience": "3 yrs exp",
+        "statsHighlight": "Starter • WR #17 • South Carolina • 3 yrs exp"
       },
       {
         "id": "p-car-4431588",
@@ -38764,7 +38875,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 82,
         "teamId": "car",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372780.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Notre Dame",
         "experience": "6 yrs exp",
         "statsHighlight": "Starter • TE #82 • Notre Dame • 6 yrs exp"
@@ -38824,7 +38935,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 58,
         "teamId": "car",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3117253.png",
-        "status": "Out",
+        "status": "Active",
         "college": "Stanford",
         "experience": "7 yrs exp",
         "statsHighlight": "Starter • LB #58 • Stanford • 7 yrs exp"
@@ -38842,16 +38953,16 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "Starter • LB #5 • Miami • 6 yrs exp"
       },
       {
-        "id": "p-car-5151083",
-        "name": "Will Lee III",
+        "id": "p-car-3917853",
+        "name": "Mike Jackson",
         "position": "CB",
-        "number": 24,
+        "number": 2,
         "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5151083.png",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917853.png",
         "status": "Active",
-        "college": "Texas A&M",
-        "experience": "Rookie",
-        "statsHighlight": "Starter • CB #24 • Texas A&M • Rookie"
+        "college": "Miami",
+        "experience": "6 yrs exp",
+        "statsHighlight": "Starter • CB #2 • Miami • 6 yrs exp"
       },
       {
         "id": "p-car-4697636",
@@ -39046,18 +39157,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "RB #34 • Ohio • 1 yr exp"
       },
       {
-        "id": "p-car-4239934",
-        "name": "AJ Dillon",
-        "position": "RB",
-        "number": 28,
-        "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4239934.png",
-        "status": "Active",
-        "college": "Boston College",
-        "experience": "7 yrs exp",
-        "statsHighlight": "17 CAR, 43 YDS"
-      },
-      {
         "id": "p-car-4360763",
         "name": "Brycen Tremayne",
         "position": "WR",
@@ -39100,10 +39199,10 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 88,
         "teamId": "car",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2576925.png",
-        "status": "Questionable",
+        "status": "Active",
         "college": "Georgia Tech",
         "experience": "9 yrs exp",
-        "statsHighlight": "25 REC, 323 YDS, 4 TD"
+        "statsHighlight": "32 REC, 410 YDS, 5 TD"
       },
       {
         "id": "p-car-4683243",
@@ -39226,6 +39325,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #3 • Ole Miss • 2 yrs exp"
       },
       {
+        "id": "p-car-4714157",
+        "name": "Thomas Incoom",
+        "position": "LB",
+        "number": 48,
+        "teamId": "car",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4714157.png",
+        "status": "Active",
+        "college": "Central Michigan",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #48 • Central Michigan • 4 yrs exp"
+      },
+      {
         "id": "p-car-4880613",
         "name": "Bam Martin-Scott",
         "position": "LB",
@@ -39236,18 +39347,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "South Carolina",
         "experience": "2 yrs exp",
         "statsHighlight": "LB #54 • South Carolina • 2 yrs exp"
-      },
-      {
-        "id": "p-car-4714157",
-        "name": "Thomas Incoom",
-        "position": "LB",
-        "number": 48,
-        "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4714157.png",
-        "status": "IR",
-        "college": "Central Michigan",
-        "experience": "4 yrs exp",
-        "statsHighlight": "LB #48 • Central Michigan • 4 yrs exp"
       },
       {
         "id": "p-car-4833355",
@@ -39262,6 +39361,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #11 • Texas A&M • 2 yrs exp"
       },
       {
+        "id": "p-car-4360773",
+        "name": "Nick Hampton",
+        "position": "LB",
+        "number": 39,
+        "teamId": "car",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360773.png",
+        "status": "Active",
+        "college": "App State",
+        "experience": "4 yrs exp",
+        "statsHighlight": "LB #39 • App State • 4 yrs exp"
+      },
+      {
         "id": "p-car-4034959",
         "name": "Jeremiah Moon",
         "position": "LB",
@@ -39274,16 +39385,28 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "LB #56 • Florida • 3 yrs exp"
       },
       {
-        "id": "p-car-3917853",
-        "name": "Mike Jackson",
-        "position": "CB",
-        "number": 2,
+        "id": "p-car-4567416",
+        "name": "Ja'Markis Weston",
+        "position": "LB",
+        "number": 47,
         "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917853.png",
-        "status": "IR",
-        "college": "Miami",
-        "experience": "6 yrs exp",
-        "statsHighlight": "CB #2 • Miami • 6 yrs exp"
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567416.png",
+        "status": "Active",
+        "college": "Florida",
+        "experience": "2 yrs exp",
+        "statsHighlight": "LB #47 • Florida • 2 yrs exp"
+      },
+      {
+        "id": "p-car-5151083",
+        "name": "Will Lee III",
+        "position": "CB",
+        "number": 24,
+        "teamId": "car",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5151083.png",
+        "status": "Active",
+        "college": "Texas A&M",
+        "experience": "Rookie",
+        "statsHighlight": "CB #24 • Texas A&M • Rookie"
       },
       {
         "id": "p-car-4244607",
@@ -39296,18 +39419,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Missouri",
         "experience": "5 yrs exp",
         "statsHighlight": "CB #29 • Missouri • 5 yrs exp"
-      },
-      {
-        "id": "p-car-4431426",
-        "name": "Corey Thornton",
-        "position": "CB",
-        "number": 31,
-        "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4431426.png",
-        "status": "Active",
-        "college": "Louisville",
-        "experience": "2 yrs exp",
-        "statsHighlight": "CB #31 • Louisville • 2 yrs exp"
       },
       {
         "id": "p-car-5225251",
@@ -39352,7 +39463,7 @@ export const NFL_TEAMS: NFLTeam[] = [
         "number": 27,
         "teamId": "car",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4035462.png",
-        "status": "Out",
+        "status": "IR",
         "college": "Clemson",
         "experience": "6 yrs exp",
         "statsHighlight": "S #27 • Clemson • 6 yrs exp"
@@ -39418,18 +39529,6 @@ export const NFL_TEAMS: NFLTeam[] = [
         "statsHighlight": "G #70 • BYU • 6 yrs exp"
       },
       {
-        "id": "p-car-4576075",
-        "name": "Corey Bullock",
-        "position": "C",
-        "number": 67,
-        "teamId": "car",
-        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4576075.png",
-        "status": "Active",
-        "college": "Maryland",
-        "experience": "2 yrs exp",
-        "statsHighlight": "C #67 • Maryland • 2 yrs exp"
-      },
-      {
         "id": "p-car-4874515",
         "name": "Sam Hecht",
         "position": "C",
@@ -39440,6 +39539,18 @@ export const NFL_TEAMS: NFLTeam[] = [
         "college": "Kansas State",
         "experience": "Rookie",
         "statsHighlight": "C #75 • Kansas State • Rookie"
+      },
+      {
+        "id": "p-car-4576075",
+        "name": "Corey Bullock",
+        "position": "C",
+        "number": 67,
+        "teamId": "car",
+        "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4576075.png",
+        "status": "Active",
+        "college": "Maryland",
+        "experience": "2 yrs exp",
+        "statsHighlight": "C #67 • Maryland • 2 yrs exp"
       }
     ]
   }
