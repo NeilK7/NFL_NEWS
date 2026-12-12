@@ -89,6 +89,16 @@ export async function GET(req: Request) {
 
     let rotowire: { headline: string; story: string } | null = null;
     let news: { headline: string; description: string; published: string; link: string }[] = [];
+    let injuryReport: {
+      status: string;
+      shortCode: string;
+      bodyPart: string;
+      detail: string;
+      returnDate: string;
+      shortComment: string;
+      longComment: string;
+      updatedDate: string;
+    } | null = null;
 
     if (espnId) {
       const [bioRes, ovRes] = await Promise.all([
@@ -107,6 +117,80 @@ export async function GET(req: Request) {
           const bd = await bioRes.json();
           const a = bd?.athlete;
           if (a) {
+            // Determine TRUE injury status from a.injuries[0] first — ESPN often sets a.status.name="Day-To-Day" even for IR players!
+            let trueStatus = a.status?.name || bio.status;
+            const latestInj = Array.isArray(a.injuries) && a.injuries.length > 0 ? a.injuries[0] : null;
+            if (latestInj) {
+              const rawInjStatus = String(
+                latestInj.status || latestInj.type?.description || ""
+              ).trim();
+              const lowerStatus = rawInjStatus.toLowerCase();
+              const isIR =
+                lowerStatus.includes("injured reserve") ||
+                lowerStatus === "ir" ||
+                latestInj.type?.abbreviation === "IR" ||
+                latestInj.details?.fantasyStatus?.abbreviation === "IR";
+              const isPUP = lowerStatus.includes("pup") || lowerStatus.includes("physically unable");
+              const isOut = lowerStatus.includes("out");
+              const isDoubtful = lowerStatus.includes("doubtful");
+              const isQuestionable = lowerStatus.includes("questionable");
+
+              let shortCode = "Q";
+              if (isIR) {
+                trueStatus = "IR (Injured Reserve)";
+                shortCode = "IR";
+              } else if (isPUP) {
+                trueStatus = "PUP (Out)";
+                shortCode = "PUP";
+              } else if (isOut) {
+                trueStatus = "Out";
+                shortCode = "OUT";
+              } else if (isDoubtful) {
+                trueStatus = "Doubtful";
+                shortCode = "D";
+              } else if (isQuestionable) {
+                trueStatus = "Questionable";
+                shortCode = "Q";
+              } else if (rawInjStatus) {
+                trueStatus = rawInjStatus;
+                shortCode = rawInjStatus.slice(0, 4).toUpperCase();
+              }
+
+              const side = latestInj.details?.side ? `${latestInj.details.side} ` : "";
+              const typePart = latestInj.details?.type || "Undisclosed";
+              const detailPart = latestInj.details?.detail || "";
+              const bodyPart = `${side}${typePart}`.trim();
+              const retRaw = latestInj.details?.returnDate;
+              const returnDate = retRaw
+                ? new Date(retRaw).toLocaleDateString("en-US", {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  })
+                : isIR
+                ? "On Injured Reserve"
+                : "";
+              const updatedDate = latestInj.date
+                ? new Date(latestInj.date).toLocaleDateString("en-US", {
+                    month: "short",
+                    day: "numeric",
+                  })
+                : "Recent";
+
+              injuryReport = {
+                status: trueStatus,
+                shortCode,
+                bodyPart,
+                detail: detailPart,
+                returnDate,
+                shortComment: latestInj.shortComment || "",
+                longComment: latestInj.longComment || "",
+                updatedDate,
+              };
+            } else if (trueStatus.toLowerCase() === "day-to-day") {
+              trueStatus = bio.status && bio.status !== "Active" ? bio.status : "Questionable";
+            }
+
             bio = {
               ...bio,
               fullName: a.fullName || a.displayName || bio.fullName,
@@ -114,7 +198,7 @@ export async function GET(req: Request) {
               position: a.position?.abbreviation || bio.position,
               positionFull: a.position?.displayName || a.position?.name || bio.position,
               avatarUrl: a.headshot?.href || bio.avatarUrl,
-              status: a.status?.name || bio.status,
+              status: trueStatus,
               height: a.displayHeight || bio.height,
               weight: a.displayWeight || bio.weight,
               age: typeof a.age === "number" ? a.age : bio.age,
@@ -214,6 +298,11 @@ export async function GET(req: Request) {
 
     // Build "Things You Need to Know" Scouting Takeaways
     const thingsToKnow: string[] = [];
+    if (injuryReport) {
+      thingsToKnow.push(
+        `Injury Alert (${injuryReport.status}): ${injuryReport.bodyPart}${injuryReport.detail ? ` — ${injuryReport.detail}` : ""}${injuryReport.returnDate ? ` • Est. Return: ${injuryReport.returnDate}` : ""}. ${injuryReport.shortComment}`.trim()
+      );
+    }
     thingsToKnow.push(
       `Measurables & Speed: ${bio.height !== "N/A" ? `${bio.height}, ${bio.weight}` : `${bio.positionFull}`} with a ${combine.fortyYardDash} 40-yard dash (${combine.fortySource}) — plays as a ${combine.archetype}.`
     );
@@ -233,15 +322,16 @@ export async function GET(req: Request) {
         .join(", ");
       thingsToKnow.push(`2026 Production: ${topStatPairs}.`);
     }
-    if (rotowire?.headline) {
+    if (rotowire?.headline && !injuryReport) {
       thingsToKnow.push(`Latest Scouting Wire: ${rotowire.headline}`);
     }
 
-    const scoutingSummary = `${bio.fullName} (#${bio.jersey || "NFL"} ${bio.positionFull}) is a ${combine.archetype} for the ${bio.teamName}. Listed at ${bio.height} and ${bio.weight} with a ${combine.fortyYardDash} 40-yard dash (${combine.speedRating}/99 speed rating), ${bio.fullName} brings ${bio.experience.toLowerCase()} experience out of ${bio.college}${bio.draft && bio.draft !== "Undrafted / Free Agent" ? ` (${bio.draft})` : ""}.${rotowire?.headline ? ` ${rotowire.headline}` : ""}`;
+    const scoutingSummary = `${bio.fullName} (#${bio.jersey || "NFL"} ${bio.positionFull}) is a ${combine.archetype} for the ${bio.teamName}. Listed at ${bio.height} and ${bio.weight} with a ${combine.fortyYardDash} 40-yard dash (${combine.speedRating}/99 speed rating), ${bio.fullName} brings ${bio.experience.toLowerCase()} experience out of ${bio.college}${bio.draft && bio.draft !== "Undrafted / Free Agent" ? ` (${bio.draft})` : ""}.${injuryReport ? ` Currently listed as ${injuryReport.status} (${injuryReport.bodyPart}${injuryReport.detail ? ` - ${injuryReport.detail}` : ""}).` : rotowire?.headline ? ` ${rotowire.headline}` : ""}`;
 
     return NextResponse.json({
       bio,
       combine,
+      injuryReport,
       seasonStats,
       gameLog,
       rotowire,

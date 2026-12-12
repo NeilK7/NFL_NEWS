@@ -24,7 +24,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       "scoringDefenseRank": 11,
       "totalOffenseRank": 28,
       "totalDefenseRank": 20,
-      "passOffenseRank": 26,
+      "passOffenseRank": 27,
       "rushOffenseRank": 27
     },
     "leaders": {
@@ -76,7 +76,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       "scoringOffenseRank": 9,
       "scoringDefenseRank": 1,
       "totalOffenseRank": 3,
-      "totalDefenseRank": 3,
+      "totalDefenseRank": 4,
       "passOffenseRank": 5,
       "rushOffenseRank": 9
     },
@@ -126,7 +126,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "4-1",
     "divisionRecord": "4-0",
     "rankings": {
-      "scoringOffenseRank": 2,
+      "scoringOffenseRank": 1,
       "scoringDefenseRank": 9,
       "totalOffenseRank": 2,
       "totalDefenseRank": 5,
@@ -179,9 +179,9 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "3-4",
     "divisionRecord": "0-2",
     "rankings": {
-      "scoringOffenseRank": 17,
+      "scoringOffenseRank": 18,
       "scoringDefenseRank": 26,
-      "totalOffenseRank": 13,
+      "totalOffenseRank": 12,
       "totalDefenseRank": 16,
       "passOffenseRank": 18,
       "rushOffenseRank": 8
@@ -233,9 +233,9 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "divisionRecord": "2-1",
     "rankings": {
       "scoringOffenseRank": 4,
-      "scoringDefenseRank": 16,
+      "scoringDefenseRank": 17,
       "totalOffenseRank": 1,
-      "totalDefenseRank": 21,
+      "totalDefenseRank": 22,
       "passOffenseRank": 4,
       "rushOffenseRank": 4
     },
@@ -289,7 +289,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       "scoringDefenseRank": 8,
       "totalOffenseRank": 6,
       "totalDefenseRank": 9,
-      "passOffenseRank": 14,
+      "passOffenseRank": 13,
       "rushOffenseRank": 2
     },
     "leaders": {
@@ -373,47 +373,47 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     }
   },
   "min": {
-    "pointsPerGame": 20.3,
-    "pointsAllowedPerGame": 16,
-    "totalYardsPerGame": 296.7,
-    "passingYardsPerGame": 189.2,
-    "rushingYardsPerGame": 107.5,
-    "yardsAllowedPerGame": 313.1,
-    "passYardsAllowedPerGame": 174.3,
-    "rushYardsAllowedPerGame": 112.4,
-    "turnoverDifferential": 8,
-    "sacks": 44,
-    "interceptions": 13,
-    "thirdDownPct": 37.7,
-    "redZonePct": 46.9,
-    "streak": "W2",
+    "pointsPerGame": 19.5,
+    "pointsAllowedPerGame": 15.5,
+    "totalYardsPerGame": 298.7,
+    "passingYardsPerGame": 194,
+    "rushingYardsPerGame": 104.7,
+    "yardsAllowedPerGame": 305.7,
+    "passYardsAllowedPerGame": 171.5,
+    "rushYardsAllowedPerGame": 107.9,
+    "turnoverDifferential": 7,
+    "sacks": 47,
+    "interceptions": 15,
+    "thirdDownPct": 36.6,
+    "redZonePct": 47.1,
+    "streak": "W3",
     "homeRecord": "5-1",
-    "awayRecord": "4-2",
+    "awayRecord": "5-2",
     "divisionRecord": "3-1",
     "rankings": {
-      "scoringOffenseRank": 23,
+      "scoringOffenseRank": 27,
       "scoringDefenseRank": 2,
       "totalOffenseRank": 27,
-      "totalDefenseRank": 4,
-      "passOffenseRank": 27,
-      "rushOffenseRank": 20
+      "totalDefenseRank": 3,
+      "passOffenseRank": 26,
+      "rushOffenseRank": 23
     },
     "leaders": {
       "passing": {
-        "name": "Kyler Murray",
-        "stat": "100/154, 1022 YDS, 5 TD, 3 INT",
+        "name": "Kirk Cousins",
+        "stat": "118/178, 1276 YDS, 5 TD, 6 INT",
         "yards": 0,
         "touchdowns": 0
       },
       "rushing": {
         "name": "Aaron Jones Sr.",
-        "stat": "154 CAR, 647 YDS, 5 TD",
+        "stat": "164 CAR, 681 YDS, 5 TD",
         "yards": 0,
         "touchdowns": 0
       },
       "receiving": {
         "name": "Justin Jefferson",
-        "stat": "68 REC, 846 YDS, 5 TD",
+        "stat": "75 REC, 929 YDS, 5 TD",
         "receptions": 0,
         "yards": 0,
         "touchdowns": 0
@@ -445,10 +445,10 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "divisionRecord": "1-3",
     "rankings": {
       "scoringOffenseRank": 16,
-      "scoringDefenseRank": 15,
+      "scoringDefenseRank": 16,
       "totalOffenseRank": 14,
       "totalDefenseRank": 15,
-      "passOffenseRank": 3,
+      "passOffenseRank": 2,
       "rushOffenseRank": 32
     },
     "leaders": {
@@ -550,7 +550,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "2-4",
     "divisionRecord": "2-2-1",
     "rankings": {
-      "scoringOffenseRank": 18,
+      "scoringOffenseRank": 19,
       "scoringDefenseRank": 19,
       "totalOffenseRank": 16,
       "totalDefenseRank": 23,
@@ -709,7 +709,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "2-3",
     "divisionRecord": "2-1",
     "rankings": {
-      "scoringOffenseRank": 19,
+      "scoringOffenseRank": 20,
       "scoringDefenseRank": 14,
       "totalOffenseRank": 21,
       "totalDefenseRank": 7,
@@ -764,7 +764,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "rankings": {
       "scoringOffenseRank": 6,
       "scoringDefenseRank": 7,
-      "totalOffenseRank": 5,
+      "totalOffenseRank": 4,
       "totalDefenseRank": 13,
       "passOffenseRank": 9,
       "rushOffenseRank": 5
@@ -797,47 +797,47 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     }
   },
   "dal": {
-    "pointsPerGame": 31.3,
-    "pointsAllowedPerGame": 29.3,
-    "totalYardsPerGame": 381.6,
-    "passingYardsPerGame": 270.4,
-    "rushingYardsPerGame": 111.2,
-    "yardsAllowedPerGame": 403,
-    "passYardsAllowedPerGame": 243.2,
-    "rushYardsAllowedPerGame": 144.6,
-    "turnoverDifferential": -2,
-    "sacks": 32,
+    "pointsPerGame": 29.6,
+    "pointsAllowedPerGame": 29.8,
+    "totalYardsPerGame": 373.5,
+    "passingYardsPerGame": 265,
+    "rushingYardsPerGame": 108.5,
+    "yardsAllowedPerGame": 398.5,
+    "passYardsAllowedPerGame": 234.3,
+    "rushYardsAllowedPerGame": 149.5,
+    "turnoverDifferential": -5,
+    "sacks": 33,
     "interceptions": 5,
     "thirdDownPct": 46.4,
-    "redZonePct": 79.2,
-    "streak": "L1",
+    "redZonePct": 76,
+    "streak": "L2",
     "homeRecord": "2-5",
-    "awayRecord": "3-2",
+    "awayRecord": "3-3",
     "divisionRecord": "2-2",
     "rankings": {
-      "scoringOffenseRank": 1,
+      "scoringOffenseRank": 2,
       "scoringDefenseRank": 31,
-      "totalOffenseRank": 4,
-      "totalDefenseRank": 32,
-      "passOffenseRank": 2,
-      "rushOffenseRank": 16
+      "totalOffenseRank": 5,
+      "totalDefenseRank": 31,
+      "passOffenseRank": 3,
+      "rushOffenseRank": 17
     },
     "leaders": {
       "passing": {
         "name": "Dak Prescott",
-        "stat": "295/448, 3340 YDS, 27 TD, 7 INT",
+        "stat": "311/472, 3533 YDS, 28 TD, 9 INT",
         "yards": 0,
         "touchdowns": 0
       },
       "rushing": {
         "name": "Javonte Williams",
-        "stat": "217 CAR, 860 YDS, 12 TD",
+        "stat": "231 CAR, 892 YDS, 12 TD",
         "yards": 0,
         "touchdowns": 0
       },
       "receiving": {
         "name": "CeeDee Lamb",
-        "stat": "95 REC, 1242 YDS, 9 TD",
+        "stat": "100 REC, 1341 YDS, 10 TD",
         "receptions": 0,
         "yards": 0,
         "touchdowns": 0
@@ -921,11 +921,11 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "3-4",
     "divisionRecord": "1-3",
     "rankings": {
-      "scoringOffenseRank": 24,
+      "scoringOffenseRank": 23,
       "scoringDefenseRank": 20,
       "totalOffenseRank": 20,
       "totalDefenseRank": 10,
-      "passOffenseRank": 21,
+      "passOffenseRank": 20,
       "rushOffenseRank": 19
     },
     "leaders": {
@@ -1009,55 +1009,55 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     }
   },
   "sea": {
-    "pointsPerGame": 21.8,
-    "pointsAllowedPerGame": 17.7,
-    "totalYardsPerGame": 326.2,
-    "passingYardsPerGame": 211.8,
-    "rushingYardsPerGame": 114.4,
-    "yardsAllowedPerGame": 259.5,
-    "passYardsAllowedPerGame": 155.5,
-    "rushYardsAllowedPerGame": 88,
-    "turnoverDifferential": -4,
-    "sacks": 28,
-    "interceptions": 9,
-    "thirdDownPct": 39.7,
-    "redZonePct": 50,
-    "streak": "L1",
-    "homeRecord": "4-2",
+    "pointsPerGame": 23,
+    "pointsAllowedPerGame": 17.1,
+    "totalYardsPerGame": 327,
+    "passingYardsPerGame": 204.8,
+    "rushingYardsPerGame": 122.2,
+    "yardsAllowedPerGame": 262,
+    "passYardsAllowedPerGame": 159.3,
+    "rushYardsAllowedPerGame": 87,
+    "turnoverDifferential": -1,
+    "sacks": 30,
+    "interceptions": 11,
+    "thirdDownPct": 40,
+    "redZonePct": 52.5,
+    "streak": "W1",
+    "homeRecord": "5-2",
     "awayRecord": "2-3",
     "divisionRecord": "2-2",
     "rankings": {
-      "scoringOffenseRank": 20,
+      "scoringOffenseRank": 15,
       "scoringDefenseRank": 3,
       "totalOffenseRank": 17,
       "totalDefenseRank": 1,
-      "passOffenseRank": 19,
-      "rushOffenseRank": 14
+      "passOffenseRank": 21,
+      "rushOffenseRank": 10
     },
     "leaders": {
       "passing": {
         "name": "Sam Darnold",
-        "stat": "146/238, 1689 YDS, 12 TD, 11 INT",
+        "stat": "156/252, 1826 YDS, 12 TD, 11 INT",
         "yards": 0,
         "touchdowns": 0
       },
       "rushing": {
         "name": "Emanuel Wilson",
-        "stat": "111 CAR, 403 YDS, 3 TD",
+        "stat": "125 CAR, 490 YDS, 3 TD",
         "yards": 0,
         "touchdowns": 0
       },
       "receiving": {
         "name": "Jaxon Smith-Njigba",
-        "stat": "86 REC, 1345 YDS, 11 TD",
+        "stat": "88 REC, 1377 YDS, 11 TD",
         "receptions": 0,
         "yards": 0,
         "touchdowns": 0
       },
       "defense": {
-        "name": "Derick Hall",
-        "stat": "5 SACKS",
-        "tacklesOrSacks": "5 Sacks"
+        "name": "Byron Murphy II",
+        "stat": "6 SACKS",
+        "tacklesOrSacks": "6 Sacks"
       }
     }
   },
@@ -1085,7 +1085,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       "totalOffenseRank": 29,
       "totalDefenseRank": 17,
       "passOffenseRank": 29,
-      "rushOffenseRank": 10
+      "rushOffenseRank": 11
     },
     "leaders": {
       "passing": {
@@ -1186,12 +1186,12 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "1-5",
     "divisionRecord": "1-3",
     "rankings": {
-      "scoringOffenseRank": 27,
+      "scoringOffenseRank": 26,
       "scoringDefenseRank": 28,
       "totalOffenseRank": 30,
       "totalDefenseRank": 27,
       "passOffenseRank": 30,
-      "rushOffenseRank": 11
+      "rushOffenseRank": 12
     },
     "leaders": {
       "passing": {
@@ -1292,12 +1292,12 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "2-3",
     "divisionRecord": "0-2",
     "rankings": {
-      "scoringOffenseRank": 25,
+      "scoringOffenseRank": 24,
       "scoringDefenseRank": 22,
       "totalOffenseRank": 22,
       "totalDefenseRank": 26,
-      "passOffenseRank": 20,
-      "rushOffenseRank": 23
+      "passOffenseRank": 19,
+      "rushOffenseRank": 22
     },
     "leaders": {
       "passing": {
@@ -1504,12 +1504,12 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     "awayRecord": "1-5",
     "divisionRecord": "1-3",
     "rankings": {
-      "scoringOffenseRank": 26,
+      "scoringOffenseRank": 25,
       "scoringDefenseRank": 30,
       "totalOffenseRank": 26,
-      "totalDefenseRank": 31,
+      "totalDefenseRank": 32,
       "passOffenseRank": 25,
-      "rushOffenseRank": 22
+      "rushOffenseRank": 21
     },
     "leaders": {
       "passing": {
@@ -1539,30 +1539,30 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
     }
   },
   "ne": {
-    "pointsPerGame": 23.5,
-    "pointsAllowedPerGame": 23,
-    "totalYardsPerGame": 347,
-    "passingYardsPerGame": 227.7,
-    "rushingYardsPerGame": 119.3,
-    "yardsAllowedPerGame": 358.4,
-    "passYardsAllowedPerGame": 231.5,
-    "rushYardsAllowedPerGame": 111.5,
-    "turnoverDifferential": -7,
-    "sacks": 29,
-    "interceptions": 9,
-    "thirdDownPct": 38.9,
-    "redZonePct": 60,
-    "streak": "W2",
-    "homeRecord": "4-1",
+    "pointsPerGame": 22.4,
+    "pointsAllowedPerGame": 22,
+    "totalYardsPerGame": 335,
+    "passingYardsPerGame": 220.8,
+    "rushingYardsPerGame": 114.2,
+    "yardsAllowedPerGame": 356.8,
+    "passYardsAllowedPerGame": 233.1,
+    "rushYardsAllowedPerGame": 108.4,
+    "turnoverDifferential": -6,
+    "sacks": 31,
+    "interceptions": 11,
+    "thirdDownPct": 38.4,
+    "redZonePct": 58.3,
+    "streak": "L1",
+    "homeRecord": "4-2",
     "awayRecord": "3-4",
     "divisionRecord": "4-0",
     "rankings": {
-      "scoringOffenseRank": 15,
-      "scoringDefenseRank": 17,
-      "totalOffenseRank": 12,
-      "totalDefenseRank": 22,
-      "passOffenseRank": 13,
-      "rushOffenseRank": 12
+      "scoringOffenseRank": 17,
+      "scoringDefenseRank": 15,
+      "totalOffenseRank": 13,
+      "totalDefenseRank": 21,
+      "passOffenseRank": 15,
+      "rushOffenseRank": 14
     },
     "leaders": {
       "passing": {
@@ -1573,13 +1573,13 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       },
       "rushing": {
         "name": "Rhamondre Stevenson",
-        "stat": "143 CAR, 604 YDS, 5 TD",
+        "stat": "156 CAR, 638 YDS, 5 TD",
         "yards": 0,
         "touchdowns": 0
       },
       "receiving": {
         "name": "DeMario Douglas",
-        "stat": "39 REC, 532 YDS, 4 TD",
+        "stat": "42 REC, 583 YDS, 4 TD",
         "receptions": 0,
         "yards": 0,
         "touchdowns": 0
@@ -1614,8 +1614,8 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       "scoringDefenseRank": 18,
       "totalOffenseRank": 15,
       "totalDefenseRank": 11,
-      "passOffenseRank": 15,
-      "rushOffenseRank": 21
+      "passOffenseRank": 14,
+      "rushOffenseRank": 20
     },
     "leaders": {
       "passing": {
@@ -1668,7 +1668,7 @@ export const TEAM_STATS_DATA: Record<string, TeamStats> = {
       "totalOffenseRank": 9,
       "totalDefenseRank": 29,
       "passOffenseRank": 8,
-      "rushOffenseRank": 17
+      "rushOffenseRank": 16
     },
     "leaders": {
       "passing": {

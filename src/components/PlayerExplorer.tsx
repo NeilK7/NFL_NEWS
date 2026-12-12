@@ -19,6 +19,7 @@ import {
   Sparkles,
   CheckCircle2,
   RefreshCw,
+  AlertTriangle,
 } from "lucide-react";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 
@@ -53,6 +54,16 @@ interface PlayerProfileData {
     archetype: string;
     speedRating: number;
   };
+  injuryReport?: {
+    status: string;
+    shortCode: string;
+    bodyPart: string;
+    detail: string;
+    returnDate: string;
+    shortComment: string;
+    longComment: string;
+    updatedDate: string;
+  } | null;
   seasonStats: {
     title: string;
     labels: string[];
@@ -496,6 +507,52 @@ export default function PlayerExplorer({
               </div>
             </div>
           </div>
+
+          {/* 1.5 OFFICIAL NFL INJURY STATUS BANNER (IR / OUT / DOUBTFUL / QUESTIONABLE) */}
+          {profile.injuryReport && (
+            <div
+              className={`rounded-2xl p-4 sm:p-5 border space-y-2 ${
+                profile.injuryReport.shortCode === "IR" ||
+                profile.injuryReport.shortCode === "OUT" ||
+                profile.injuryReport.shortCode === "PUP"
+                  ? "bg-red-950/35 border-red-500/50"
+                  : "bg-amber-950/30 border-amber-500/40"
+              }`}
+            >
+              <div className="flex items-center justify-between flex-wrap gap-2">
+                <div className="flex items-center gap-2">
+                  <AlertTriangle
+                    className={`w-5 h-5 flex-shrink-0 ${
+                      profile.injuryReport.shortCode === "IR" ||
+                      profile.injuryReport.shortCode === "OUT"
+                        ? "text-red-400"
+                        : "text-amber-400"
+                    }`}
+                  />
+                  <span className="font-black text-sm uppercase tracking-wider text-white">
+                    Official Injury Designation: {profile.injuryReport.status}
+                  </span>
+                  <span className="px-2 py-0.5 rounded bg-gray-900/90 border border-gray-700 text-xs font-bold text-amber-300">
+                    {profile.injuryReport.bodyPart}
+                    {profile.injuryReport.detail ? ` — ${profile.injuryReport.detail}` : ""}
+                  </span>
+                </div>
+                <div className="flex items-center gap-3 text-xs text-gray-300">
+                  {profile.injuryReport.returnDate && (
+                    <span className="font-bold text-red-300">
+                      Est. Return: {profile.injuryReport.returnDate}
+                    </span>
+                  )}
+                  <span className="text-gray-400">Updated {profile.injuryReport.updatedDate}</span>
+                </div>
+              </div>
+              {(profile.injuryReport.shortComment || profile.injuryReport.longComment) && (
+                <p className="text-xs sm:text-sm text-gray-200 leading-relaxed">
+                  {profile.injuryReport.shortComment || profile.injuryReport.longComment}
+                </p>
+              )}
+            </div>
+          )}
 
           {/* 2. THINGS YOU NEED TO KNOW + SPEED BAR */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">

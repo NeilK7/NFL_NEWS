@@ -23,7 +23,7 @@ async function fetchLiveRosterAndInjuries(teamAbbr: string): Promise<{
   const starPlayers: Player[] = [];
 
   try {
-    const [res, depthRes] = await Promise.all([
+    const [res, depthRes, nflInjRes] = await Promise.all([
       fetch(
         `https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/${abbr}/roster`,
         {
@@ -38,11 +38,36 @@ async function fetchLiveRosterAndInjuries(teamAbbr: string): Promise<{
           signal: AbortSignal.timeout(5000),
         }
       ),
+      fetch(
+        `https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries`,
+        {
+          cache: 'no-store',
+          signal: AbortSignal.timeout(5000),
+        }
+      ).catch(() => null),
     ]);
     if (!res.ok) return { injuries, starPlayers };
 
     const data = await res.json();
     const depthData = depthRes.ok ? await depthRes.json() : null;
+
+    // Build detailed official NFL Injury Wire lookup by player name (lowercase)
+    const officialInjByName: Record<string, any> = {};
+    if (nflInjRes && nflInjRes.ok) {
+      try {
+        const injData = await nflInjRes.json();
+        for (const teamBlock of injData?.injuries || []) {
+          for (const item of teamBlock?.injuries || []) {
+            const tAbbr = (item?.athlete?.team?.abbreviation || '').toLowerCase();
+            if (tAbbr && tAbbr !== abbr) continue;
+            const pName = (item?.athlete?.displayName || '').toLowerCase();
+            if (pName) officialInjByName[pName] = item;
+          }
+        }
+      } catch {
+        // ignore injury wire parse failure
+      }
+    }
 
     const depthRankById: Record<string, number> = {};
     for (const dc of depthData?.depthchart || []) {
@@ -126,34 +151,50 @@ async function fetchLiveRosterAndInjuries(teamAbbr: string): Promise<{
           `https://a.espncdn.com/i/teamlogos/nfl/500/${abbr}.png`;
 
         let playerStatus: Player['status'] = 'Active';
-        if (athlete.status?.type === 'day-to-day') {
-          playerStatus = 'Questionable';
-        } else if (group?.position === 'injuredReserveOrOut') {
+        if (group?.position === 'injuredReserveOrOut') {
           playerStatus = 'IR';
+        } else if (athlete.status?.type === 'day-to-day') {
+          playerStatus = 'Questionable';
         }
 
-        // Extract real live injuries from the official roster wire
-        if (Array.isArray(athlete.injuries) && athlete.injuries.length > 0) {
-          for (const inj of athlete.injuries) {
-            const rawStatus = inj.status || athlete.status?.name || 'Questionable';
+        const officialInj = officialInjByName[fullName.toLowerCase()];
+        const injSources = officialInj
+          ? [officialInj]
+          : Array.isArray(athlete.injuries) && athlete.injuries.length > 0
+          ? athlete.injuries
+          : [];
+
+        // Extract real live injuries from the official NFL injury wire
+        if (injSources.length > 0) {
+          for (const inj of injSources) {
+            const rawStatus =
+              inj.status || inj.type?.description || athlete.status?.name || 'Questionable';
             let mappedStatus: Injury['status'] = 'Questionable';
-            if (rawStatus.toLowerCase().includes('ir') || rawStatus.toLowerCase().includes('reserve')) {
+            const lowerStatus = rawStatus.toLowerCase();
+            if (
+              lowerStatus.includes('ir') ||
+              lowerStatus.includes('reserve') ||
+              inj.type?.abbreviation === 'IR'
+            ) {
               mappedStatus = 'IR';
-            } else if (rawStatus.toLowerCase().includes('out')) {
+            } else if (lowerStatus.includes('out') || lowerStatus.includes('pup')) {
               mappedStatus = 'Out';
-            } else if (rawStatus.toLowerCase().includes('doubtful')) {
+            } else if (lowerStatus.includes('doubtful')) {
               mappedStatus = 'Doubtful';
-            } else if (rawStatus.toLowerCase().includes('active')) {
+            } else if (lowerStatus.includes('active')) {
               mappedStatus = 'Active';
             }
 
             playerStatus = mappedStatus;
 
-            const injType =
+            const side = inj.details?.side ? `${inj.details.side} ` : '';
+            const basePart =
               inj.details?.type ||
               inj.type?.description ||
-              inj.type?.name ||
               'Undisclosed';
+            const extraDetail = inj.details?.detail ? ` (${inj.details.detail})` : '';
+            const injType = `${side}${basePart}${extraDetail}`.trim();
+
             const comment =
               inj.shortComment ||
               inj.longComment ||
