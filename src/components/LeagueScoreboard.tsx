@@ -18,13 +18,18 @@ import AIWinPredictor, { WinProbabilityBar } from "@/components/AIWinPredictor";
 interface LeagueScoreboardProps {
   initialSubTab?: "scores" | "predictor" | "standings";
   initialPredictMatchup?: { awayId: string; homeId: string } | null;
+  focusedGameId?: string | null;
+  navNonce?: number;
 }
 
 export default function LeagueScoreboard({
   initialSubTab = "scores",
   initialPredictMatchup = null,
+  focusedGameId = null,
+  navNonce = 0,
 }: LeagueScoreboardProps = {}) {
   const [activeSubTab, setActiveSubTab] = useState<"scores" | "predictor" | "standings">(initialSubTab);
+  const [highlightedGameId, setHighlightedGameId] = useState<string | null>(focusedGameId);
   const [predictorMatchup, setPredictorMatchup] = useState<{
     awayId: string;
     homeId: string;
@@ -37,7 +42,26 @@ export default function LeagueScoreboard({
 
   useEffect(() => {
     setActiveSubTab(initialSubTab);
-  }, [initialSubTab]);
+    if (initialSubTab === "scores") {
+      setScoreFilter("ALL");
+    }
+  }, [initialSubTab, navNonce]);
+
+  useEffect(() => {
+    if (focusedGameId) {
+      setHighlightedGameId(focusedGameId);
+      setActiveSubTab("scores");
+      setScoreFilter("ALL");
+      setTimeout(() => {
+        const el = document.getElementById(`scoreboard-game-${focusedGameId}`);
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      }, 150);
+      const t = setTimeout(() => setHighlightedGameId(null), 5000);
+      return () => clearTimeout(t);
+    }
+  }, [focusedGameId, navNonce]);
 
   useEffect(() => {
     if (initialPredictMatchup) {
@@ -274,9 +298,12 @@ export default function LeagueScoreboard({
                 return (
                   <div
                     key={game.id}
+                    id={`scoreboard-game-${game.id}`}
                     className={`glass-panel rounded-2xl p-4 border transition-all space-y-3 relative overflow-hidden ${
                       flash
                         ? "border-emerald-400 ring-2 ring-emerald-400/30 bg-emerald-950/20"
+                        : highlightedGameId === game.id
+                        ? "border-amber-400 ring-2 ring-amber-400/40 bg-amber-950/20"
                         : game.isLive
                         ? "border-red-500/60 shadow-lg shadow-red-500/10"
                         : "border-gray-800 hover:border-gray-700"

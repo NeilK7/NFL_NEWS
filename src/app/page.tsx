@@ -41,11 +41,21 @@ export default function Home() {
     Record<string, { wins: number; losses: number; ties: number }>
   >({});
   const [scoreboardSubTab, setScoreboardSubTab] = useState<"scores" | "predictor" | "standings">("scores");
+  const [scoreboardNavNonce, setScoreboardNavNonce] = useState<number>(0);
+  const [focusedGameId, setFocusedGameId] = useState<string | null>(null);
   const [predictorMatchup, setPredictorMatchup] = useState<{ awayId: string; homeId: string } | null>(null);
+
+  const handleOpenLiveScores = (gameId?: string) => {
+    setScoreboardSubTab("scores");
+    setFocusedGameId(gameId || null);
+    setScoreboardNavNonce((n) => n + 1);
+    setActiveTab("scoreboard");
+  };
 
   const handleOpenPredictor = (awayId: string, homeId: string) => {
     setPredictorMatchup({ awayId, homeId });
     setScoreboardSubTab("predictor");
+    setScoreboardNavNonce((n) => n + 1);
     setActiveTab("scoreboard");
   };
 
@@ -283,7 +293,13 @@ export default function Home() {
       {/* Navigation */}
       <Navbar
         currentTab={activeTab}
-        onTabChange={setActiveTab}
+        onTabChange={(tab) => {
+          if (tab === "scoreboard") {
+            handleOpenLiveScores();
+          } else {
+            setActiveTab(tab);
+          }
+        }}
         selectedTeam={selectedTeam}
         favoriteTeams={favoriteTeams}
         onSelectTeam={handleSelectTeamAndPersist}
@@ -298,7 +314,7 @@ export default function Home() {
 
       {/* Always-Visible Real-Time NFL Live Score Updates Strip & Alerts */}
       <LiveScoreBanner
-        onOpenScoreboard={() => setActiveTab("scoreboard")}
+        onOpenScoreboard={(gameId) => handleOpenLiveScores(gameId)}
         onGamesUpdate={handleLiveGamesUpdate}
       />
 
@@ -377,6 +393,8 @@ export default function Home() {
           <LeagueScoreboard
             initialSubTab={scoreboardSubTab}
             initialPredictMatchup={predictorMatchup}
+            focusedGameId={focusedGameId}
+            navNonce={scoreboardNavNonce}
           />
         )}
 

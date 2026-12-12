@@ -68,7 +68,7 @@ interface ScoreAlertToast {
 }
 
 interface LiveScoreBannerProps {
-  onOpenScoreboard: () => void;
+  onOpenScoreboard: (gameId?: string) => void;
   onGamesUpdate?: (
     games: LiveScoreGame[],
     liveCount: number,
@@ -323,7 +323,7 @@ export default function LiveScoreBanner({
               </button>
 
               <button
-                onClick={onOpenScoreboard}
+                onClick={() => onOpenScoreboard()}
                 className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-500/30 hover:bg-amber-500/25 text-[11px] font-bold text-amber-300 transition-colors cursor-pointer"
               >
                 <span>All Scores</span>
@@ -339,7 +339,7 @@ export default function LiveScoreBanner({
               return (
                 <button
                   key={g.id}
-                  onClick={onOpenScoreboard}
+                  onClick={() => onOpenScoreboard(g.id)}
                   className={`flex-shrink-0 w-48 sm:w-52 text-left rounded-xl p-2.5 border transition-all cursor-pointer ${
                     scoreFlash
                       ? "bg-emerald-950/60 border-emerald-400 ring-2 ring-emerald-400/40 animate-pulse"
