@@ -531,7 +531,7 @@ export default function FantasyHub({ onInspectPlayer }: FantasyHubProps = {}) {
       {/* ================================================================= */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* LEFT PANEL (5 COLS): ENTER YOUR WHOLE FANTASY TEAM BOX */}
-        <div className="lg:col-span-5 glass-panel rounded-3xl p-5 sm:p-6 border border-gray-800 space-y-4">
+        <div className="relative z-20 lg:col-span-5 glass-panel rounded-3xl p-5 sm:p-6 border border-gray-800 space-y-4">
           <div className="pb-3 border-b border-gray-800 space-y-1">
             <div className="flex items-center justify-between gap-2">
               <div className="flex items-center gap-2">
@@ -561,7 +561,7 @@ export default function FantasyHub({ onInspectPlayer }: FantasyHubProps = {}) {
             />
 
             {searchResults.length > 0 && (
-              <div className="absolute left-0 right-0 top-full mt-1.5 z-30 bg-[#0f1523] border border-amber-500/40 rounded-xl shadow-2xl overflow-hidden divide-y divide-gray-800">
+              <div className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-[#0b101d] border-2 border-amber-500/60 rounded-xl shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden divide-y divide-gray-800">
                 {searchResults.map((p) => (
                   <button
                     key={p.id}

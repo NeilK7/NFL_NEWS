@@ -177,7 +177,7 @@ export default function PlayerExplorer({
   return (
     <div className="space-y-6 animate-in fade-in duration-300">
       {/* Search Header Bar */}
-      <div className="glass-panel rounded-3xl p-5 sm:p-6 border border-amber-500/30 space-y-4">
+      <div className="relative z-30 glass-panel rounded-3xl p-5 sm:p-6 border border-amber-500/30 space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <div className="flex items-center gap-2">
@@ -217,7 +217,7 @@ export default function PlayerExplorer({
           />
 
           {isDropdownOpen && searchResults.length > 0 && (
-            <div className="absolute left-0 right-0 top-full mt-2 z-40 bg-[#0d1322] border border-amber-500/40 rounded-2xl shadow-2xl overflow-hidden max-h-80 overflow-y-auto divide-y divide-gray-800/80">
+            <div className="absolute left-0 right-0 top-full mt-2 z-50 bg-[#0b101d] border-2 border-amber-500/60 rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.9)] overflow-hidden max-h-80 overflow-y-auto divide-y divide-gray-800">
               {searchResults.map((p) => (
                 <button
                   key={p.id}
@@ -285,7 +285,7 @@ export default function PlayerExplorer({
           </p>
         </div>
       ) : profile ? (
-        <div className="space-y-6">
+        <div className="relative z-10 space-y-6">
           {/* 1. PLAYER HERO CARD + MEASURABLES */}
           <div
             className="relative overflow-hidden rounded-3xl border border-gray-800 p-6 sm:p-8 shadow-2xl"
