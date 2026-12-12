@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import { getPlayerCombineProfile } from "@/lib/player-combine";
-import { callFireworksAI } from "@/lib/fireworks";
 
 export const dynamic = "force-dynamic";
 
@@ -238,30 +237,7 @@ export async function GET(req: Request) {
       thingsToKnow.push(`Latest Scouting Wire: ${rotowire.headline}`);
     }
 
-    let scoutingSummary = `${bio.fullName} (#${bio.jersey || "NFL"} ${bio.positionFull}) is a ${combine.archetype} for the ${bio.teamName}. Listed at ${bio.height} and ${bio.weight} with a ${combine.fortyYardDash} 40-yard dash, ${bio.fullName} brings ${bio.experience.toLowerCase()} experience out of ${bio.college}.`;
-
-    // Optionally enrich scoutingSummary with AI if fast
-    try {
-      const aiText = await callFireworksAI(
-        [
-          {
-            role: "system",
-            content:
-              'You are an NFL Draft & Scouting Analyst for 100-Yards. Write a crisp, engaging 2-sentence "What You Need to Know" scouting summary for this player based strictly on the provided facts. Return plain text only (no markdown, no quotes).',
-          },
-          {
-            role: "user",
-            content: `Player: ${bio.fullName} (${bio.positionFull}, ${bio.teamName}). Height: ${bio.height}, Weight: ${bio.weight}, 40-yard dash: ${combine.fortyYardDash}, Archetype: ${combine.archetype}, Draft: ${bio.draft}, College: ${bio.college}, Experience: ${bio.experience}. Latest note: ${rotowire?.headline || "Active NFL contributor"}.`,
-          },
-        ],
-        { temperature: 0.3, maxTokens: 160 }
-      );
-      if (aiText && aiText.trim().length > 25) {
-        scoutingSummary = aiText.replace(/^["']|["']$/g, "").trim();
-      }
-    } catch {
-      // keep fast deterministic summary
-    }
+    const scoutingSummary = `${bio.fullName} (#${bio.jersey || "NFL"} ${bio.positionFull}) is a ${combine.archetype} for the ${bio.teamName}. Listed at ${bio.height} and ${bio.weight} with a ${combine.fortyYardDash} 40-yard dash (${combine.speedRating}/99 speed rating), ${bio.fullName} brings ${bio.experience.toLowerCase()} experience out of ${bio.college}${bio.draft && bio.draft !== "Undrafted / Free Agent" ? ` (${bio.draft})` : ""}.${rotowire?.headline ? ` ${rotowire.headline}` : ""}`;
 
     return NextResponse.json({
       bio,

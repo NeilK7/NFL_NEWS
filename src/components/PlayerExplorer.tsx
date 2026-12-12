@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useMemo, useCallback } from "react";
+import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import Image from "next/image";
 import {
   Search,
@@ -107,6 +107,27 @@ export default function PlayerExplorer({
   );
   const [profile, setProfile] = useState<PlayerProfileData | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
+  const searchContainerRef = useRef<HTMLDivElement>(null);
+  const abortRef = useRef<AbortController | null>(null);
+  const requestSeqRef = useRef<number>(0);
+
+  // Close dropdown only when clicking outside the search container
+  useEffect(() => {
+    const handleOutside = (e: MouseEvent | TouchEvent) => {
+      if (
+        searchContainerRef.current &&
+        !searchContainerRef.current.contains(e.target as Node)
+      ) {
+        setIsDropdownOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleOutside);
+    document.addEventListener("touchstart", handleOutside);
+    return () => {
+      document.removeEventListener("mousedown", handleOutside);
+      document.removeEventListener("touchstart", handleOutside);
+    };
+  }, []);
 
   useEffect(() => {
     if (initialPlayer && (initialPlayer.id || initialPlayer.name)) {
@@ -147,20 +168,34 @@ export default function PlayerExplorer({
   }, [searchQuery, allPlayers]);
 
   const fetchPlayerProfile = useCallback(async (query: { id?: string; name?: string }) => {
+    if (abortRef.current) {
+      abortRef.current.abort();
+    }
+    const controller = new AbortController();
+    abortRef.current = controller;
+    const reqId = ++requestSeqRef.current;
+
     setLoading(true);
     try {
       const params = new URLSearchParams();
       if (query.id) params.set("id", query.id);
       if (query.name) params.set("name", query.name);
-      const res = await fetch(`/api/player?${params.toString()}`, { cache: "no-store" });
-      if (res.ok) {
+      const res = await fetch(`/api/player?${params.toString()}`, {
+        cache: "no-store",
+        signal: controller.signal,
+      });
+      if (res.ok && reqId === requestSeqRef.current) {
         const data: PlayerProfileData = await res.json();
         setProfile(data);
       }
-    } catch (err) {
-      console.warn("Player profile fetch failed:", err);
+    } catch (err: any) {
+      if (err?.name !== "AbortError") {
+        console.warn("Player profile fetch failed:", err);
+      }
     } finally {
-      setLoading(false);
+      if (reqId === requestSeqRef.current) {
+        setLoading(false);
+      }
     }
   }, []);
 
@@ -169,9 +204,9 @@ export default function PlayerExplorer({
   }, [selectedQuery, fetchPlayerProfile]);
 
   const handlePickPlayer = (p: { id?: string; name: string }) => {
-    setSelectedQuery(p);
-    setSearchQuery("");
     setIsDropdownOpen(false);
+    setSearchQuery("");
+    setSelectedQuery({ id: p.id, name: p.name });
   };
 
   return (
@@ -201,16 +236,23 @@ export default function PlayerExplorer({
         </div>
 
         {/* Big Search Input */}
-        <div className="relative">
+        <div ref={searchContainerRef} className="relative">
           <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-amber-400" />
           <input
             type="text"
             value={searchQuery}
             onFocus={() => setIsDropdownOpen(true)}
-            onBlur={() => setTimeout(() => setIsDropdownOpen(false), 180)}
             onChange={(e) => {
               setSearchQuery(e.target.value);
               setIsDropdownOpen(true);
+            }}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && searchResults.length > 0) {
+                e.preventDefault();
+                handlePickPlayer({ id: searchResults[0].id, name: searchResults[0].name });
+              } else if (e.key === "Escape") {
+                setIsDropdownOpen(false);
+              }
             }}
             placeholder="Search any NFL player by name, team, position, or # (e.g. Bo Nix, Pat Surtain II, Xavier Worthy)..."
             className="w-full bg-gray-950 border border-gray-700 focus:border-amber-400 rounded-2xl pl-10 pr-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none shadow-inner"
@@ -221,7 +263,9 @@ export default function PlayerExplorer({
               {searchResults.map((p) => (
                 <button
                   key={p.id}
-                  onMouseDown={() => handlePickPlayer({ id: p.id, name: p.name })}
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => handlePickPlayer({ id: p.id, name: p.name })}
                   className="w-full px-4 py-2.5 hover:bg-amber-500/15 flex items-center justify-between text-left transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-3 min-w-0">
@@ -285,7 +329,13 @@ export default function PlayerExplorer({
           </p>
         </div>
       ) : profile ? (
-        <div className="relative z-10 space-y-6">
+        <div className={`relative z-10 space-y-6 transition-opacity duration-150 ${loading ? "opacity-60" : "opacity-100"}`}>
+          {loading && (
+            <div className="flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-amber-500/15 border border-amber-500/40 text-xs font-bold text-amber-300">
+              <RefreshCw className="w-3.5 h-3.5 animate-spin" />
+              <span>Loading {selectedQuery.name || "player"} scouting profile...</span>
+            </div>
+          )}
           {/* 1. PLAYER HERO CARD + MEASURABLES */}
           <div
             className="relative overflow-hidden rounded-3xl border border-gray-800 p-6 sm:p-8 shadow-2xl"
