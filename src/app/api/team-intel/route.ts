@@ -255,7 +255,16 @@ async function fetchLiveRosterAndInjuries(teamAbbr: string): Promise<{
       starPlayers.push(cleanPlayer);
     }
 
-    return { injuries: injuries.slice(0, 15), starPlayers };
+    // Prioritize franchise stars and IR/Out players at the top of the injury wire
+    const statusWeight: Record<string, number> = { IR: 0, Out: 1, Doubtful: 2, Questionable: 3, Active: 4 };
+    injuries.sort((a, b) => {
+      const aStar = FRANCHISE_STARS.has(a.playerName) ? 0 : 1;
+      const bStar = FRANCHISE_STARS.has(b.playerName) ? 0 : 1;
+      if (aStar !== bStar) return aStar - bStar;
+      return (statusWeight[a.status] ?? 5) - (statusWeight[b.status] ?? 5);
+    });
+
+    return { injuries: injuries.slice(0, 30), starPlayers };
   } catch (err) {
     console.warn('Live roster/injury fetch error:', err);
     return { injuries, starPlayers };
