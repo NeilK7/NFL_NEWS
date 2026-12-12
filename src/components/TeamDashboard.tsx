@@ -37,6 +37,7 @@ interface TeamDashboardProps {
   onOpenStats?: () => void;
   onOpenNews?: () => void;
   onOpenPredictor?: (awayId: string, homeId: string) => void;
+  onInspectPlayer?: (player: { id?: string; name: string }) => void;
 }
 
 interface TeamIntelData {
@@ -81,6 +82,7 @@ export default function TeamDashboard({
   onOpenStats,
   onOpenNews,
   onOpenPredictor,
+  onInspectPlayer,
 }: TeamDashboardProps) {
   const [timeLeft, setTimeLeft] = useState<{
     days: number;
@@ -1124,7 +1126,8 @@ export default function TeamDashboard({
                 {filteredTeamRoster.map((player) => (
                   <div
                     key={player.id}
-                    className="p-3.5 rounded-xl bg-gray-900/60 border border-gray-800/90 hover:border-amber-500/40 transition-all space-y-2.5 group"
+                    onClick={() => onInspectPlayer?.({ id: player.id, name: player.name })}
+                    className="p-3.5 rounded-xl bg-gray-900/60 border border-gray-800/90 hover:border-amber-500/60 hover:bg-gray-900/90 transition-all space-y-2.5 group cursor-pointer"
                   >
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-2">
@@ -1165,8 +1168,11 @@ export default function TeamDashboard({
                     </div>
 
                     {player.statsHighlight && (
-                      <div className="p-2 rounded-lg bg-gray-950/80 border border-gray-800 text-xs font-semibold text-amber-300">
-                        {player.statsHighlight}
+                      <div className="p-2 rounded-lg bg-gray-950/80 border border-gray-800 text-xs font-semibold text-amber-300 flex items-center justify-between gap-1">
+                        <span className="truncate">{player.statsHighlight}</span>
+                        <span className="text-[10px] text-gray-400 group-hover:text-amber-300 flex-shrink-0">
+                          40-Yd & Bio →
+                        </span>
                       </div>
                     )}
                   </div>
@@ -1196,7 +1202,8 @@ export default function TeamDashboard({
                   {filteredOtherNFLPlayers.map(({ player, teamObj }) => (
                     <div
                       key={player.id}
-                      className="p-3.5 rounded-xl bg-gray-900/50 border border-gray-800/80 hover:border-gray-700 transition-all space-y-2.5 group"
+                      onClick={() => onInspectPlayer?.({ id: player.id, name: player.name })}
+                      className="p-3.5 rounded-xl bg-gray-900/50 border border-gray-800/80 hover:border-amber-500/50 hover:bg-gray-900/90 transition-all space-y-2.5 group cursor-pointer"
                     >
                       <div className="flex items-center justify-between">
                         <div className="flex items-center gap-2">
@@ -1236,8 +1243,11 @@ export default function TeamDashboard({
                       </div>
 
                       {player.statsHighlight && (
-                        <div className="p-2 rounded-lg bg-gray-950/80 border border-gray-800 text-xs font-semibold text-gray-300">
-                          {player.statsHighlight}
+                        <div className="p-2 rounded-lg bg-gray-950/80 border border-gray-800 text-xs font-semibold text-gray-300 flex items-center justify-between gap-1">
+                          <span className="truncate">{player.statsHighlight}</span>
+                          <span className="text-[10px] text-gray-500 group-hover:text-amber-300 flex-shrink-0">
+                            Bio →
+                          </span>
                         </div>
                       )}
                     </div>

@@ -17,12 +17,22 @@ import AppleDownloadModal from "@/components/AppleDownloadModal";
 import TeamStatsAndNewsModal from "@/components/TeamStatsAndNewsModal";
 import LiveScoreBanner, { LiveScoreGame } from "@/components/LiveScoreBanner";
 import FantasyHub from "@/components/FantasyHub";
+import PlayerExplorer from "@/components/PlayerExplorer";
 import { NFLTeam, Player, UserPreferences, AISummaryResponse } from "@/types";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import { getUserPreferences, saveUserPreferences, getLocalPreferences } from "@/lib/supabase";
 
 export default function Home() {
-  const [activeTab, setActiveTab] = useState<"war-room" | "ai-news" | "scoreboard" | "fantasy">("war-room");
+  const [activeTab, setActiveTab] = useState<"war-room" | "ai-news" | "scoreboard" | "fantasy" | "players">("war-room");
+  const [inspectedPlayer, setInspectedPlayer] = useState<{ id?: string; name?: string } | null>(null);
+
+  const handleInspectPlayer = (player: { id?: string; name: string }) => {
+    setInspectedPlayer(player);
+    setActiveTab("players");
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
   const [preferences, setPreferences] = useState<UserPreferences | null>(null);
   const broncosTeam = NFL_TEAMS.find((t) => t.id === "den") || NFL_TEAMS[0];
   const [selectedTeam, setSelectedTeam] = useState<NFLTeam>(broncosTeam);
@@ -382,6 +392,7 @@ export default function Home() {
             onOpenStats={() => handleOpenTeamStats(selectedTeam)}
             onOpenNews={() => handleOpenTeamNews(selectedTeam)}
             onOpenPredictor={handleOpenPredictor}
+            onInspectPlayer={handleInspectPlayer}
           />
         )}
 
@@ -398,7 +409,22 @@ export default function Home() {
           />
         )}
 
-        {activeTab === "fantasy" && <FantasyHub />}
+        {activeTab === "fantasy" && (
+          <FantasyHub onInspectPlayer={handleInspectPlayer} />
+        )}
+
+        {activeTab === "players" && (
+          <PlayerExplorer
+            initialPlayer={inspectedPlayer}
+            onSelectTeam={(teamId) => {
+              const found = NFL_TEAMS.find((t) => t.id === teamId);
+              if (found) {
+                handleSelectTeamAndPersist(found);
+                setActiveTab("war-room");
+              }
+            }}
+          />
+        )}
       </main>
 
       {/* Bottom Sticky Action for Mobile (Download App + Customize) */}

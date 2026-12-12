@@ -102,7 +102,11 @@ const BRONCOS_STACK_ROSTER = [
 
 const STORAGE_KEY = "100yards_my_fantasy_roster_v1";
 
-export default function FantasyHub() {
+interface FantasyHubProps {
+  onInspectPlayer?: (player: { id?: string; name: string }) => void;
+}
+
+export default function FantasyHub({ onInspectPlayer }: FantasyHubProps = {}) {
   const [scoringFormat, setScoringFormat] = useState<ScoringFormat>("ppr");
   const [bestLineup, setBestLineup] = useState<BestLineupSlot[]>([]);
   const [bestTotalPts, setBestTotalPts] = useState<number>(0);
@@ -406,9 +410,21 @@ export default function FantasyHub() {
                           {player.grade}
                         </span>
                       </div>
-                      <div className="font-extrabold text-sm text-white truncate mt-0.5 group-hover:text-amber-300 transition-colors">
+                      <button
+                        onClick={() => {
+                          if (player.position !== "D/ST") {
+                            onInspectPlayer?.({ name: player.name });
+                          }
+                        }}
+                        className="font-extrabold text-sm text-white truncate mt-0.5 hover:text-amber-300 transition-colors text-left block cursor-pointer"
+                        title={
+                          player.position !== "D/ST"
+                            ? `Inspect ${player.name} (40-yd dash, height, weight & stats)`
+                            : player.name
+                        }
+                      >
                         {player.name}
-                      </div>
+                      </button>
                     </div>
                   </div>
 
@@ -769,9 +785,17 @@ export default function FantasyHub() {
                           </div>
                           <div className="min-w-0">
                             <div className="flex items-center gap-1.5 flex-wrap">
-                              <span className="font-extrabold text-sm text-white">
+                              <button
+                                onClick={() => {
+                                  if (row.position !== "D/ST") {
+                                    onInspectPlayer?.({ name: row.name });
+                                  }
+                                }}
+                                className="font-extrabold text-sm text-white hover:text-amber-300 transition-colors cursor-pointer"
+                                title={`View ${row.name} full scouting profile & 40-yard dash`}
+                              >
                                 {row.name}
-                              </span>
+                              </button>
                               <span className="text-[10px] font-bold text-gray-400 bg-gray-800 px-1.5 py-0.5 rounded">
                                 {row.position} • {row.teamAbbr}
                               </span>
