@@ -341,7 +341,7 @@ export default function PlayerExplorer({
                         {p.name}
                       </div>
                       <div className="text-[11px] text-gray-400">
-                        {p.teamName} • #{p.number} {p.position}
+                        {p.teamName} • {p.number > 0 ? `#${p.number} ` : ""}{p.position}
                       </div>
                     </div>
                   </div>

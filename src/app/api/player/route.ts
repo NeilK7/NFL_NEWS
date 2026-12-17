@@ -40,25 +40,43 @@ export async function GET(req: Request) {
             seen.add(name.toLowerCase());
 
             const teamRel = item.teamRelationships?.[0]?.core;
-            const tAbbr = (teamRel?.abbreviation || "FA").toUpperCase();
+            const tAbbr = String(teamRel?.abbreviation || "FA").toUpperCase();
             const matchedLocalTeam = NFL_TEAMS.find(
               (t) =>
                 t.abbreviation.toLowerCase() === tAbbr.toLowerCase() ||
                 t.id.toLowerCase() === tAbbr.toLowerCase()
             );
 
+            const rawSearchPos =
+              typeof item.position === "string"
+                ? item.position
+                : item.position?.abbreviation ||
+                  item.position?.displayName ||
+                  item.position?.name ||
+                  "NFL";
+            const upperPos = String(rawSearchPos).toUpperCase();
+            const cleanSearchPos =
+              upperPos === "PK" || upperPos === "PLACEKICKER" || upperPos === "PLACE KICKER"
+                ? "K"
+                : upperPos;
+
             results.push({
               id: `espn-${aid}`,
               name,
-              position: (item.position || "NFL").toUpperCase(),
+              position: cleanSearchPos,
               number: Number(item.jersey || 0),
               teamId: matchedLocalTeam?.id || "fa",
               teamAbbr: matchedLocalTeam ? matchedLocalTeam.abbreviation : tAbbr,
               teamName: matchedLocalTeam
                 ? `${matchedLocalTeam.city} ${matchedLocalTeam.name}`
-                : teamRel?.displayName || "NFL Free Agent",
-              avatarUrl: `https://a.espncdn.com/i/headshots/nfl/players/full/${aid}.png`,
-              status: "NFL",
+                : teamRel?.displayName ||
+                  (typeof item.label === "string" && item.label.startsWith("NFL - ")
+                    ? item.label.replace("NFL - ", "")
+                    : "NFL Free Agent"),
+              avatarUrl:
+                item.headshot?.href ||
+                `https://a.espncdn.com/i/headshots/nfl/players/full/${aid}.png`,
+              status: item.isRetired ? "Retired" : "NFL",
             });
           }
         }
