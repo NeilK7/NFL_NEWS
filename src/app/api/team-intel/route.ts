@@ -604,7 +604,7 @@ async function fetchESPNDirectVideos(teamName: string, teamAbbr: string): Promis
           vid?.links?.source?.href;
         if (mp4Url) {
           const item: SeasonHighlight = {
-            id: `espn-vid-${vid.id || Math.random()}`,
+            id: `espn-vid-${vid.id || ev.id || mp4Url.slice(-16)}`,
             title: vid.headline || hl.shortLinkText || ev.name || 'NFL Game Highlight',
             week: data?.week?.number || 1,
             duration: vid.duration

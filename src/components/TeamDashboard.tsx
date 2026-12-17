@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import Image from "next/image";
 import { 
   Calendar, 
@@ -74,6 +74,47 @@ interface TeamIntelData {
   updatedAt?: string;
 }
 
+const InlineHighlightPlayer = React.memo(function InlineHighlightPlayer({
+  videoUrl,
+  title,
+  isDirectVideo,
+}: {
+  videoUrl: string;
+  title: string;
+  isDirectVideo: boolean;
+}) {
+  if (isDirectVideo) {
+    return (
+      <video
+        src={videoUrl}
+        controls
+        autoPlay
+        playsInline
+        className="w-full h-full object-contain"
+      />
+    );
+  }
+
+  const ytIdMatch = videoUrl.match(
+    /(?:watch\?v=|youtu\.be\/|embed\/|^)([a-zA-Z0-9_-]{11})(?:$|[&?])/
+  );
+  const safeYtId = ytIdMatch ? ytIdMatch[1] : null;
+  if (!safeYtId) return null;
+
+  const embedSrc = `https://www.youtube-nocookie.com/embed/${safeYtId}?autoplay=1&rel=0&modestbranding=1`;
+  return (
+    <iframe
+      src={embedSrc}
+      title={title}
+      className="w-full h-full border-0"
+      referrerPolicy="strict-origin-when-cross-origin"
+      sandbox="allow-scripts allow-same-origin allow-presentation"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowFullScreen
+    />
+  );
+});
+
 export default function TeamDashboard({
   team,
   liveGame,
@@ -92,6 +133,12 @@ export default function TeamDashboard({
   }>({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   const [activeHighlight, setActiveHighlight] = useState<SeasonHighlight | null>(null);
+  const activeHighlightRef = useRef<SeasonHighlight | null>(null);
+  useEffect(() => {
+    activeHighlightRef.current = activeHighlight;
+  }, [activeHighlight]);
+  const teamRef = useRef<NFLTeam>(team);
+  teamRef.current = team;
   const [liveHighlights, setLiveHighlights] = useState<SeasonHighlight[]>([]);
   const [liveSchedule, setLiveSchedule] = useState<GameSchedule[]>([]);
   const [liveRecord, setLiveRecord] = useState<{ wins: number; losses: number; ties: number }>({
@@ -196,7 +243,14 @@ export default function TeamDashboard({
           }
         }
         if (Array.isArray(data.highlights) && data.highlights.length > 0) {
-          setLiveHighlights(data.highlights);
+          // Never swap highlight video objects while a user has an inline video open/paused
+          if (!silent || !activeHighlightRef.current) {
+            setLiveHighlights((prev) => {
+              const prevIds = prev.map((h) => h.id).join("|");
+              const nextIds = data.highlights.map((h) => h.id).join("|");
+              return prevIds === nextIds ? prev : data.highlights;
+            });
+          }
         }
         if (data.aiReport) {
           setAiIntel(data.aiReport);
@@ -220,19 +274,21 @@ export default function TeamDashboard({
     }
   }, []);
 
-  // Initial load + automatic 45-second background polling for real-time updates
+  // Initial load + automatic 45-second background polling for real-time updates (keyed by team.id so parent re-renders never reset open videos)
   useEffect(() => {
-    setLiveHighlights(team.highlights || []);
-    setLiveSchedule(team.schedule || []);
-    setLiveInjuries(team.injuries || []);
-    setLiveStarPlayers(team.starPlayers || []);
-    setLiveRecord(team.record || { wins: 0, losses: 0, ties: 0 });
+    const currentTeam = teamRef.current;
+    setActiveHighlight(null);
+    setLiveHighlights(currentTeam.highlights || []);
+    setLiveSchedule(currentTeam.schedule || []);
+    setLiveInjuries(currentTeam.injuries || []);
+    setLiveStarPlayers(currentTeam.starPlayers || []);
+    setLiveRecord(currentTeam.record || { wins: 0, losses: 0, ties: 0 });
     setAiIntel(null);
     setLiveNextGame(
-      team.nextGame || {
+      currentTeam.nextGame || {
         opponent: "Syncing Official NFL Schedule...",
         opponentAbbr: "NFL",
-        opponentLogo: team.logoUrl,
+        opponentLogo: currentTeam.logoUrl,
         isHome: true,
         date: "Loading Live Slate...",
         time: "",
@@ -240,18 +296,18 @@ export default function TeamDashboard({
         network: "NFL",
         broadcastNetwork: "NFL",
         spread: "Syncing Live Matchup...",
-        stadium: team.stadium,
-        venue: team.stadium,
+        stadium: currentTeam.stadium,
+        venue: currentTeam.stadium,
       }
     );
-    fetchTeamIntel(team, false);
+    fetchTeamIntel(currentTeam, false);
 
     const pollInterval = setInterval(() => {
-      fetchTeamIntel(team, true);
+      fetchTeamIntel(teamRef.current, true);
     }, 45000);
 
     return () => clearInterval(pollInterval);
-  }, [team, fetchTeamIntel]);
+  }, [team.id, fetchTeamIntel]);
 
   // Real Kickoff Countdown Clock based on real ISO timestamp
   useEffect(() => {
@@ -774,18 +830,11 @@ export default function TeamDashboard({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {displayedHighlights.map((highlight) => {
               const isPlayingInline = activeHighlight?.id === highlight.id;
+              const activeVideoUrl = isPlayingInline && activeHighlight ? activeHighlight.videoUrl : highlight.videoUrl;
               const isDirectVideo =
-                highlight.videoUrl.endsWith(".mp4") ||
-                highlight.videoUrl.includes("video-cdn.espn.com") ||
-                highlight.videoUrl.includes("akamaized.net");
-
-              const ytIdMatch = highlight.videoUrl.match(
-                /(?:watch\?v=|youtu\.be\/|embed\/|^)([a-zA-Z0-9_-]{11})(?:$|[&?])/
-              );
-              const safeYtId = ytIdMatch ? ytIdMatch[1] : null;
-              const embedSrc = safeYtId
-                ? `https://www.youtube-nocookie.com/embed/${safeYtId}?autoplay=1&rel=0&modestbranding=1`
-                : "";
+                activeVideoUrl.endsWith(".mp4") ||
+                activeVideoUrl.includes("video-cdn.espn.com") ||
+                activeVideoUrl.includes("akamaized.net");
 
               return (
                 <div
@@ -800,26 +849,13 @@ export default function TeamDashboard({
                   }`}
                 >
                   <div className="relative aspect-video w-full overflow-hidden bg-black">
-                    {isPlayingInline ? (
-                      isDirectVideo ? (
-                        <video
-                          src={highlight.videoUrl}
-                          controls
-                          autoPlay
-                          playsInline
-                          className="w-full h-full object-contain"
-                        />
-                      ) : embedSrc ? (
-                        <iframe
-                          src={embedSrc}
-                          title={highlight.title}
-                          className="w-full h-full border-0"
-                          referrerPolicy="strict-origin-when-cross-origin"
-                          sandbox="allow-scripts allow-same-origin allow-presentation"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                          allowFullScreen
-                        />
-                      ) : null
+                    {isPlayingInline && activeHighlight ? (
+                      <InlineHighlightPlayer
+                        key={activeHighlight.id}
+                        videoUrl={activeHighlight.videoUrl}
+                        title={activeHighlight.title}
+                        isDirectVideo={isDirectVideo}
+                      />
                     ) : (
                       <>
                         <Image
