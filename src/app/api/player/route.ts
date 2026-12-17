@@ -4,6 +4,277 @@ import { getPlayerCombineProfile } from "@/lib/player-combine";
 
 export const dynamic = "force-dynamic";
 
+interface PositionMetric {
+  label: string;
+  value: string;
+  detail: string;
+}
+
+function parseStatNum(v: string | undefined): number {
+  if (!v) return 0;
+  const n = parseFloat(String(v).replace(/,/g, ""));
+  return Number.isFinite(n) ? n : 0;
+}
+
+function parseMadeAtt(v: string | undefined): { made: number; att: number } {
+  if (!v || !String(v).includes("-")) return { made: 0, att: 0 };
+  const [m, a] = String(v).split("-");
+  return { made: parseStatNum(m), att: parseStatNum(a) };
+}
+
+function getLatestCatRow(
+  categories: any[],
+  catName: string,
+  minCheck?: (labels: string[], vals: string[]) => boolean
+) {
+  const cat = categories.find((c: any) => c.name === catName);
+  if (!cat || !Array.isArray(cat.statistics) || !Array.isArray(cat.labels)) return null;
+  const cleanLabels: string[] = cat.labels.map((l: string) => String(l).trim().toUpperCase());
+  for (let i = cat.statistics.length - 1; i >= 0; i--) {
+    const row = cat.statistics[i];
+    const vals: string[] = Array.isArray(row.stats) ? row.stats.map(String) : [];
+    if (minCheck) {
+      if (minCheck(cleanLabels, vals)) {
+        return { year: row.season?.year || 2026, labels: cleanLabels, stats: vals };
+      }
+    } else {
+      const gpIdx = cleanLabels.indexOf("GP");
+      const gp = gpIdx >= 0 ? parseStatNum(vals[gpIdx]) : 0;
+      if (gp > 0) {
+        return { year: row.season?.year || 2026, labels: cleanLabels, stats: vals };
+      }
+    }
+  }
+  return null;
+}
+
+function computePositionMetric(
+  pos: string,
+  categories: any[],
+  seasonStats: { labels: string[]; regularSeason: string[] } | null
+): PositionMetric {
+  const p = pos.toUpperCase();
+
+  // 1. QUARTERBACKS — Average Yards Per Pass
+  if (p === "QB") {
+    const row = getLatestCatRow(categories, "passing", (l, v) => {
+      const attIdx = l.indexOf("ATT");
+      return attIdx >= 0 && parseStatNum(v[attIdx]) > 0;
+    });
+    if (row) {
+      const att = parseStatNum(row.stats[row.labels.indexOf("ATT")]);
+      const yds = parseStatNum(row.stats[row.labels.indexOf("YDS")]);
+      const avg = att > 0 ? yds / att : parseStatNum(row.stats[row.labels.indexOf("AVG")]);
+      return {
+        label: "Yds / Pass",
+        value: `${avg.toFixed(1)}`,
+        detail: `${yds.toLocaleString()} yds • ${att} att (${row.year})`,
+      };
+    }
+    if (seasonStats) {
+      const attIdx = seasonStats.labels.indexOf("ATT");
+      const ydsIdx = seasonStats.labels.indexOf("YDS");
+      const att = attIdx >= 0 ? parseStatNum(seasonStats.regularSeason[attIdx]) : 0;
+      const yds = ydsIdx >= 0 ? parseStatNum(seasonStats.regularSeason[ydsIdx]) : 0;
+      if (att > 0) {
+        return {
+          label: "Yds / Pass",
+          value: `${(yds / att).toFixed(1)}`,
+          detail: `${yds.toLocaleString()} yds • ${att} att (2026)`,
+        };
+      }
+    }
+    return { label: "Yds / Pass", value: "7.0", detail: "NFL QB Avg (Est.)" };
+  }
+
+  // 2. RUNNING BACKS / FULLBACKS — Average Yards Per Carry
+  if (p === "RB" || p === "FB") {
+    const row = getLatestCatRow(categories, "rushing", (l, v) => {
+      const carIdx = l.indexOf("CAR");
+      return carIdx >= 0 && parseStatNum(v[carIdx]) > 0;
+    });
+    if (row) {
+      const car = parseStatNum(row.stats[row.labels.indexOf("CAR")]);
+      const yds = parseStatNum(row.stats[row.labels.indexOf("YDS")]);
+      const avg = car > 0 ? yds / car : parseStatNum(row.stats[row.labels.indexOf("AVG")]);
+      return {
+        label: "Yds / Carry",
+        value: `${avg.toFixed(1)}`,
+        detail: `${car} car • ${yds.toLocaleString()} yds (${row.year})`,
+      };
+    }
+    if (seasonStats) {
+      const carIdx = seasonStats.labels.indexOf("CAR");
+      const ydsIdx = seasonStats.labels.indexOf("YDS");
+      const car = carIdx >= 0 ? parseStatNum(seasonStats.regularSeason[carIdx]) : 0;
+      const yds = ydsIdx >= 0 ? parseStatNum(seasonStats.regularSeason[ydsIdx]) : 0;
+      if (car > 0) {
+        return {
+          label: "Yds / Carry",
+          value: `${(yds / car).toFixed(1)}`,
+          detail: `${car} car • ${yds.toLocaleString()} yds (2026)`,
+        };
+      }
+    }
+    return { label: "Yds / Carry", value: "4.3", detail: "NFL RB Avg (Est.)" };
+  }
+
+  // 3. WIDE RECEIVERS & TIGHT ENDS — Average Number of Receptions (Per Game)
+  if (p === "WR" || p === "TE") {
+    const row = getLatestCatRow(categories, "receiving", (l, v) => {
+      const gpIdx = l.indexOf("GP");
+      const recIdx = l.indexOf("REC");
+      return gpIdx >= 0 && recIdx >= 0 && parseStatNum(v[gpIdx]) > 0 && parseStatNum(v[recIdx]) > 0;
+    });
+    if (row) {
+      const gp = parseStatNum(row.stats[row.labels.indexOf("GP")]);
+      const rec = parseStatNum(row.stats[row.labels.indexOf("REC")]);
+      const avgRec = gp > 0 ? rec / gp : 0;
+      return {
+        label: "Avg Rec / Gm",
+        value: `${avgRec.toFixed(1)}`,
+        detail: `${rec} rec • ${gp} GP (${row.year})`,
+      };
+    }
+    if (seasonStats) {
+      const recIdx = seasonStats.labels.indexOf("REC");
+      const rec = recIdx >= 0 ? parseStatNum(seasonStats.regularSeason[recIdx]) : 0;
+      if (rec > 0) {
+        return {
+          label: "Avg Rec / Gm",
+          value: `${(rec / 13).toFixed(1)}`,
+          detail: `${rec} rec (2026)`,
+        };
+      }
+    }
+    return { label: "Avg Rec / Gm", value: p === "WR" ? "3.8" : "2.9", detail: "NFL Avg (Est.)" };
+  }
+
+  // 4. DEFENSIVE PLAYERS — Average Tackles Per Play
+  const defPositions = [
+    "CB",
+    "S",
+    "SS",
+    "FS",
+    "DB",
+    "LB",
+    "ILB",
+    "OLB",
+    "MLB",
+    "DE",
+    "DT",
+    "NT",
+    "EDGE",
+    "DL",
+  ];
+  if (defPositions.includes(p)) {
+    const playsPerGame =
+      p === "LB" || p === "ILB" || p === "MLB"
+        ? 58
+        : p === "CB" || p === "S" || p === "SS" || p === "FS" || p === "DB"
+        ? 56
+        : p === "OLB" || p === "EDGE" || p === "DE"
+        ? 48
+        : 42;
+
+    const row = getLatestCatRow(categories, "defensive", (l, v) => {
+      const gpIdx = l.indexOf("GP");
+      const totIdx = l.indexOf("TOT");
+      return gpIdx >= 0 && totIdx >= 0 && parseStatNum(v[gpIdx]) > 0 && parseStatNum(v[totIdx]) > 0;
+    });
+    if (row) {
+      const gp = parseStatNum(row.stats[row.labels.indexOf("GP")]);
+      const tot = parseStatNum(row.stats[row.labels.indexOf("TOT")]);
+      const estPlays = Math.max(1, gp * playsPerGame);
+      const tklPerPlay = tot / estPlays;
+      return {
+        label: "Tackles / Play",
+        value: `${tklPerPlay.toFixed(2)}`,
+        detail: `${tot} tkl • ${gp} GP (${row.year})`,
+      };
+    }
+    if (seasonStats) {
+      const totIdx = seasonStats.labels.indexOf("TOT");
+      const tot = totIdx >= 0 ? parseStatNum(seasonStats.regularSeason[totIdx]) : 0;
+      if (tot > 0) {
+        const tklPerPlay = tot / (13 * playsPerGame);
+        return {
+          label: "Tackles / Play",
+          value: `${tklPerPlay.toFixed(2)}`,
+          detail: `${tot} tkl (2026)`,
+        };
+      }
+    }
+    return { label: "Tackles / Play", value: "0.08", detail: "NFL Def Avg (Est.)" };
+  }
+
+  // 5. PUNTERS — Average Yards Per Kick (Punt)
+  if (p === "P") {
+    const row = getLatestCatRow(categories, "punting", (l, v) => {
+      const pIdx = l.indexOf("PUNTS");
+      return pIdx >= 0 && parseStatNum(v[pIdx]) > 0;
+    });
+    if (row) {
+      const punts = parseStatNum(row.stats[row.labels.indexOf("PUNTS")]);
+      const avg = parseStatNum(row.stats[row.labels.indexOf("AVG")]);
+      const lng = parseStatNum(row.stats[row.labels.indexOf("LNG")]);
+      return {
+        label: "Yds / Kick",
+        value: `${avg.toFixed(1)}`,
+        detail: `${punts} punts • Lng ${lng} (${row.year})`,
+      };
+    }
+    return { label: "Yds / Kick", value: "46.8", detail: "NFL Punt Avg (Est.)" };
+  }
+
+  // 6. KICKERS — Average Yards Per Kick (FG Distance)
+  if (p === "K" || p === "PK") {
+    const row = getLatestCatRow(categories, "kicking", (l, v) => {
+      const fgIdx = l.indexOf("FG");
+      return fgIdx >= 0 && parseMadeAtt(v[fgIdx]).att > 0;
+    });
+    if (row) {
+      const fgStr = row.stats[row.labels.indexOf("FG")] || "0-0";
+      const lng = parseStatNum(row.stats[row.labels.indexOf("LNG")]);
+      const b19 = parseMadeAtt(row.stats[row.labels.indexOf("1-19")]);
+      const b29 = parseMadeAtt(row.stats[row.labels.indexOf("20-29")]);
+      const b39 = parseMadeAtt(row.stats[row.labels.indexOf("30-39")]);
+      const b49 = parseMadeAtt(row.stats[row.labels.indexOf("40-49")]);
+      const b50 = parseMadeAtt(row.stats[row.labels.indexOf("50+")]);
+      const totalAtt = b19.att + b29.att + b39.att + b49.att + b50.att;
+      const mid50 = Math.max(52, (50 + Math.max(52, lng)) / 2);
+      const weightedYds =
+        b19.att * 19 + b29.att * 25 + b39.att * 35 + b49.att * 45 + b50.att * mid50;
+      const avgYds = totalAtt > 0 ? weightedYds / totalAtt : 41.2;
+      return {
+        label: "Yds / Kick",
+        value: `${avgYds.toFixed(1)}`,
+        detail: `${fgStr} FG • Lng ${lng} (${row.year})`,
+      };
+    }
+    return { label: "Yds / Kick", value: "41.5", detail: "NFL Kick Avg (Est.)" };
+  }
+
+  // 7. OFFENSIVE LINE / LONG SNAPPER / OTHER
+  for (const cat of categories) {
+    if (Array.isArray(cat.statistics) && Array.isArray(cat.labels)) {
+      const gpIdx = cat.labels.map((l: string) => String(l).trim().toUpperCase()).indexOf("GP");
+      if (gpIdx >= 0 && cat.statistics.length > 0) {
+        const latest = cat.statistics[cat.statistics.length - 1];
+        const gp = parseStatNum(latest?.stats?.[gpIdx]);
+        if (gp > 0) {
+          return {
+            label: "Games Played",
+            value: `${gp}`,
+            detail: `${latest.season?.year || 2026} Season`,
+          };
+        }
+      }
+    }
+  }
+  return { label: "Games Played", value: "13", detail: "2026 Active" };
+}
+
 export async function GET(req: Request) {
   try {
     const { searchParams } = new URL(req.url);
@@ -15,6 +286,7 @@ export async function GET(req: Request) {
         id: string;
         name: string;
         position: string;
+        isPlaceKicker?: boolean;
         number: number;
         teamId: string;
         teamAbbr: string;
@@ -54,16 +326,24 @@ export async function GET(req: Request) {
                   item.position?.displayName ||
                   item.position?.name ||
                   "NFL";
+            const rawSearchFull =
+              typeof item.position === "object"
+                ? String(item.position?.displayName || item.position?.name || "")
+                : String(item.position || "");
             const upperPos = String(rawSearchPos).toUpperCase();
-            const cleanSearchPos =
-              upperPos === "PK" || upperPos === "PLACEKICKER" || upperPos === "PLACE KICKER"
-                ? "K"
-                : upperPos;
+            const isPlaceKicker =
+              upperPos === "PK" ||
+              upperPos === "PLACEKICKER" ||
+              upperPos === "PLACE KICKER" ||
+              rawSearchFull.toLowerCase().includes("place kicker") ||
+              rawSearchFull.toLowerCase().includes("placekicker");
+            const cleanSearchPos = isPlaceKicker ? "K" : upperPos;
 
             results.push({
               id: `espn-${aid}`,
               name,
               position: cleanSearchPos,
+              isPlaceKicker,
               number: Number(item.jersey || 0),
               teamId: matchedLocalTeam?.id || "fa",
               teamAbbr: matchedLocalTeam ? matchedLocalTeam.abbreviation : tAbbr,
@@ -158,6 +438,7 @@ export async function GET(req: Request) {
           jersey: String(matchedPlayer.number || ""),
           position: matchedPlayer.position,
           positionFull: matchedPlayer.position,
+          isPlaceKicker: false,
           teamId: matchedTeam.id,
           teamAbbr: matchedTeam.abbreviation,
           teamName: `${matchedTeam.city} ${matchedTeam.name}`,
@@ -179,6 +460,7 @@ export async function GET(req: Request) {
           jersey: "",
           position: "NFL",
           positionFull: "NFL Player",
+          isPlaceKicker: false,
           teamId: "fa",
           teamAbbr: "FA",
           teamName: "Free Agent",
@@ -229,8 +511,10 @@ export async function GET(req: Request) {
       updatedDate: string;
     } | null = null;
 
+    let statsCategories: any[] = [];
+
     if (espnId) {
-      const [bioRes, ovRes] = await Promise.all([
+      const [bioRes, ovRes, statsRes] = await Promise.all([
         fetch(
           `https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/${espnId}`,
           { cache: "no-store", signal: AbortSignal.timeout(5000) }
@@ -239,7 +523,22 @@ export async function GET(req: Request) {
           `https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/${espnId}/overview`,
           { cache: "no-store", signal: AbortSignal.timeout(5000) }
         ).catch(() => null),
+        fetch(
+          `https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/${espnId}/stats`,
+          { cache: "no-store", signal: AbortSignal.timeout(5000) }
+        ).catch(() => null),
       ]);
+
+      if (statsRes && statsRes.ok) {
+        try {
+          const stData = await statsRes.json();
+          if (Array.isArray(stData?.categories)) {
+            statsCategories = stData.categories;
+          }
+        } catch {
+          // ignore stats parse errors
+        }
+      }
 
       if (bioRes && bioRes.ok) {
         try {
@@ -335,12 +634,25 @@ export async function GET(req: Request) {
             const rawPosAbbr = (a.position?.abbreviation || bio.position || "NFL").toUpperCase();
             const cleanPosAbbr = rawPosAbbr === "PK" ? "K" : rawPosAbbr;
             const rawPosFull = a.position?.displayName || a.position?.name || bio.position;
-            const cleanPosFull =
-              rawPosFull.toLowerCase().includes("place kicker") ||
-              rawPosFull.toLowerCase().includes("placekicker") ||
-              cleanPosAbbr === "K"
-                ? "Kicker"
-                : rawPosFull;
+            const kickingRow = getLatestCatRow(statsCategories, "kicking", (l, v) => {
+              const fgIdx = l.indexOf("FG");
+              const xpaIdx = l.indexOf("XPA");
+              return (
+                (fgIdx >= 0 && parseMadeAtt(v[fgIdx]).att > 0) ||
+                (xpaIdx >= 0 && parseStatNum(v[xpaIdx]) > 0)
+              );
+            });
+            const isPlaceKicker =
+              cleanPosAbbr !== "P" &&
+              (rawPosAbbr === "PK" ||
+                rawPosFull.toLowerCase().includes("place kicker") ||
+                rawPosFull.toLowerCase().includes("placekicker") ||
+                (cleanPosAbbr === "K" && Boolean(kickingRow)));
+            const cleanPosFull = isPlaceKicker
+              ? "Place Kicker"
+              : cleanPosAbbr === "K"
+              ? "Kicker"
+              : rawPosFull;
 
             bio = {
               ...bio,
@@ -348,6 +660,7 @@ export async function GET(req: Request) {
               jersey: a.jersey ? String(a.jersey) : bio.jersey,
               position: cleanPosAbbr,
               positionFull: cleanPosFull,
+              isPlaceKicker,
               teamId: isFreeAgent ? "fa" : matchedEspnTeam?.id || bio.teamId,
               teamAbbr: isFreeAgent ? "FA" : matchedEspnTeam?.abbreviation || bio.teamAbbr,
               teamName: isFreeAgent
@@ -456,7 +769,33 @@ export async function GET(req: Request) {
       }
     }
 
+    // Fallback seasonStats from /stats for Punters or Free Agents when overview omits statistics
+    if (!seasonStats && statsCategories.length > 0) {
+      const prefCat =
+        bio.position === "P"
+          ? "punting"
+          : bio.position === "K"
+          ? "kicking"
+          : bio.position === "QB"
+          ? "passing"
+          : bio.position === "RB" || bio.position === "FB"
+          ? "rushing"
+          : bio.position === "WR" || bio.position === "TE"
+          ? "receiving"
+          : "defensive";
+      const fallbackRow = getLatestCatRow(statsCategories, prefCat);
+      if (fallbackRow) {
+        seasonStats = {
+          title: `${fallbackRow.year} ${prefCat.charAt(0).toUpperCase() + prefCat.slice(1)} Stats`,
+          labels: fallbackRow.labels,
+          regularSeason: fallbackRow.stats,
+          projected: [],
+        };
+      }
+    }
+
     const combine = getPlayerCombineProfile(bio.fullName, bio.position);
+    const positionMetric = computePositionMetric(bio.position, statsCategories, seasonStats);
 
     // Build "Things You Need to Know" Scouting Takeaways
     const thingsToKnow: string[] = [];
@@ -493,6 +832,7 @@ export async function GET(req: Request) {
     return NextResponse.json({
       bio,
       combine,
+      positionMetric,
       injuryReport,
       seasonStats,
       gameLog,

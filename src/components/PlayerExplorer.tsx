@@ -20,6 +20,7 @@ import {
   CheckCircle2,
   RefreshCw,
   AlertTriangle,
+  Activity,
 } from "lucide-react";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 
@@ -29,6 +30,7 @@ interface PlayerProfileData {
     jersey: string;
     position: string;
     positionFull: string;
+    isPlaceKicker?: boolean;
     teamId: string;
     teamAbbr: string;
     teamName: string;
@@ -53,6 +55,11 @@ interface PlayerProfileData {
     broadJump?: string;
     archetype: string;
     speedRating: number;
+  };
+  positionMetric?: {
+    label: string;
+    value: string;
+    detail: string;
   };
   injuryReport?: {
     status: string;
@@ -123,6 +130,7 @@ export default function PlayerExplorer({
       id: string;
       name: string;
       position: string;
+      isPlaceKicker?: boolean;
       number: number;
       teamId: string;
       teamAbbr: string;
@@ -214,8 +222,23 @@ export default function PlayerExplorer({
     );
 
     // Merge live ESPN results (Free Agents, Practice Squad, veterans) without duplicates
+    const liveByName = new Map(liveSearchResults.map((lp) => [lp.name.toLowerCase(), lp]));
     const seenNames = new Set(localMatches.map((p) => p.name.toLowerCase()));
-    const merged = [...localMatches];
+    const merged: {
+      id: string;
+      name: string;
+      position: string;
+      isPlaceKicker?: boolean;
+      number: number;
+      teamId: string;
+      teamAbbr: string;
+      teamName: string;
+      avatarUrl: string;
+      status: string;
+    }[] = localMatches.map((p) => ({
+      ...p,
+      isPlaceKicker: liveByName.get(p.name.toLowerCase())?.isPlaceKicker || false,
+    }));
     for (const liveP of liveSearchResults) {
       if (!seenNames.has(liveP.name.toLowerCase())) {
         seenNames.add(liveP.name.toLowerCase());
@@ -337,8 +360,15 @@ export default function PlayerExplorer({
                       />
                     </div>
                     <div className="min-w-0">
-                      <div className="font-extrabold text-sm text-white truncate">
-                        {p.name}
+                      <div className="flex items-center gap-2 min-w-0">
+                        <span className="font-extrabold text-sm text-white truncate">
+                          {p.name}
+                        </span>
+                        {p.isPlaceKicker && (
+                          <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/50 text-[9px] font-black uppercase tracking-wider text-amber-300 flex-shrink-0">
+                            Place Kicker
+                          </span>
+                        )}
                       </div>
                       <div className="text-[11px] text-gray-400">
                         {p.teamName} • {p.number > 0 ? `#${p.number} ` : ""}{p.position}
@@ -452,9 +482,16 @@ export default function PlayerExplorer({
                     </span>
                   </div>
 
-                  <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight">
-                    {profile.bio.fullName}
-                  </h1>
+                  <div className="flex items-center gap-2.5 flex-wrap">
+                    <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight">
+                      {profile.bio.fullName}
+                    </h1>
+                    {profile.bio.isPlaceKicker && (
+                      <span className="px-2.5 py-1 rounded-xl bg-amber-500/20 border border-amber-400/60 text-amber-300 text-xs font-black uppercase tracking-wider">
+                        Place Kicker
+                      </span>
+                    )}
+                  </div>
 
                   <div className="flex items-center gap-2 text-xs sm:text-sm text-amber-300 font-bold">
                     <Zap className="w-4 h-4 fill-amber-400 text-amber-400" />
@@ -463,9 +500,9 @@ export default function PlayerExplorer({
                 </div>
               </div>
 
-              {/* Right: Highlighted 40-Yard Dash & Height/Weight Quick Cards */}
-              <div className="grid grid-cols-3 gap-3 sm:gap-4 lg:w-auto">
-                <div className="p-3.5 rounded-2xl bg-gradient-to-br from-amber-500/20 to-amber-600/5 border border-amber-500/50 text-center min-w-[100px]">
+              {/* Right: Highlighted 40-Yard Dash, Position Stat & Height/Weight Quick Cards */}
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-3.5 lg:w-auto">
+                <div className="p-3.5 rounded-2xl bg-gradient-to-br from-amber-500/20 to-amber-600/5 border border-amber-500/50 text-center min-w-[105px]">
                   <div className="flex items-center justify-center gap-1 text-[10px] font-black uppercase tracking-wider text-amber-300">
                     <Timer className="w-3.5 h-3.5" /> 40-Yard
                   </div>
@@ -477,7 +514,24 @@ export default function PlayerExplorer({
                   </div>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-gray-900/80 border border-gray-800 text-center min-w-[100px]">
+                {profile.positionMetric && (
+                  <div className="p-3.5 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-emerald-600/5 border border-emerald-500/50 text-center min-w-[115px]">
+                    <div className="flex items-center justify-center gap-1 text-[10px] font-black uppercase tracking-wider text-emerald-300 whitespace-nowrap">
+                      <Activity className="w-3.5 h-3.5 flex-shrink-0" /> {profile.positionMetric.label}
+                    </div>
+                    <div className="text-2xl sm:text-3xl font-black font-mono text-white mt-1">
+                      {profile.positionMetric.value}
+                    </div>
+                    <div
+                      className="text-[9px] text-emerald-300/85 font-semibold mt-0.5 truncate"
+                      title={profile.positionMetric.detail}
+                    >
+                      {profile.positionMetric.detail}
+                    </div>
+                  </div>
+                )}
+
+                <div className="p-3.5 rounded-2xl bg-gray-900/80 border border-gray-800 text-center min-w-[95px]">
                   <div className="flex items-center justify-center gap-1 text-[10px] font-bold uppercase tracking-wider text-gray-400">
                     <Ruler className="w-3.5 h-3.5 text-blue-400" /> Height
                   </div>
