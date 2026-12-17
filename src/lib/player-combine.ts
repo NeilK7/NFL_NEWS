@@ -198,9 +198,9 @@ const POS_DEFAULTS: Record<string, { forty: number; archetype: string }> = {
   G: { forty: 5.18, archetype: "NFL Interior Offensive Guard" },
   C: { forty: 5.16, archetype: "NFL Anchor Center" },
   OL: { forty: 5.16, archetype: "NFL Offensive Lineman" },
-  K: { forty: 4.88, archetype: "NFL Placekicker" },
-  PK: { forty: 4.88, archetype: "NFL Placekicker" },
-  P: { forty: 4.82, archetype: "NFL Punter" },
+  K: { forty: 4.88, archetype: "NFL Kicker / Special Teams" },
+  PK: { forty: 4.88, archetype: "NFL Kicker / Special Teams" },
+  P: { forty: 4.82, archetype: "NFL Punter / Special Teams" },
   LS: { forty: 4.92, archetype: "NFL Long Snapper" },
 };
 

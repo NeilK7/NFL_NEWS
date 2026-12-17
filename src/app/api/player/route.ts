@@ -314,12 +314,22 @@ export async function GET(req: Request) {
               (a.status?.type || "").toLowerCase() === "free-agent" ||
               (a.status?.name || "").toLowerCase() === "free agent";
 
+            const rawPosAbbr = (a.position?.abbreviation || bio.position || "NFL").toUpperCase();
+            const cleanPosAbbr = rawPosAbbr === "PK" ? "K" : rawPosAbbr;
+            const rawPosFull = a.position?.displayName || a.position?.name || bio.position;
+            const cleanPosFull =
+              rawPosFull.toLowerCase().includes("place kicker") ||
+              rawPosFull.toLowerCase().includes("placekicker") ||
+              cleanPosAbbr === "K"
+                ? "Kicker"
+                : rawPosFull;
+
             bio = {
               ...bio,
               fullName: a.fullName || a.displayName || bio.fullName,
               jersey: a.jersey ? String(a.jersey) : bio.jersey,
-              position: a.position?.abbreviation || bio.position,
-              positionFull: a.position?.displayName || a.position?.name || bio.position,
+              position: cleanPosAbbr,
+              positionFull: cleanPosFull,
               teamId: isFreeAgent ? "fa" : matchedEspnTeam?.id || bio.teamId,
               teamAbbr: isFreeAgent ? "FA" : matchedEspnTeam?.abbreviation || bio.teamAbbr,
               teamName: isFreeAgent

@@ -135,7 +135,8 @@ async function fetchLiveRosterAndInjuries(teamAbbr: string): Promise<{
         if (seenPlayerIds.has(aidStr)) continue;
         seenPlayerIds.add(aidStr);
 
-        const pos = athlete.position?.abbreviation || 'NFL';
+        const rawPos = athlete.position?.abbreviation || 'NFL';
+        const pos = rawPos === 'PK' ? 'K' : rawPos;
         const fullName = athlete.fullName || athlete.displayName || 'Player';
         const jersey = Number(athlete.jersey || 0);
         const expYears = athlete.experience?.years;

@@ -766,14 +766,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-den-2985659",
         "name": "Wil Lutz",
-        "position": "PK",
+        "position": "K",
         "number": 3,
         "teamId": "den",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2985659.png",
         "status": "Active",
         "college": "Georgia State",
         "experience": "11 yrs exp",
-        "statsHighlight": "Starter • PK #3 • Georgia State • 11 yrs exp"
+        "statsHighlight": "Starter • K #3 • Georgia State • 11 yrs exp"
       },
       {
         "id": "p-den-4589212",
@@ -2477,14 +2477,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-kc-3055899",
         "name": "Harrison Butker",
-        "position": "PK",
+        "position": "K",
         "number": 7,
         "teamId": "kc",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3055899.png",
         "status": "Active",
         "college": "Georgia Tech",
         "experience": "10 yrs exp",
-        "statsHighlight": "PK #7 • Georgia Tech • 10 yrs exp"
+        "statsHighlight": "K #7 • Georgia Tech • 10 yrs exp"
       }
     ]
   },
@@ -3228,14 +3228,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-sf-4034949",
         "name": "Eddy Pineiro",
-        "position": "PK",
+        "position": "K",
         "number": 18,
         "teamId": "sf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4034949.png",
         "status": "Active",
         "college": "Florida",
         "experience": "9 yrs exp",
-        "statsHighlight": "Starter • PK #18 • Florida • 9 yrs exp"
+        "statsHighlight": "Starter • K #18 • Florida • 9 yrs exp"
       },
       {
         "id": "p-sf-3125280",
@@ -4579,14 +4579,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-bal-4243371",
         "name": "Riley Patterson",
-        "position": "PK",
+        "position": "K",
         "number": 35,
         "teamId": "bal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4243371.png",
         "status": "Active",
         "college": "Memphis",
         "experience": "6 yrs exp",
-        "statsHighlight": "Starter • PK #35 • Memphis • 6 yrs exp"
+        "statsHighlight": "Starter • K #35 • Memphis • 6 yrs exp"
       },
       {
         "id": "p-bal-5084956",
@@ -5107,14 +5107,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-bal-4697745",
         "name": "Tyler Loop",
-        "position": "PK",
+        "position": "K",
         "number": 33,
         "teamId": "bal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4697745.png",
         "status": "IR",
         "college": "Arizona",
         "experience": "2 yrs exp",
-        "statsHighlight": "PK #33 • Arizona • 2 yrs exp"
+        "statsHighlight": "K #33 • Arizona • 2 yrs exp"
       }
     ]
   },
@@ -5882,14 +5882,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-det-4689936",
         "name": "Jake Bates",
-        "position": "PK",
+        "position": "K",
         "number": 39,
         "teamId": "det",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4689936.png",
         "status": "Active",
         "college": "Arkansas",
         "experience": "3 yrs exp",
-        "statsHighlight": "Starter • PK #39 • Arkansas • 3 yrs exp"
+        "statsHighlight": "Starter • K #39 • Arkansas • 3 yrs exp"
       },
       {
         "id": "p-det-3916370",
@@ -7161,14 +7161,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-buf-3917232",
         "name": "Tyler Bass",
-        "position": "PK",
+        "position": "K",
         "number": 16,
         "teamId": "buf",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3917232.png",
         "status": "Active",
         "college": "Georgia Southern",
         "experience": "7 yrs exp",
-        "statsHighlight": "Starter • PK #16 • Georgia Southern • 7 yrs exp"
+        "statsHighlight": "Starter • K #16 • Georgia Southern • 7 yrs exp"
       },
       {
         "id": "p-buf-4682758",
@@ -8356,14 +8356,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-phi-3050478",
         "name": "Jake Elliott",
-        "position": "PK",
+        "position": "K",
         "number": 4,
         "teamId": "phi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3050478.png",
         "status": "Active",
         "college": "Memphis",
         "experience": "10 yrs exp",
-        "statsHighlight": "Starter • PK #4 • Memphis • 10 yrs exp"
+        "statsHighlight": "Starter • K #4 • Memphis • 10 yrs exp"
       },
       {
         "id": "p-phi-4035239",
@@ -9540,14 +9540,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-min-4567104",
         "name": "Will Reichard",
-        "position": "PK",
+        "position": "K",
         "number": 16,
         "teamId": "min",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4567104.png",
         "status": "Active",
         "college": "Alabama",
         "experience": "3 yrs exp",
-        "statsHighlight": "Starter • PK #16 • Alabama • 3 yrs exp"
+        "statsHighlight": "Starter • K #16 • Alabama • 3 yrs exp"
       },
       {
         "id": "p-min-4799994",
@@ -10771,14 +10771,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-gb-4869461",
         "name": "Trey Smack",
-        "position": "PK",
+        "position": "K",
         "number": 28,
         "teamId": "gb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4869461.png",
         "status": "Active",
         "college": "Florida",
         "experience": "Rookie",
-        "statsHighlight": "Starter • PK #28 • Florida • Rookie"
+        "statsHighlight": "Starter • K #28 • Florida • Rookie"
       },
       {
         "id": "p-gb-4248789",
@@ -12026,14 +12026,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-hou-2971573",
         "name": "Ka'imi Fairbairn",
-        "position": "PK",
+        "position": "K",
         "number": 15,
         "teamId": "hou",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png",
         "status": "Active",
         "college": "UCLA",
         "experience": "11 yrs exp",
-        "statsHighlight": "Starter • PK #15 • UCLA • 11 yrs exp"
+        "statsHighlight": "Starter • K #15 • UCLA • 11 yrs exp"
       },
       {
         "id": "p-hou-4570033",
@@ -13353,14 +13353,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-wsh-5081335",
         "name": "Drew Stevens",
-        "position": "PK",
+        "position": "K",
         "number": 19,
         "teamId": "wsh",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5081335.png",
         "status": "Active",
         "college": "Iowa",
         "experience": "Rookie",
-        "statsHighlight": "Starter • PK #19 • Iowa • Rookie"
+        "statsHighlight": "Starter • K #19 • Iowa • Rookie"
       },
       {
         "id": "p-wsh-16166",
@@ -14596,14 +14596,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-pit-17372",
         "name": "Chris Boswell",
-        "position": "PK",
+        "position": "K",
         "number": 9,
         "teamId": "pit",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/17372.png",
         "status": "Active",
         "college": "Rice",
         "experience": "12 yrs exp",
-        "statsHighlight": "Starter • PK #9 • Rice • 12 yrs exp"
+        "statsHighlight": "Starter • K #9 • Rice • 12 yrs exp"
       },
       {
         "id": "p-pit-3051397",
@@ -15827,14 +15827,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-atl-4372066",
         "name": "Jake Moody",
-        "position": "PK",
+        "position": "K",
         "number": 39,
         "teamId": "atl",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4372066.png",
         "status": "Active",
         "college": "Michigan",
         "experience": "4 yrs exp",
-        "statsHighlight": "Starter • PK #39 • Michigan • 4 yrs exp"
+        "statsHighlight": "Starter • K #39 • Michigan • 4 yrs exp"
       },
       {
         "id": "p-atl-3931395",
@@ -17106,14 +17106,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-tb-3150744",
         "name": "Chase McLaughlin",
-        "position": "PK",
+        "position": "K",
         "number": 4,
         "teamId": "tb",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3150744.png",
         "status": "Active",
         "college": "Illinois",
         "experience": "8 yrs exp",
-        "statsHighlight": "Starter • PK #4 • Illinois • 8 yrs exp"
+        "statsHighlight": "Starter • K #4 • Illinois • 8 yrs exp"
       },
       {
         "id": "p-tb-2577619",
@@ -18241,14 +18241,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-chi-17427",
         "name": "Cairo Santos",
-        "position": "PK",
+        "position": "K",
         "number": 8,
         "teamId": "chi",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/17427.png",
         "status": "Active",
         "college": "Tulane",
         "experience": "13 yrs exp",
-        "statsHighlight": "Starter • PK #8 • Tulane • 13 yrs exp"
+        "statsHighlight": "Starter • K #8 • Tulane • 13 yrs exp"
       },
       {
         "id": "p-chi-4686889",
@@ -19533,14 +19533,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-dal-3953687",
         "name": "Brandon Aubrey",
-        "position": "PK",
+        "position": "K",
         "number": 17,
         "teamId": "dal",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3953687.png",
         "status": "Active",
         "college": "Notre Dame",
         "experience": "4 yrs exp",
-        "statsHighlight": "Starter • PK #17 • Notre Dame • 4 yrs exp"
+        "statsHighlight": "Starter • K #17 • Notre Dame • 4 yrs exp"
       },
       {
         "id": "p-dal-14950",
@@ -20728,14 +20728,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-cin-4360234",
         "name": "Evan McPherson",
-        "position": "PK",
+        "position": "K",
         "number": 2,
         "teamId": "cin",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4360234.png",
         "status": "Active",
         "college": "Florida",
         "experience": "6 yrs exp",
-        "statsHighlight": "Starter • PK #2 • Florida • 6 yrs exp"
+        "statsHighlight": "Starter • K #2 • Florida • 6 yrs exp"
       },
       {
         "id": "p-cin-4608820",
@@ -21923,14 +21923,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-nyj-3124679",
         "name": "Jason Sanders",
-        "position": "PK",
+        "position": "K",
         "number": 19,
         "teamId": "nyj",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3124679.png",
         "status": "Active",
         "college": "New Mexico",
         "experience": "9 yrs exp",
-        "statsHighlight": "Starter • PK #19 • New Mexico • 9 yrs exp"
+        "statsHighlight": "Starter • K #19 • New Mexico • 9 yrs exp"
       },
       {
         "id": "p-nyj-4427982",
@@ -23214,14 +23214,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-mia-3051909",
         "name": "Daniel Carlson",
-        "position": "PK",
+        "position": "K",
         "number": 38,
         "teamId": "mia",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3051909.png",
         "status": "Active",
         "college": "Auburn",
         "experience": "9 yrs exp",
-        "statsHighlight": "Starter • PK #38 • Auburn • 9 yrs exp"
+        "statsHighlight": "Starter • K #38 • Auburn • 9 yrs exp"
       },
       {
         "id": "p-mia-4876013",
@@ -24445,14 +24445,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-sea-2473037",
         "name": "Jason Myers",
-        "position": "PK",
+        "position": "K",
         "number": 5,
         "teamId": "sea",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/2473037.png",
         "status": "Active",
         "college": "Marist",
         "experience": "12 yrs exp",
-        "statsHighlight": "Starter • PK #5 • Marist • 12 yrs exp"
+        "statsHighlight": "Starter • K #5 • Marist • 12 yrs exp"
       },
       {
         "id": "p-sea-3929851",
@@ -25712,14 +25712,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-lac-4362081",
         "name": "Cameron Dicker",
-        "position": "PK",
+        "position": "K",
         "number": 11,
         "teamId": "lac",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4362081.png",
         "status": "Active",
         "college": "Texas",
         "experience": "5 yrs exp",
-        "statsHighlight": "Starter • PK #11 • Texas • 5 yrs exp"
+        "statsHighlight": "Starter • K #11 • Texas • 5 yrs exp"
       },
       {
         "id": "p-lac-3126368",
@@ -27063,14 +27063,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-lar-16339",
         "name": "Brandon McManus",
-        "position": "PK",
+        "position": "K",
         "number": 19,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/16339.png",
         "status": "Active",
         "college": "Temple",
         "experience": "13 yrs exp",
-        "statsHighlight": "Starter • PK #19 • Temple • 13 yrs exp"
+        "statsHighlight": "Starter • K #19 • Temple • 13 yrs exp"
       },
       {
         "id": "p-lar-4240545",
@@ -27531,26 +27531,26 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-lar-4566192",
         "name": "Joshua Karty",
-        "position": "PK",
+        "position": "K",
         "number": 16,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4566192.png",
         "status": "Active",
         "college": "Stanford",
         "experience": "3 yrs exp",
-        "statsHighlight": "PK #16 • Stanford • 3 yrs exp"
+        "statsHighlight": "K #16 • Stanford • 3 yrs exp"
       },
       {
         "id": "p-lar-4259619",
         "name": "Blake Grupe",
-        "position": "PK",
+        "position": "K",
         "number": 19,
         "teamId": "lar",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4259619.png",
         "status": "IR",
         "college": "Notre Dame",
         "experience": "4 yrs exp",
-        "statsHighlight": "PK #19 • Notre Dame • 4 yrs exp"
+        "statsHighlight": "K #19 • Notre Dame • 4 yrs exp"
       },
       {
         "id": "p-lar-5125875",
@@ -28318,14 +28318,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-ind-4571557",
         "name": "Spencer Shrader",
-        "position": "PK",
+        "position": "K",
         "number": 3,
         "teamId": "ind",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4571557.png",
         "status": "Active",
         "college": "Notre Dame",
         "experience": "3 yrs exp",
-        "statsHighlight": "Starter • PK #3 • Notre Dame • 3 yrs exp"
+        "statsHighlight": "Starter • K #3 • Notre Dame • 3 yrs exp"
       },
       {
         "id": "p-ind-3914922",
@@ -29574,14 +29574,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-ari-4363538",
         "name": "Chad Ryland",
-        "position": "PK",
+        "position": "K",
         "number": 38,
         "teamId": "ari",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4363538.png",
         "status": "Active",
         "college": "Maryland",
         "experience": "4 yrs exp",
-        "statsHighlight": "Starter • PK #38 • Maryland • 4 yrs exp"
+        "statsHighlight": "Starter • K #38 • Maryland • 4 yrs exp"
       },
       {
         "id": "p-ari-4045180",
@@ -30901,14 +30901,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-no-5208518",
         "name": "Charlie Smyth",
-        "position": "PK",
+        "position": "K",
         "number": 39,
         "teamId": "no",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5208518.png",
         "status": "Questionable",
         "college": "NFL",
         "experience": "2 yrs exp",
-        "statsHighlight": "Starter • PK #39 • NFL • 2 yrs exp"
+        "statsHighlight": "Starter • K #39 • NFL • 2 yrs exp"
       },
       {
         "id": "p-no-4361823",
@@ -32144,14 +32144,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-lv-4249087",
         "name": "Matt Gay",
-        "position": "PK",
+        "position": "K",
         "number": 14,
         "teamId": "lv",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4249087.png",
         "status": "Active",
         "college": "Utah",
         "experience": "7 yrs exp",
-        "statsHighlight": "Starter • PK #14 • Utah • 7 yrs exp"
+        "statsHighlight": "Starter • K #14 • Utah • 7 yrs exp"
       },
       {
         "id": "p-lv-3686689",
@@ -33387,14 +33387,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-jax-4686361",
         "name": "Cam Little",
-        "position": "PK",
+        "position": "K",
         "number": 39,
         "teamId": "jax",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4686361.png",
         "status": "Active",
         "college": "Arkansas",
         "experience": "3 yrs exp",
-        "statsHighlight": "Starter • PK #39 • Arkansas • 3 yrs exp"
+        "statsHighlight": "Starter • K #39 • Arkansas • 3 yrs exp"
       },
       {
         "id": "p-jax-3115480",
@@ -34702,14 +34702,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-cle-4258620",
         "name": "Andre Szmyt",
-        "position": "PK",
+        "position": "K",
         "number": 25,
         "teamId": "cle",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4258620.png",
         "status": "Active",
         "college": "Syracuse",
         "experience": "2 yrs exp",
-        "statsHighlight": "Starter • PK #25 • Syracuse • 2 yrs exp"
+        "statsHighlight": "Starter • K #25 • Syracuse • 2 yrs exp"
       },
       {
         "id": "p-cle-4039396",
@@ -35969,14 +35969,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-ten-3124084",
         "name": "Joey Slye",
-        "position": "PK",
+        "position": "K",
         "number": 6,
         "teamId": "ten",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/3124084.png",
         "status": "Active",
         "college": "Virginia Tech",
         "experience": "8 yrs exp",
-        "statsHighlight": "Starter • PK #6 • Virginia Tech • 8 yrs exp"
+        "statsHighlight": "Starter • K #6 • Virginia Tech • 8 yrs exp"
       },
       {
         "id": "p-ten-12701",
@@ -37225,14 +37225,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-ne-4569923",
         "name": "Andy Borregales",
-        "position": "PK",
+        "position": "K",
         "number": 8,
         "teamId": "ne",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4569923.png",
         "status": "Active",
         "college": "Miami",
         "experience": "2 yrs exp",
-        "statsHighlight": "Starter • PK #8 • Miami • 2 yrs exp"
+        "statsHighlight": "Starter • K #8 • Miami • 2 yrs exp"
       },
       {
         "id": "p-ne-4035685",
@@ -38468,14 +38468,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-nyg-5082424",
         "name": "Dominic Zvada",
-        "position": "PK",
+        "position": "K",
         "number": 34,
         "teamId": "nyg",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/5082424.png",
         "status": "Active",
         "college": "Michigan",
         "experience": "Rookie",
-        "statsHighlight": "Starter • PK #34 • Michigan • Rookie"
+        "statsHighlight": "Starter • K #34 • Michigan • Rookie"
       },
       {
         "id": "p-nyg-4260224",
@@ -39807,14 +39807,14 @@ export const NFL_TEAMS: NFLTeam[] = [
       {
         "id": "p-car-4568263",
         "name": "Ryan Fitzgerald",
-        "position": "PK",
+        "position": "K",
         "number": 10,
         "teamId": "car",
         "avatarUrl": "https://a.espncdn.com/i/headshots/nfl/players/full/4568263.png",
         "status": "Active",
         "college": "Florida State",
         "experience": "2 yrs exp",
-        "statsHighlight": "Starter • PK #10 • Florida State • 2 yrs exp"
+        "statsHighlight": "Starter • K #10 • Florida State • 2 yrs exp"
       },
       {
         "id": "p-car-15928",
