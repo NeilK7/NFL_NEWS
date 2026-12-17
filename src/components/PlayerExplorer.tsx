@@ -17,7 +17,6 @@ import {
   ExternalLink,
   BookOpen,
   Sparkles,
-  CheckCircle2,
   RefreshCw,
   AlertTriangle,
   Activity,
@@ -655,36 +654,24 @@ export default function PlayerExplorer({
             </div>
           )}
 
-          {/* 2. THINGS YOU NEED TO KNOW + SPEED BAR */}
+          {/* 2. SCOUTING BRIEF + SPEED BAR */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="lg:col-span-2 glass-panel rounded-2xl p-5 sm:p-6 border border-amber-500/30 space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-gray-800">
                 <div className="flex items-center gap-2">
                   <Sparkles className="w-5 h-5 text-amber-400" />
                   <h3 className="font-black text-base sm:text-lg text-white">
-                    Things You Need to Know About {profile.bio.fullName}
+                    Scouting Brief
                   </h3>
                 </div>
                 <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                  Scouting Brief
+                  {profile.bio.fullName}
                 </span>
               </div>
 
               <p className="text-sm text-gray-200 leading-relaxed bg-gray-950/70 p-4 rounded-xl border border-gray-800">
                 {profile.scoutingSummary}
               </p>
-
-              <div className="space-y-2">
-                {profile.thingsToKnow.map((point, idx) => (
-                  <div
-                    key={idx}
-                    className="p-3 rounded-xl bg-gray-900/70 border border-gray-800/90 text-xs sm:text-sm text-gray-200 flex items-start gap-2.5"
-                  >
-                    <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
-                    <span>{point}</span>
-                  </div>
-                ))}
-              </div>
 
               {profile.rotowire?.story && (
                 <div className="p-3.5 rounded-xl bg-blue-950/25 border border-blue-500/30 space-y-1">
