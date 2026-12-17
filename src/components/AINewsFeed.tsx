@@ -118,11 +118,11 @@ export default function AINewsFeed({}: AINewsFeedProps) {
           <div className="flex items-center gap-2 mb-1">
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1">
-              <Sparkles className="w-3.5 h-3.5" /> Fireworks AI Live Ingestion Engine Active
+              <Radio className="w-3.5 h-3.5" /> Live NFL News Wire Active
             </span>
           </div>
           <h2 className="text-2xl font-black text-white tracking-tight">
-            Live Yahoo Sports, NFL.com & ESPN Intelligence Wire
+            Live Yahoo Sports, NFL.com & ESPN News
           </h2>
           <p className="text-xs text-gray-400 mt-0.5">
             Auto-updating background crawler pulling real-time news every 30 seconds ({lastUpdated}).

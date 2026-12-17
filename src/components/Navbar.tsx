@@ -10,7 +10,8 @@ import {
   Sparkles,
   Shield,
   Flame,
-  UserSearch
+  UserSearch,
+  Newspaper
 } from "lucide-react";
 import { NFLTeam } from "@/types";
 import AllTeamsDropdown from "@/components/AllTeamsDropdown";
@@ -142,8 +143,8 @@ export default function Navbar({
                   : "text-gray-300 hover:text-white hover:bg-gray-800/60"
               }`}
             >
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>AI Intelligence</span>
+              <Newspaper className="w-3.5 h-3.5" />
+              <span>News</span>
             </button>
 
             <button
@@ -244,8 +245,8 @@ export default function Navbar({
                 : "text-gray-400 hover:text-gray-200"
             }`}
           >
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>AI News</span>
+            <Newspaper className="w-3.5 h-3.5" />
+            <span>News</span>
           </button>
           <button
             onClick={() => onTabChange("scoreboard")}
