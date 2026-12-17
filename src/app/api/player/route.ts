@@ -7,6 +7,68 @@ export const dynamic = "force-dynamic";
 export async function GET(req: Request) {
   try {
     const { searchParams } = new URL(req.url);
+    const searchQuery = (searchParams.get("search") || "").trim();
+
+    // Live NFL player search (includes Free Agents, Practice Squad, IR, and all active players)
+    if (searchQuery.length >= 2) {
+      const results: {
+        id: string;
+        name: string;
+        position: string;
+        number: number;
+        teamId: string;
+        teamAbbr: string;
+        teamName: string;
+        avatarUrl: string;
+        status: string;
+      }[] = [];
+      const seen = new Set<string>();
+
+      try {
+        const espnSearchRes = await fetch(
+          `https://site.web.api.espn.com/apis/common/v3/search?query=${encodeURIComponent(
+            searchQuery
+          )}&limit=10&type=player&sport=football&league=nfl`,
+          { cache: "no-store", signal: AbortSignal.timeout(4000) }
+        );
+        if (espnSearchRes.ok) {
+          const sd = await espnSearchRes.json();
+          for (const item of sd.items || []) {
+            const aid = String(item.id || "");
+            const name = item.displayName || item.name || "";
+            if (!aid || !name || seen.has(name.toLowerCase())) continue;
+            seen.add(name.toLowerCase());
+
+            const teamRel = item.teamRelationships?.[0]?.core;
+            const tAbbr = (teamRel?.abbreviation || "FA").toUpperCase();
+            const matchedLocalTeam = NFL_TEAMS.find(
+              (t) =>
+                t.abbreviation.toLowerCase() === tAbbr.toLowerCase() ||
+                t.id.toLowerCase() === tAbbr.toLowerCase()
+            );
+
+            results.push({
+              id: `espn-${aid}`,
+              name,
+              position: (item.position || "NFL").toUpperCase(),
+              number: Number(item.jersey || 0),
+              teamId: matchedLocalTeam?.id || "fa",
+              teamAbbr: matchedLocalTeam ? matchedLocalTeam.abbreviation : tAbbr,
+              teamName: matchedLocalTeam
+                ? `${matchedLocalTeam.city} ${matchedLocalTeam.name}`
+                : teamRel?.displayName || "NFL Free Agent",
+              avatarUrl: `https://a.espncdn.com/i/headshots/nfl/players/full/${aid}.png`,
+              status: "NFL",
+            });
+          }
+        }
+      } catch {
+        // ignore live search timeout
+      }
+
+      return NextResponse.json({ results });
+    }
+
     const rawId = (searchParams.get("id") || "").trim();
     const rawName = (searchParams.get("name") || "").trim();
 
@@ -43,31 +105,80 @@ export async function GET(req: Request) {
       }
     }
 
-    // Extract numeric ESPN Athlete ID from p.id (format: "p-den-4426338")
-    const espnIdMatch = matchedPlayer.id.match(/(\d+)$/);
-    const espnId = espnIdMatch ? espnIdMatch[1] : rawId.match(/^\d+$/) ? rawId : null;
+    // Extract numeric ESPN Athlete ID — works for both local roster players AND Free Agents / ESPN search players!
+    let espnId: string | null = null;
+    const rawNumMatch = rawId.match(/(\d+)$/);
+    if (found) {
+      const localNumMatch = matchedPlayer.id.match(/(\d+)$/);
+      espnId = localNumMatch ? localNumMatch[1] : rawNumMatch ? rawNumMatch[1] : null;
+    } else if (rawNumMatch) {
+      espnId = rawNumMatch[1];
+    } else if (rawName) {
+      // Live ESPN lookup for Free Agents / Practice Squad / recently released veterans (e.g. Aaron Rodgers, Tyreek Hill)
+      try {
+        const sRes = await fetch(
+          `https://site.web.api.espn.com/apis/common/v3/search?query=${encodeURIComponent(
+            rawName
+          )}&limit=3&type=player&sport=football&league=nfl`,
+          { cache: "no-store", signal: AbortSignal.timeout(4000) }
+        );
+        if (sRes.ok) {
+          const sd = await sRes.json();
+          const first = sd.items?.[0];
+          if (first?.id) {
+            espnId = String(first.id);
+          }
+        }
+      } catch {
+        // fallback below
+      }
+    }
 
-    let bio = {
-      fullName: matchedPlayer.name,
-      jersey: String(matchedPlayer.number || ""),
-      position: matchedPlayer.position,
-      positionFull: matchedPlayer.position,
-      teamId: matchedTeam.id,
-      teamAbbr: matchedTeam.abbreviation,
-      teamName: `${matchedTeam.city} ${matchedTeam.name}`,
-      teamLogo: matchedTeam.logoUrl,
-      primaryColor: matchedTeam.primaryColor,
-      avatarUrl: matchedPlayer.avatarUrl,
-      status: matchedPlayer.status || "Active",
-      height: "N/A",
-      weight: "N/A",
-      age: null as number | null,
-      dob: "",
-      birthPlace: "",
-      college: matchedPlayer.college || "NFL",
-      draft: "Undrafted / Free Agent",
-      experience: matchedPlayer.experience || "NFL Active",
-    };
+    let bio = found
+      ? {
+          fullName: matchedPlayer.name,
+          jersey: String(matchedPlayer.number || ""),
+          position: matchedPlayer.position,
+          positionFull: matchedPlayer.position,
+          teamId: matchedTeam.id,
+          teamAbbr: matchedTeam.abbreviation,
+          teamName: `${matchedTeam.city} ${matchedTeam.name}`,
+          teamLogo: matchedTeam.logoUrl,
+          primaryColor: matchedTeam.primaryColor,
+          avatarUrl: matchedPlayer.avatarUrl,
+          status: matchedPlayer.status || "Active",
+          height: "N/A",
+          weight: "N/A",
+          age: null as number | null,
+          dob: "",
+          birthPlace: "",
+          college: matchedPlayer.college || "NFL",
+          draft: "Undrafted / Free Agent",
+          experience: matchedPlayer.experience || "NFL Active",
+        }
+      : {
+          fullName: rawName || "NFL Player",
+          jersey: "",
+          position: "NFL",
+          positionFull: "NFL Player",
+          teamId: "fa",
+          teamAbbr: "FA",
+          teamName: "Free Agent",
+          teamLogo: "/logo.svg",
+          primaryColor: "#d97706",
+          avatarUrl: espnId
+            ? `https://a.espncdn.com/i/headshots/nfl/players/full/${espnId}.png`
+            : "/logo.svg",
+          status: "Free Agent",
+          height: "N/A",
+          weight: "N/A",
+          age: null as number | null,
+          dob: "",
+          birthPlace: "",
+          college: "NFL",
+          draft: "NFL Veteran",
+          experience: "NFL",
+        };
 
     let seasonStats: {
       title: string;
@@ -191,12 +302,35 @@ export async function GET(req: Request) {
               trueStatus = bio.status && bio.status !== "Active" ? bio.status : "Questionable";
             }
 
+            const espnTeamAbbr = (a.team?.abbreviation || "").toLowerCase();
+            const matchedEspnTeam = espnTeamAbbr
+              ? NFL_TEAMS.find(
+                  (t) =>
+                    t.id.toLowerCase() === espnTeamAbbr ||
+                    t.abbreviation.toLowerCase() === espnTeamAbbr
+                )
+              : null;
+            const isFreeAgent =
+              (a.status?.type || "").toLowerCase() === "free-agent" ||
+              (a.status?.name || "").toLowerCase() === "free agent";
+
             bio = {
               ...bio,
               fullName: a.fullName || a.displayName || bio.fullName,
               jersey: a.jersey ? String(a.jersey) : bio.jersey,
               position: a.position?.abbreviation || bio.position,
               positionFull: a.position?.displayName || a.position?.name || bio.position,
+              teamId: isFreeAgent ? "fa" : matchedEspnTeam?.id || bio.teamId,
+              teamAbbr: isFreeAgent ? "FA" : matchedEspnTeam?.abbreviation || bio.teamAbbr,
+              teamName: isFreeAgent
+                ? matchedEspnTeam
+                  ? `Free Agent (Last: ${matchedEspnTeam.city} ${matchedEspnTeam.name})`
+                  : "NFL Free Agent"
+                : matchedEspnTeam
+                ? `${matchedEspnTeam.city} ${matchedEspnTeam.name}`
+                : a.team?.displayName || bio.teamName,
+              teamLogo: matchedEspnTeam?.logoUrl || bio.teamLogo,
+              primaryColor: matchedEspnTeam?.primaryColor || bio.primaryColor,
               avatarUrl: a.headshot?.href || bio.avatarUrl,
               status: trueStatus,
               height: a.displayHeight || bio.height,

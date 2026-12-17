@@ -118,9 +118,47 @@ export default function PlayerExplorer({
   );
   const [profile, setProfile] = useState<PlayerProfileData | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
+  const [liveSearchResults, setLiveSearchResults] = useState<
+    {
+      id: string;
+      name: string;
+      position: string;
+      number: number;
+      teamId: string;
+      teamAbbr: string;
+      teamName: string;
+      avatarUrl: string;
+      status: string;
+    }[]
+  >([]);
   const searchContainerRef = useRef<HTMLDivElement>(null);
   const abortRef = useRef<AbortController | null>(null);
   const requestSeqRef = useRef<number>(0);
+
+  // Live ESPN player search for Free Agents, Practice Squad, and veterans not on 53-man active rosters (e.g. Aaron Rodgers, Tyreek Hill)
+  useEffect(() => {
+    const q = searchQuery.trim();
+    if (q.length < 2) {
+      setLiveSearchResults([]);
+      return;
+    }
+    const timer = setTimeout(async () => {
+      try {
+        const res = await fetch(`/api/player?search=${encodeURIComponent(q)}`, {
+          cache: "no-store",
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data.results)) {
+            setLiveSearchResults(data.results);
+          }
+        }
+      } catch {
+        // keep local results
+      }
+    }, 200);
+    return () => clearTimeout(timer);
+  }, [searchQuery]);
 
   // Close dropdown only when clicking outside the search container
   useEffect(() => {
@@ -166,17 +204,26 @@ export default function PlayerExplorer({
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return allPlayers.slice(0, 10);
-    return allPlayers
-      .filter(
-        (p) =>
-          p.name.toLowerCase().includes(q) ||
-          p.teamAbbr.toLowerCase() === q ||
-          p.teamName.toLowerCase().includes(q) ||
-          p.position.toLowerCase() === q ||
-          String(p.number) === q
-      )
-      .slice(0, 12);
-  }, [searchQuery, allPlayers]);
+    const localMatches = allPlayers.filter(
+      (p) =>
+        p.name.toLowerCase().includes(q) ||
+        p.teamAbbr.toLowerCase() === q ||
+        p.teamName.toLowerCase().includes(q) ||
+        p.position.toLowerCase() === q ||
+        String(p.number) === q
+    );
+
+    // Merge live ESPN results (Free Agents, Practice Squad, veterans) without duplicates
+    const seenNames = new Set(localMatches.map((p) => p.name.toLowerCase()));
+    const merged = [...localMatches];
+    for (const liveP of liveSearchResults) {
+      if (!seenNames.has(liveP.name.toLowerCase())) {
+        seenNames.add(liveP.name.toLowerCase());
+        merged.push(liveP);
+      }
+    }
+    return merged.slice(0, 14);
+  }, [searchQuery, allPlayers, liveSearchResults]);
 
   const fetchPlayerProfile = useCallback(async (query: { id?: string; name?: string }) => {
     if (abortRef.current) {
