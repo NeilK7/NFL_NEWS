@@ -2,29 +2,56 @@ import { NextResponse } from "next/server";
 import { computeWinProbability } from "@/lib/win-predictor";
 import { getTeamStats } from "@/lib/team-stats";
 import { callFireworksAI } from "@/lib/fireworks";
+import {
+  checkRateLimit,
+  readJsonBodyWithLimit,
+  resolveValidTeam,
+  sanitizeText,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
+  const limited = checkRateLimit(req, "predict-post", 25, 60_000);
+  if (limited) return limited;
+
+  const parsed = await readJsonBodyWithLimit(req, 8192);
+  if (!parsed.ok) return parsed.response;
+
   try {
-    const body = await req.json();
-    const homeTeamId = String(body.homeTeamId || "den").toLowerCase();
-    const awayTeamId = String(body.awayTeamId || "kc").toLowerCase();
+    const body = parsed.data;
+    const validHome = resolveValidTeam(body.homeTeamId) || resolveValidTeam("den")!;
+    const validAway = resolveValidTeam(body.awayTeamId) || resolveValidTeam("kc")!;
+    const homeTeamId = validHome.id;
+    const awayTeamId = validAway.id;
+
+    const clampNum = (v: unknown, min: number, max: number) =>
+      typeof v === "number" && Number.isFinite(v)
+        ? Math.min(max, Math.max(min, v))
+        : undefined;
+
+    const safeRecord = (r: unknown): { wins: number; losses: number; ties?: number } | undefined => {
+      if (!r || typeof r !== "object" || Array.isArray(r)) return undefined;
+      const obj = r as Record<string, unknown>;
+      const wins = clampNum(obj.wins, 0, 20);
+      const losses = clampNum(obj.losses, 0, 20);
+      if (wins === undefined || losses === undefined) return undefined;
+      const ties = clampNum(obj.ties, 0, 5);
+      return ties !== undefined ? { wins, losses, ties } : { wins, losses };
+    };
 
     const basePrediction = computeWinProbability({
       homeTeamId,
       awayTeamId,
-      homeRecord: body.homeRecord,
-      awayRecord: body.awayRecord,
+      homeRecord: safeRecord(body.homeRecord),
+      awayRecord: safeRecord(body.awayRecord),
       isLive: Boolean(body.isLive),
       isFinal: Boolean(body.isFinal),
-      homeScore: typeof body.homeScore === "number" ? body.homeScore : undefined,
-      awayScore: typeof body.awayScore === "number" ? body.awayScore : undefined,
-      period: typeof body.period === "number" ? body.period : undefined,
-      espnHomeWinPct:
-        typeof body.espnHomeWinPct === "number" ? body.espnHomeWinPct : undefined,
-      espnAwayWinPct:
-        typeof body.espnAwayWinPct === "number" ? body.espnAwayWinPct : undefined,
+      homeScore: clampNum(body.homeScore, 0, 120),
+      awayScore: clampNum(body.awayScore, 0, 120),
+      period: clampNum(body.period, 1, 6),
+      espnHomeWinPct: clampNum(body.espnHomeWinPct, 0, 100),
+      espnAwayWinPct: clampNum(body.espnAwayWinPct, 0, 100),
     });
 
     const homeStats = getTeamStats(basePrediction.homeTeamId);

@@ -1,9 +1,13 @@
 import { NextResponse } from 'next/server';
 import { computeWinProbability } from '@/lib/win-predictor';
+import { checkRateLimit } from '@/lib/security';
 
 export const dynamic = 'force-dynamic';
 
-export async function GET() {
+export async function GET(request: Request) {
+  const limited = checkRateLimit(request, 'scoreboard-get', 90, 60_000);
+  if (limited) return limited;
+
   try {
     const [scoreRes, standingsRes, yahooRes, nflRes] = await Promise.all([
       fetch('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard', {

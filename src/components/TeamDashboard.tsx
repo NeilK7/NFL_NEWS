@@ -779,11 +779,13 @@ export default function TeamDashboard({
                 highlight.videoUrl.includes("video-cdn.espn.com") ||
                 highlight.videoUrl.includes("akamaized.net");
 
-              const embedSrc = highlight.videoUrl.includes("watch?v=")
-                ? highlight.videoUrl.replace("watch?v=", "embed/") + "?autoplay=1&rel=0&modestbranding=1"
-                : highlight.videoUrl.startsWith("http")
-                ? highlight.videoUrl
-                : `https://www.youtube.com/embed/${highlight.videoUrl}?autoplay=1&rel=0&modestbranding=1`;
+              const ytIdMatch = highlight.videoUrl.match(
+                /(?:watch\?v=|youtu\.be\/|embed\/|^)([a-zA-Z0-9_-]{11})(?:$|[&?])/
+              );
+              const safeYtId = ytIdMatch ? ytIdMatch[1] : null;
+              const embedSrc = safeYtId
+                ? `https://www.youtube-nocookie.com/embed/${safeYtId}?autoplay=1&rel=0&modestbranding=1`
+                : "";
 
               return (
                 <div
@@ -807,15 +809,17 @@ export default function TeamDashboard({
                           playsInline
                           className="w-full h-full object-contain"
                         />
-                      ) : (
+                      ) : embedSrc ? (
                         <iframe
                           src={embedSrc}
                           title={highlight.title}
                           className="w-full h-full border-0"
+                          referrerPolicy="strict-origin-when-cross-origin"
+                          sandbox="allow-scripts allow-same-origin allow-presentation"
                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                           allowFullScreen
                         />
-                      )
+                      ) : null
                     ) : (
                       <>
                         <Image

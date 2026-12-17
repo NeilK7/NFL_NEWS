@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import { TEAM_STATS_DATA, getTeamStats } from "@/lib/team-stats";
 import { callFireworksAI } from "@/lib/fireworks";
+import { checkRateLimit, readJsonBodyWithLimit, sanitizeText } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -116,7 +117,7 @@ function getBestDSTs(): LiveLeaderPlayer[] {
       seasonFantasyPts: Math.round(weeklyPts * GAMES_PLAYED_EST * 10) / 10,
       projectedWeeklyPts: weeklyPts,
       grade: weeklyPts >= 11 ? "A+" : weeklyPts >= 9.5 ? "A" : "B+",
-      reason: `Rank #${st.rankings.scoringDefenseRank} scoring defense (${st.pointsAllowedPerGame.toFixed(1)} pts allowed/gm) with ${st.sacks} sacks.`,
+      reason: `Rank #${st.rankings?.scoringDefenseRank ?? 16} scoring defense (${st.pointsAllowedPerGame.toFixed(1)} pts allowed/gm) with ${st.sacks} sacks.`,
     };
   }).sort((a, b) => b.projectedWeeklyPts - a.projectedWeeklyPts);
 }
@@ -295,6 +296,9 @@ function buildOptimalLineup(
 }
 
 export async function GET(req: Request) {
+  const limited = checkRateLimit(req, "fantasy-get", 40, 60_000);
+  if (limited) return limited;
+
   try {
     const { searchParams } = new URL(req.url);
     const rawFormat = (searchParams.get("format") || "ppr").toLowerCase();
@@ -327,15 +331,21 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
+  const limited = checkRateLimit(req, "fantasy-post", 20, 60_000);
+  if (limited) return limited;
+
+  const parsed = await readJsonBodyWithLimit(req, 16_384);
+  if (!parsed.ok) return parsed.response;
+
   try {
-    const body = await req.json();
-    const rawFormat = String(body.scoringFormat || "ppr").toLowerCase();
+    const body = parsed.data;
+    const rawFormat = sanitizeText(body.scoringFormat || "ppr", 16).toLowerCase();
     const format: ScoringFormat =
       rawFormat === "half" || rawFormat === "standard" ? rawFormat : "ppr";
 
     const rawEntries: string[] = Array.isArray(body.roster)
-      ? body.roster.map((s: any) => String(s).trim()).filter(Boolean)
-      : String(body.rosterText || "")
+      ? body.roster.slice(0, 30).map((s: any) => sanitizeText(String(s), 64)).filter(Boolean)
+      : sanitizeText(String(body.rosterText || ""), 2000)
           .split(/[\n,]+/)
           .map((s) => s.trim())
           .filter(Boolean);

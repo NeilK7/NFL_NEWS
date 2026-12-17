@@ -3,6 +3,7 @@ import { NewsArticle } from '@/types';
 import { callFireworksAI } from '@/lib/fireworks';
 import { getTeamNews } from '@/lib/team-news';
 import { NFL_TEAMS } from '@/lib/nfl-teams';
+import { checkRateLimit, resolveValidTeam, safeExternalUrl } from '@/lib/security';
 
 export const dynamic = 'force-dynamic';
 
@@ -310,12 +311,19 @@ async function fetchESPNLiveNews(espnTeamId?: string, teamKey?: string, teamName
 }
 
 export async function GET(request: Request) {
+  const limited = checkRateLimit(request, 'news-get', 60, 60_000);
+  if (limited) return limited;
+
   try {
     const { searchParams } = new URL(request.url);
     const teamParam = searchParams.get('team');
 
     if (teamParam) {
-      const tLower = teamParam.toLowerCase() === 'was' ? 'wsh' : teamParam.toLowerCase();
+      const validTeam = resolveValidTeam(teamParam);
+      if (!validTeam) {
+        return NextResponse.json({ error: 'Invalid NFL team parameter' }, { status: 400 });
+      }
+      const tLower = validTeam.id;
       const teamObj = NFL_TEAMS.find((t) => t.id === tLower || t.abbreviation.toLowerCase() === tLower);
       const espnTeamId = ESPN_TEAM_IDS[tLower];
       const keywordObj = TEAM_KEYWORDS.find((k) => k.id === tLower);
@@ -348,16 +356,21 @@ export async function GET(request: Request) {
 
       const merged = [...matchedWire, ...espnTeamArticles, ...fallbackTeamArticles];
       const seen = new Set<string>();
-      const uniqueTeamArticles = merged.filter((item) => {
-        if (seen.has(item.title)) return false;
-        seen.add(item.title);
-        return true;
-      });
+      const uniqueTeamArticles = merged
+        .filter((item) => {
+          if (seen.has(item.title)) return false;
+          seen.add(item.title);
+          return true;
+        })
+        .map((item) => ({
+          ...item,
+          url: safeExternalUrl(item.url, '#'),
+        }));
 
       return NextResponse.json({
         articles: uniqueTeamArticles.slice(0, 15),
         updatedAt: new Date().toLocaleTimeString(),
-        sources: ['ESPN', 'Yahoo Sports', 'NFL.com', 'Fireworks AI'],
+        sources: ['ESPN', 'Yahoo Sports', 'NFL.com', '100-Yards Wire'],
       });
     }
 
@@ -418,10 +431,15 @@ export async function GET(request: Request) {
       }
     }
 
+    const safeCombined = combined.map((item) => ({
+      ...item,
+      url: safeExternalUrl(item.url, '#'),
+    }));
+
     return NextResponse.json({
-      articles: combined,
+      articles: safeCombined,
       updatedAt: new Date().toLocaleTimeString(),
-      sources: ['Yahoo Sports', 'NFL.com', 'ESPN', 'Fireworks AI'],
+      sources: ['Yahoo Sports', 'NFL.com', 'ESPN', '100-Yards Wire'],
     });
   } catch (error) {
     console.error('Error in /api/news:', error);

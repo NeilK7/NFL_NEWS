@@ -363,7 +363,7 @@ export default function PlayerExplorer({
                         <span className="font-extrabold text-sm text-white truncate">
                           {p.name}
                         </span>
-                        {p.isPlaceKicker && (
+                        {"isPlaceKicker" in p && p.isPlaceKicker && (
                           <span className="px-1.5 py-0.5 rounded bg-amber-500/20 border border-amber-400/50 text-[9px] font-black uppercase tracking-wider text-amber-300 flex-shrink-0">
                             Place Kicker
                           </span>

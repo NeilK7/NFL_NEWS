@@ -10,6 +10,7 @@ const config: CapacitorConfig = {
     allowNavigation: [
       'zippy-crystal-2cmj4pf.vercel.app',
       '*.youtube.com',
+      '*.youtube-nocookie.com',
       '*.espncdn.com',
     ],
   },

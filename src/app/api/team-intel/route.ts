@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { SeasonHighlight, GameSchedule, Injury, Player, TeamStats } from '@/types';
 import { callFireworksAI } from '@/lib/fireworks';
 import { getTeamStats } from '@/lib/team-stats';
+import { checkRateLimit, resolveValidTeam } from '@/lib/security';
 
 export const dynamic = 'force-dynamic';
 
@@ -800,9 +801,17 @@ async function fetchLiveTeamStats(teamAbbr: string): Promise<TeamStats> {
 }
 
 export async function GET(request: Request) {
+  const limited = checkRateLimit(request, 'team-intel-get', 60, 60_000);
+  if (limited) return limited;
+
   const { searchParams } = new URL(request.url);
-  const teamName = searchParams.get('teamName') || 'Denver Broncos';
-  const teamAbbr = searchParams.get('teamAbbr') || 'DEN';
+  const rawTeam = searchParams.get('teamAbbr') || searchParams.get('teamId') || 'DEN';
+  const validTeam = resolveValidTeam(rawTeam);
+  if (!validTeam) {
+    return NextResponse.json({ error: 'Invalid NFL team identifier' }, { status: 400 });
+  }
+  const teamName = validTeam.fullName;
+  const teamAbbr = validTeam.abbreviation;
 
   const [liveTeamData, rosterAndInjuries, liveTeamStats, espnVideos, ytVideos, liveHeadlines] = await Promise.all([
     fetchLiveTeamScheduleAndRecord(teamAbbr),

@@ -1,6 +1,12 @@
 import { NextResponse } from "next/server";
 import { NFL_TEAMS } from "@/lib/nfl-teams";
 import { getPlayerCombineProfile } from "@/lib/player-combine";
+import {
+  checkRateLimit,
+  isValidEspnId,
+  safeExternalUrl,
+  sanitizeText,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -276,9 +282,12 @@ function computePositionMetric(
 }
 
 export async function GET(req: Request) {
+  const limited = checkRateLimit(req, "player-get", 60, 60_000);
+  if (limited) return limited;
+
   try {
     const { searchParams } = new URL(req.url);
-    const searchQuery = (searchParams.get("search") || "").trim();
+    const searchQuery = sanitizeText(searchParams.get("search") || "", 80);
 
     // Live NFL player search (includes Free Agents, Practice Squad, IR, and all active players)
     if (searchQuery.length >= 2) {
@@ -367,8 +376,8 @@ export async function GET(req: Request) {
       return NextResponse.json({ results });
     }
 
-    const rawId = (searchParams.get("id") || "").trim();
-    const rawName = (searchParams.get("name") || "").trim();
+    const rawId = sanitizeText(searchParams.get("id") || "", 64);
+    const rawName = sanitizeText(searchParams.get("name") || "", 80);
 
     // Locate the player in our 2,122-player NFL directory
     let matchedTeam = NFL_TEAMS[0];
@@ -512,6 +521,10 @@ export async function GET(req: Request) {
     } | null = null;
 
     let statsCategories: any[] = [];
+
+    if (espnId && !isValidEspnId(espnId)) {
+      espnId = null;
+    }
 
     if (espnId) {
       const [bioRes, ovRes, statsRes] = await Promise.all([
@@ -731,7 +744,7 @@ export async function GET(req: Request) {
                     day: "numeric",
                   })
                 : "Recent",
-              link: n.links?.web?.href || "#",
+              link: safeExternalUrl(n.links?.web?.href, "#"),
             }));
           }
 

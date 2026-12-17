@@ -1,14 +1,29 @@
 import { NextResponse } from 'next/server';
 import { callFireworksAI } from '@/lib/fireworks';
+import { checkRateLimit, readJsonBodyWithLimit, sanitizeText } from '@/lib/security';
 
 export async function POST(request: Request) {
-  try {
-    const body = await request.json();
-    const { title, topic, summary, context, content, source, tags } = body;
-    const effectiveTitle = title || topic || 'NFL Breaking News Update';
-    const textToAnalyze = summary || context || content || effectiveTitle;
+  const limited = checkRateLimit(request, 'ai-summarize', 12, 60_000);
+  if (limited) return limited;
 
-    const systemPrompt = `You are "Gridiron Apex AI", an elite NFL executive intelligence analyst powered by Fireworks AI, Yahoo Sports, and NFL.com live data.
+  const parsedBody = await readJsonBodyWithLimit(request, 12_288);
+  if (!parsedBody.ok) return parsedBody.response;
+
+  try {
+    const body = parsedBody.data;
+    const effectiveTitle =
+      sanitizeText(body.title || body.topic, 200) || 'NFL Breaking News Update';
+    const textToAnalyze =
+      sanitizeText(body.summary || body.context || body.content, 2000) || effectiveTitle;
+    const safeSource = sanitizeText(body.source, 80) || 'NFL Wire';
+    const safeTags = Array.isArray(body.tags)
+      ? body.tags
+          .slice(0, 8)
+          .map((t: unknown) => sanitizeText(t, 32))
+          .filter(Boolean)
+      : [];
+
+    const systemPrompt = `You are "100-Yards AI", an elite NFL executive intelligence analyst.
 Analyze the provided NFL news story and return ONLY a valid JSON object with the exact following keys:
 - "executiveBrief": A punchy, authoritative 2-sentence summary of the news and its macro NFL impact.
 - "keyTakeaways": An array of 3 crisp, analytical bullet points detailing tactical, roster, or coaching implications.
@@ -19,7 +34,7 @@ Analyze the provided NFL news story and return ONLY a valid JSON object with the
       { role: 'system', content: systemPrompt },
       {
         role: 'user',
-        content: `Title: ${effectiveTitle}\nSource: ${source || 'NFL Wire'}\nTags: ${(tags || []).join(', ')}\nStory: ${textToAnalyze}`,
+        content: `Title: ${effectiveTitle}\nSource: ${safeSource}\nTags: ${safeTags.join(', ')}\nStory: ${textToAnalyze}`,
       },
     ]);
 
@@ -81,7 +96,7 @@ Analyze the provided NFL news story and return ONLY a valid JSON object with the
           : isInjury
           ? 'Next-man-up rotational adjustments expected immediately in upcoming practices.'
           : 'Coordinators adjusting weekly gameplan to exploit matchup advantages.',
-        `Verified via ${source || 'Yahoo Sports & NFL.com Wire'} insider reporting.`,
+        `Verified via ${safeSource || 'Yahoo Sports & NFL.com Wire'} insider reporting.`,
         'Direct ripple effects on divisional playoff seeding and conference tiebreakers.',
       ],
       fantasyImpact: isInjury

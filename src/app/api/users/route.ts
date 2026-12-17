@@ -1,168 +1,139 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
-import { getEnvFromRuminate } from '@/lib/fireworks';
+import { cookies } from 'next/headers';
 import { UserPreferences } from '@/types';
+import {
+  checkRateLimit,
+  readJsonBodyWithLimit,
+  resolveValidTeam,
+  sanitizeText,
+} from '@/lib/security';
 
 export const dynamic = 'force-dynamic';
 
-const LOCAL_PREFS_FILE = path.join(process.cwd(), '.gridiron-user-preferences.json');
-const CLOUD_EMAIL = 'gridiron_apex_command_vault@ruminate.app';
+const PREFS_COOKIE_NAME = 'hundred_yards_prefs';
+const IS_PROD = process.env.NODE_ENV === 'production';
 
-function getSupabaseAdminCreds() {
-  const url =
-    process.env.SUPABASE_URL ||
-    process.env.NEXT_PUBLIC_SUPABASE_URL ||
-    getEnvFromRuminate('SUPABASE_URL') ||
-    getEnvFromRuminate('NEXT_PUBLIC_SUPABASE_URL');
-  const key =
-    process.env.SUPABASE_SERVICE_ROLE_KEY ||
-    getEnvFromRuminate('SUPABASE_SERVICE_ROLE_KEY');
-  return { url, key };
+function validatePreferences(raw: any): UserPreferences | null {
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;
+
+  const rawTeams = Array.isArray(raw.favoriteTeamIds)
+    ? raw.favoriteTeamIds
+    : Array.isArray(raw.favoriteTeams)
+    ? raw.favoriteTeams
+    : [];
+
+  const validTeamIds: string[] = Array.from(
+    new Set(
+      (rawTeams as unknown[])
+        .slice(0, 32)
+        .map((id: unknown) => resolveValidTeam(typeof id === 'string' ? id : '')?.id)
+        .filter((id: string | undefined): id is string => Boolean(id))
+    )
+  );
+
+  const primaryResolved = resolveValidTeam(
+    typeof raw.primaryTeamId === 'string' ? raw.primaryTeamId : ''
+  );
+  const primaryTeamId: string = primaryResolved?.id || validTeamIds[0] || 'den';
+
+  const rawPlayers = Array.isArray(raw.favoritePlayerIds)
+    ? raw.favoritePlayerIds
+    : Array.isArray(raw.favoritePlayers)
+    ? raw.favoritePlayers
+    : [];
+
+  const validPlayerIds: string[] = Array.from(
+    new Set(
+      (rawPlayers as unknown[])
+        .slice(0, 60)
+        .map((id: unknown) => sanitizeText(id, 48))
+        .filter((id: string) => /^[a-zA-Z0-9_-]{1,48}$/.test(id))
+    )
+  );
+
+  const rawArticles = Array.isArray(raw.savedArticles) ? raw.savedArticles : [];
+  const validSavedArticles: string[] = Array.from(
+    new Set(
+      (rawArticles as unknown[])
+        .slice(0, 40)
+        .map((id: unknown) => sanitizeText(id, 64))
+        .filter(Boolean)
+    )
+  );
+
+  return {
+    favoriteTeamIds: validTeamIds,
+    favoriteTeams: validTeamIds,
+    primaryTeamId,
+    favoritePlayerIds: validPlayerIds,
+    favoritePlayers: validPlayerIds,
+    savedArticles: validSavedArticles,
+    notificationsEnabled: Boolean(raw.notificationsEnabled ?? true),
+    theme: raw.theme === 'light' ? 'light' : 'dark',
+    hasCompletedOnboarding: true,
+  };
 }
 
-function readLocalServerPrefs(): UserPreferences | null {
+export async function GET(request: Request) {
+  const limited = checkRateLimit(request, 'users-get', 40, 60_000);
+  if (limited) return limited;
+
   try {
-    if (fs.existsSync(LOCAL_PREFS_FILE)) {
-      const raw = fs.readFileSync(LOCAL_PREFS_FILE, 'utf8');
-      return JSON.parse(raw);
-    }
-  } catch {
-    // ignore
-  }
-  return null;
-}
-
-function writeLocalServerPrefs(prefs: UserPreferences) {
-  try {
-    fs.writeFileSync(LOCAL_PREFS_FILE, JSON.stringify(prefs, null, 2), 'utf8');
-  } catch {
-    // ignore on read-only serverless fs
-  }
-}
-
-export async function GET() {
-  // 1. Check local server file first for instant response
-  const localPrefs = readLocalServerPrefs();
-
-  // 2. Also check Supabase Auth Admin metadata (Ruminate pattern)
-  const { url, key } = getSupabaseAdminCreds();
-  if (url && key) {
-    try {
-      const listRes = await fetch(`${url}/auth/v1/admin/users?per_page=100`, {
-        headers: {
-          apikey: key,
-          Authorization: `Bearer ${key}`,
-        },
-        cache: 'no-store',
-        signal: AbortSignal.timeout(4000),
-      });
-      if (listRes.ok) {
-        const listData = await listRes.json();
-        const users = listData?.users || [];
-        const vaultUser = users.find((u: any) => u.email === CLOUD_EMAIL);
-        if (vaultUser?.user_metadata?.gridironPreferences) {
-          const cloudPrefs = vaultUser.user_metadata.gridironPreferences as UserPreferences;
-          writeLocalServerPrefs(cloudPrefs);
-          return NextResponse.json({ preferences: cloudPrefs, source: 'supabase-cloud' });
-        }
+    const cookieStore = cookies();
+    const rawCookie = cookieStore.get(PREFS_COOKIE_NAME)?.value;
+    if (rawCookie && rawCookie.length <= 4096) {
+      const parsed = JSON.parse(rawCookie);
+      const valid = validatePreferences(parsed);
+      if (valid) {
+        return NextResponse.json(
+          { preferences: valid, source: 'session-cookie' },
+          { headers: { 'Cache-Control': 'no-store' } }
+        );
       }
-    } catch {
-      // fall through to localPrefs
     }
+  } catch {
+    // Ignore malformed cookie and return clean default
   }
 
-  return NextResponse.json({
-    preferences: localPrefs,
-    source: localPrefs ? 'server-disk' : 'none',
-  });
+  return NextResponse.json(
+    { preferences: null, source: 'none' },
+    { headers: { 'Cache-Control': 'no-store' } }
+  );
 }
 
 export async function POST(request: Request) {
-  try {
-    const body = await request.json();
-    const prefs: UserPreferences = body.preferences || body;
+  const limited = checkRateLimit(request, 'users-post', 30, 60_000);
+  if (limited) return limited;
 
-    if (!prefs || typeof prefs !== 'object') {
-      return NextResponse.json({ error: 'Invalid preferences payload' }, { status: 400 });
-    }
+  const parsed = await readJsonBodyWithLimit(request, 8192);
+  if (!parsed.ok) return parsed.response;
 
-    // 1. Save to local server file
-    writeLocalServerPrefs(prefs);
+  const rawPrefs = parsed.data.preferences || parsed.data;
+  const validated = validatePreferences(rawPrefs);
 
-    // 2. Save to Supabase Auth Admin user_metadata (Ruminate pattern)
-    const { url, key } = getSupabaseAdminCreds();
-    let syncedCloud = false;
-
-    if (url && key) {
-      try {
-        const listRes = await fetch(`${url}/auth/v1/admin/users?per_page=100`, {
-          headers: {
-            apikey: key,
-            Authorization: `Bearer ${key}`,
-          },
-          cache: 'no-store',
-          signal: AbortSignal.timeout(4000),
-        });
-
-        if (listRes.ok) {
-          const listData = await listRes.json();
-          const users = listData?.users || [];
-          const existing = users.find((u: any) => u.email === CLOUD_EMAIL);
-
-          if (existing) {
-            const updateRes = await fetch(`${url}/auth/v1/admin/users/${existing.id}`, {
-              method: 'PUT',
-              headers: {
-                apikey: key,
-                Authorization: `Bearer ${key}`,
-                'Content-Type': 'application/json',
-              },
-              body: JSON.stringify({
-                user_metadata: {
-                  ...(existing.user_metadata || {}),
-                  gridironPreferences: prefs,
-                  updatedAt: new Date().toISOString(),
-                },
-              }),
-              signal: AbortSignal.timeout(4000),
-            });
-            syncedCloud = updateRes.ok;
-          } else {
-            const createRes = await fetch(`${url}/auth/v1/admin/users`, {
-              method: 'POST',
-              headers: {
-                apikey: key,
-                Authorization: `Bearer ${key}`,
-                'Content-Type': 'application/json',
-              },
-              body: JSON.stringify({
-                email: CLOUD_EMAIL,
-                password: 'GridironApexVaultPassword2026!',
-                email_confirm: true,
-                user_metadata: {
-                  gridironPreferences: prefs,
-                  updatedAt: new Date().toISOString(),
-                },
-              }),
-              signal: AbortSignal.timeout(4000),
-            });
-            syncedCloud = createRes.ok;
-          }
-        }
-      } catch (e) {
-        console.warn('Cloud preferences sync warning:', e);
-      }
-    }
-
-    return NextResponse.json({
-      success: true,
-      syncedCloud,
-      preferences: prefs,
-      savedAt: new Date().toISOString(),
-    });
-  } catch (err) {
-    console.warn('Save preferences error:', err);
-    return NextResponse.json({ error: 'Failed to save preferences' }, { status: 500 });
+  if (!validated) {
+    return NextResponse.json({ error: 'Invalid preferences payload' }, { status: 400 });
   }
+
+  const serialized = JSON.stringify(validated);
+  const res = NextResponse.json(
+    {
+      success: true,
+      preferences: validated,
+      savedAt: new Date().toISOString(),
+    },
+    { headers: { 'Cache-Control': 'no-store' } }
+  );
+
+  if (serialized.length <= 3800) {
+    res.cookies.set(PREFS_COOKIE_NAME, serialized, {
+      httpOnly: true,
+      sameSite: 'lax',
+      secure: IS_PROD,
+      path: '/',
+      maxAge: 60 * 60 * 24 * 180, // 180 days
+    });
+  }
+
+  return res;
 }
